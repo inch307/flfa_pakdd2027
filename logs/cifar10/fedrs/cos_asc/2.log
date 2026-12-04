@@ -1,0 +1,2053 @@
+00000m round:0
+00000m At round: 0, avg_loss: 3.1410, lr: 0.010000
+00001m >> Global Model Test accuracy: 0.100000
+00001m round:1
+00001m #1: Layer='classifier', Score=0.1803 (Cos Sim: 0.8197)
+00001m At round: 1, avg_loss: 2.1358, lr: 0.009980
+00001m >> Global Model Test accuracy: 0.100000
+00001m round:2
+00001m #1: Layer='classifier', Score=0.3899 (Cos Sim: 0.6101)
+00001m At round: 2, avg_loss: 1.8439, lr: 0.009960
+00001m >> Global Model Test accuracy: 0.100000
+00001m round:3
+00001m #1: Layer='classifier', Score=0.4145 (Cos Sim: 0.5855)
+00001m At round: 3, avg_loss: 1.3749, lr: 0.009940
+00001m >> Global Model Test accuracy: 0.103100
+00001m round:4
+00001m #1: Layer='classifier', Score=0.4047 (Cos Sim: 0.5953)
+00001m At round: 4, avg_loss: 1.2938, lr: 0.009920
+00001m >> Global Model Test accuracy: 0.124200
+00001m round:5
+00001m #1: Layer='classifier', Score=0.5015 (Cos Sim: 0.4985)
+00002m At round: 5, avg_loss: 1.1564, lr: 0.009900
+00002m >> Global Model Test accuracy: 0.134100
+00002m round:6
+00002m #1: Layer='stage6.2.residual.6', Score=0.4785 (Cos Sim: 0.5215)
+00002m At round: 6, avg_loss: 1.3727, lr: 0.009881
+00002m >> Global Model Test accuracy: 0.138700
+00002m round:7
+00002m #1: Layer='classifier', Score=0.4573 (Cos Sim: 0.5427)
+00002m At round: 7, avg_loss: 1.3230, lr: 0.009861
+00002m >> Global Model Test accuracy: 0.154300
+00002m round:8
+00002m #1: Layer='stage6.2.residual.6', Score=0.5236 (Cos Sim: 0.4764)
+00002m At round: 8, avg_loss: 1.3345, lr: 0.009841
+00002m >> Global Model Test accuracy: 0.207200
+00002m round:9
+00002m #1: Layer='classifier', Score=0.3904 (Cos Sim: 0.6096)
+00003m At round: 9, avg_loss: 1.0909, lr: 0.009821
+00003m At 9: last 10 acc: 0.14823999999999998
+00003m >> Global Model Test accuracy: 0.320800
+00003m round:10
+00003m #1: Layer='stage6.2.residual.6', Score=0.4387 (Cos Sim: 0.5613)
+00003m At round: 10, avg_loss: 1.1299, lr: 0.009802
+00003m >> Global Model Test accuracy: 0.322900
+00003m round:11
+00003m #1: Layer='classifier', Score=0.4692 (Cos Sim: 0.5308)
+00003m At round: 11, avg_loss: 1.1437, lr: 0.009782
+00003m >> Global Model Test accuracy: 0.295300
+00003m round:12
+00003m #1: Layer='stage6.2.residual.6', Score=0.4430 (Cos Sim: 0.5570)
+00003m At round: 12, avg_loss: 0.9532, lr: 0.009763
+00003m >> Global Model Test accuracy: 0.368200
+00003m round:13
+00003m #1: Layer='stage6.2.residual.6', Score=0.3848 (Cos Sim: 0.6152)
+00003m At round: 13, avg_loss: 0.8944, lr: 0.009743
+00004m >> Global Model Test accuracy: 0.324800
+00004m round:14
+00004m #1: Layer='stage6.2.residual.6', Score=0.3210 (Cos Sim: 0.6790)
+00004m At round: 14, avg_loss: 0.8177, lr: 0.009724
+00004m >> Global Model Test accuracy: 0.382600
+00004m round:15
+00004m #1: Layer='stage6.2.residual.6', Score=0.3189 (Cos Sim: 0.6811)
+00004m At round: 15, avg_loss: 0.9167, lr: 0.009704
+00004m >> Global Model Test accuracy: 0.351900
+00004m round:16
+00004m #1: Layer='stage6.2.residual.6', Score=0.3735 (Cos Sim: 0.6265)
+00004m At round: 16, avg_loss: 1.0245, lr: 0.009685
+00004m >> Global Model Test accuracy: 0.415400
+00004m round:17
+00004m #1: Layer='stage6.2.residual.6', Score=0.3964 (Cos Sim: 0.6036)
+00005m At round: 17, avg_loss: 1.0176, lr: 0.009665
+00005m >> Global Model Test accuracy: 0.314200
+00005m round:18
+00005m #1: Layer='classifier', Score=0.4098 (Cos Sim: 0.5902)
+00005m At round: 18, avg_loss: 0.9620, lr: 0.009646
+00005m >> Global Model Test accuracy: 0.370600
+00005m round:19
+00005m #1: Layer='stage6.2.residual.6', Score=0.4188 (Cos Sim: 0.5812)
+00005m At round: 19, avg_loss: 0.9647, lr: 0.009627
+00005m At 19: last 10 acc: 0.35356
+00005m >> Global Model Test accuracy: 0.389700
+00005m round:20
+00005m #1: Layer='stage6.2.residual.6', Score=0.3925 (Cos Sim: 0.6075)
+00005m At round: 20, avg_loss: 0.9137, lr: 0.009608
+00005m >> Global Model Test accuracy: 0.430100
+00005m round:21
+00005m #1: Layer='stage6.2.residual.6', Score=0.3977 (Cos Sim: 0.6023)
+00005m At round: 21, avg_loss: 0.7624, lr: 0.009588
+00005m >> Global Model Test accuracy: 0.449500
+00005m round:22
+00005m #1: Layer='stage6.2.residual.6', Score=0.3076 (Cos Sim: 0.6924)
+00006m At round: 22, avg_loss: 0.9178, lr: 0.009569
+00006m >> Global Model Test accuracy: 0.406300
+00006m round:23
+00006m #1: Layer='stage6.2.residual.6', Score=0.4722 (Cos Sim: 0.5278)
+00006m At round: 23, avg_loss: 0.8437, lr: 0.009550
+00006m >> Global Model Test accuracy: 0.425200
+00006m round:24
+00006m #1: Layer='stage6.2.residual.6', Score=0.3612 (Cos Sim: 0.6388)
+00006m At round: 24, avg_loss: 0.7951, lr: 0.009531
+00006m >> Global Model Test accuracy: 0.417200
+00006m round:25
+00006m #1: Layer='stage6.2.residual.6', Score=0.3967 (Cos Sim: 0.6033)
+00006m At round: 25, avg_loss: 0.6525, lr: 0.009512
+00007m >> Global Model Test accuracy: 0.443100
+00007m round:26
+00007m #1: Layer='stage6.2.residual.6', Score=0.3008 (Cos Sim: 0.6992)
+00007m At round: 26, avg_loss: 0.7047, lr: 0.009493
+00007m >> Global Model Test accuracy: 0.456700
+00007m round:27
+00007m #1: Layer='stage6.2.residual.6', Score=0.3047 (Cos Sim: 0.6953)
+00007m At round: 27, avg_loss: 0.6632, lr: 0.009474
+00007m >> Global Model Test accuracy: 0.400000
+00007m round:28
+00007m #1: Layer='stage6.2.residual.6', Score=0.3707 (Cos Sim: 0.6293)
+00007m At round: 28, avg_loss: 0.7846, lr: 0.009455
+00007m >> Global Model Test accuracy: 0.435800
+00007m round:29
+00007m #1: Layer='stage6.2.residual.6', Score=0.3334 (Cos Sim: 0.6666)
+00008m At round: 29, avg_loss: 0.7622, lr: 0.009436
+00008m At 29: last 10 acc: 0.42940000000000006
+00008m >> Global Model Test accuracy: 0.430100
+00008m round:30
+00008m #1: Layer='stage6.2.residual.6', Score=0.3283 (Cos Sim: 0.6717)
+00008m At round: 30, avg_loss: 0.7129, lr: 0.009417
+00008m >> Global Model Test accuracy: 0.426900
+00008m round:31
+00008m #1: Layer='stage6.2.residual.6', Score=0.3511 (Cos Sim: 0.6489)
+00008m At round: 31, avg_loss: 0.8690, lr: 0.009398
+00008m >> Global Model Test accuracy: 0.436100
+00008m round:32
+00008m #1: Layer='stage6.2.residual.6', Score=0.4441 (Cos Sim: 0.5559)
+00008m At round: 32, avg_loss: 0.9418, lr: 0.009379
+00008m >> Global Model Test accuracy: 0.439700
+00008m round:33
+00008m #1: Layer='stage6.2.residual.6', Score=0.4523 (Cos Sim: 0.5477)
+00008m At round: 33, avg_loss: 0.7832, lr: 0.009361
+00008m >> Global Model Test accuracy: 0.435700
+00008m round:34
+00008m #1: Layer='stage6.2.residual.6', Score=0.3851 (Cos Sim: 0.6149)
+00009m At round: 34, avg_loss: 0.6628, lr: 0.009342
+00009m >> Global Model Test accuracy: 0.460300
+00009m round:35
+00009m #1: Layer='stage6.2.residual.6', Score=0.2966 (Cos Sim: 0.7034)
+00009m At round: 35, avg_loss: 0.8628, lr: 0.009323
+00009m >> Global Model Test accuracy: 0.421100
+00009m round:36
+00009m #1: Layer='stage6.2.residual.6', Score=0.3945 (Cos Sim: 0.6055)
+00009m At round: 36, avg_loss: 0.8443, lr: 0.009305
+00009m >> Global Model Test accuracy: 0.462100
+00009m round:37
+00009m #1: Layer='stage6.2.residual.6', Score=0.3928 (Cos Sim: 0.6072)
+00010m At round: 37, avg_loss: 0.5919, lr: 0.009286
+00010m >> Global Model Test accuracy: 0.466500
+00010m round:38
+00010m #1: Layer='stage6.2.residual.6', Score=0.2843 (Cos Sim: 0.7157)
+00010m At round: 38, avg_loss: 0.5820, lr: 0.009267
+00010m >> Global Model Test accuracy: 0.454300
+00010m round:39
+00010m #1: Layer='stage6.2.residual.6', Score=0.2890 (Cos Sim: 0.7110)
+00010m At round: 39, avg_loss: 0.6392, lr: 0.009249
+00010m At 39: last 10 acc: 0.44803999999999994
+00010m >> Global Model Test accuracy: 0.477700
+00010m round:40
+00010m #1: Layer='stage6.2.residual.6', Score=0.3096 (Cos Sim: 0.6904)
+00010m At round: 40, avg_loss: 0.6254, lr: 0.009230
+00010m >> Global Model Test accuracy: 0.425100
+00010m round:41
+00010m #1: Layer='stage6.2.residual.6', Score=0.3574 (Cos Sim: 0.6426)
+00011m At round: 41, avg_loss: 0.6932, lr: 0.009212
+00011m >> Global Model Test accuracy: 0.485900
+00011m round:42
+00011m #1: Layer='stage6.2.residual.6', Score=0.3743 (Cos Sim: 0.6257)
+00011m At round: 42, avg_loss: 0.5589, lr: 0.009194
+00011m >> Global Model Test accuracy: 0.490100
+00011m round:43
+00011m #1: Layer='stage6.2.residual.6', Score=0.3560 (Cos Sim: 0.6440)
+00011m At round: 43, avg_loss: 0.5782, lr: 0.009175
+00011m >> Global Model Test accuracy: 0.505200
+00011m round:44
+00011m #1: Layer='stage6.2.residual.6', Score=0.3271 (Cos Sim: 0.6729)
+00011m At round: 44, avg_loss: 0.6896, lr: 0.009157
+00011m >> Global Model Test accuracy: 0.529500
+00011m round:45
+00011m #1: Layer='stage6.2.residual.6', Score=0.3897 (Cos Sim: 0.6103)
+00012m At round: 45, avg_loss: 0.7273, lr: 0.009138
+00012m >> Global Model Test accuracy: 0.487100
+00012m round:46
+00012m #1: Layer='stage6.2.residual.6', Score=0.3913 (Cos Sim: 0.6087)
+00012m At round: 46, avg_loss: 0.6540, lr: 0.009120
+00012m >> Global Model Test accuracy: 0.495900
+00012m round:47
+00012m #1: Layer='stage6.2.residual.6', Score=0.3616 (Cos Sim: 0.6384)
+00012m At round: 47, avg_loss: 0.7015, lr: 0.009102
+00012m >> Global Model Test accuracy: 0.482700
+00012m round:48
+00012m #1: Layer='stage6.2.residual.6', Score=0.3748 (Cos Sim: 0.6252)
+00012m At round: 48, avg_loss: 0.6221, lr: 0.009084
+00012m >> Global Model Test accuracy: 0.510000
+00012m round:49
+00012m #1: Layer='stage6.2.residual.6', Score=0.4045 (Cos Sim: 0.5955)
+00013m At round: 49, avg_loss: 0.8003, lr: 0.009066
+00013m At 49: last 10 acc: 0.49329999999999996
+00013m >> Global Model Test accuracy: 0.521500
+00013m round:50
+00013m #1: Layer='stage6.2.residual.6', Score=0.4700 (Cos Sim: 0.5300)
+00013m At round: 50, avg_loss: 0.6062, lr: 0.009047
+00013m >> Global Model Test accuracy: 0.516400
+00013m round:51
+00013m #1: Layer='stage6.2.residual.6', Score=0.3763 (Cos Sim: 0.6237)
+00013m At round: 51, avg_loss: 0.6379, lr: 0.009029
+00013m >> Global Model Test accuracy: 0.534700
+00013m round:52
+00013m #1: Layer='stage6.2.residual.6', Score=0.4260 (Cos Sim: 0.5740)
+00013m At round: 52, avg_loss: 0.6002, lr: 0.009011
+00013m >> Global Model Test accuracy: 0.509300
+00013m round:53
+00013m #1: Layer='stage6.2.residual.6', Score=0.3974 (Cos Sim: 0.6026)
+00014m At round: 53, avg_loss: 0.6385, lr: 0.008993
+00014m >> Global Model Test accuracy: 0.506600
+00014m round:54
+00014m #1: Layer='stage6.2.residual.6', Score=0.3794 (Cos Sim: 0.6206)
+00014m At round: 54, avg_loss: 0.6674, lr: 0.008975
+00014m >> Global Model Test accuracy: 0.515900
+00014m round:55
+00014m #1: Layer='stage6.2.residual.6', Score=0.3656 (Cos Sim: 0.6344)
+00014m At round: 55, avg_loss: 0.6235, lr: 0.008957
+00014m >> Global Model Test accuracy: 0.534900
+00014m round:56
+00014m #1: Layer='stage6.2.residual.6', Score=0.3939 (Cos Sim: 0.6061)
+00014m At round: 56, avg_loss: 0.5836, lr: 0.008939
+00014m >> Global Model Test accuracy: 0.522200
+00014m round:57
+00014m #1: Layer='stage6.2.residual.6', Score=0.3624 (Cos Sim: 0.6376)
+00015m At round: 57, avg_loss: 0.5913, lr: 0.008922
+00015m >> Global Model Test accuracy: 0.530700
+00015m round:58
+00015m #1: Layer='stage6.2.residual.6', Score=0.3746 (Cos Sim: 0.6254)
+00015m At round: 58, avg_loss: 0.6053, lr: 0.008904
+00015m >> Global Model Test accuracy: 0.538000
+00015m round:59
+00015m #1: Layer='stage6.2.residual.6', Score=0.4457 (Cos Sim: 0.5543)
+00015m At round: 59, avg_loss: 0.6843, lr: 0.008886
+00015m At 59: last 10 acc: 0.52442
+00015m >> Global Model Test accuracy: 0.535500
+00015m round:60
+00015m #1: Layer='stage6.2.residual.6', Score=0.3970 (Cos Sim: 0.6030)
+00015m At round: 60, avg_loss: 0.5616, lr: 0.008868
+00015m >> Global Model Test accuracy: 0.533500
+00015m round:61
+00015m #1: Layer='stage6.2.residual.6', Score=0.3582 (Cos Sim: 0.6418)
+00016m At round: 61, avg_loss: 0.4833, lr: 0.008850
+00016m >> Global Model Test accuracy: 0.525300
+00016m round:62
+00016m #1: Layer='stage6.2.residual.6', Score=0.3719 (Cos Sim: 0.6281)
+00016m At round: 62, avg_loss: 0.5835, lr: 0.008833
+00016m >> Global Model Test accuracy: 0.534000
+00016m round:63
+00016m #1: Layer='stage6.2.residual.6', Score=0.4315 (Cos Sim: 0.5685)
+00016m At round: 63, avg_loss: 0.4966, lr: 0.008815
+00016m >> Global Model Test accuracy: 0.488300
+00016m round:64
+00016m #1: Layer='stage6.2.residual.6', Score=0.3498 (Cos Sim: 0.6502)
+00016m At round: 64, avg_loss: 0.6138, lr: 0.008797
+00017m >> Global Model Test accuracy: 0.544000
+00017m round:65
+00017m #1: Layer='stage6.2.residual.6', Score=0.4330 (Cos Sim: 0.5670)
+00017m At round: 65, avg_loss: 0.5436, lr: 0.008780
+00017m >> Global Model Test accuracy: 0.557300
+00017m round:66
+00017m #1: Layer='stage6.2.residual.6', Score=0.4347 (Cos Sim: 0.5653)
+00017m At round: 66, avg_loss: 0.4931, lr: 0.008762
+00017m >> Global Model Test accuracy: 0.486000
+00017m round:67
+00017m #1: Layer='stage6.2.residual.6', Score=0.3595 (Cos Sim: 0.6405)
+00017m At round: 67, avg_loss: 0.5133, lr: 0.008745
+00017m >> Global Model Test accuracy: 0.498800
+00017m round:68
+00017m #1: Layer='stage6.2.residual.6', Score=0.3386 (Cos Sim: 0.6614)
+00018m At round: 68, avg_loss: 0.4673, lr: 0.008727
+00018m >> Global Model Test accuracy: 0.507200
+00018m round:69
+00018m #1: Layer='stage6.2.residual.6', Score=0.3479 (Cos Sim: 0.6521)
+00018m At round: 69, avg_loss: 0.5875, lr: 0.008710
+00018m At 69: last 10 acc: 0.52259
+00018m >> Global Model Test accuracy: 0.551500
+00018m round:70
+00018m #1: Layer='stage6.2.residual.6', Score=0.4366 (Cos Sim: 0.5634)
+00018m At round: 70, avg_loss: 0.5686, lr: 0.008692
+00018m >> Global Model Test accuracy: 0.534700
+00018m round:71
+00018m #1: Layer='stage6.2.residual.6', Score=0.4417 (Cos Sim: 0.5583)
+00018m At round: 71, avg_loss: 0.6863, lr: 0.008675
+00018m >> Global Model Test accuracy: 0.482300
+00018m round:72
+00018m #1: Layer='classifier', Score=0.4697 (Cos Sim: 0.5303)
+00019m At round: 72, avg_loss: 0.5109, lr: 0.008658
+00019m >> Global Model Test accuracy: 0.526400
+00019m round:73
+00019m #1: Layer='stage6.2.residual.6', Score=0.3830 (Cos Sim: 0.6170)
+00019m At round: 73, avg_loss: 0.6929, lr: 0.008640
+00019m >> Global Model Test accuracy: 0.549300
+00019m round:74
+00019m #1: Layer='stage6.2.residual.6', Score=0.4366 (Cos Sim: 0.5634)
+00019m At round: 74, avg_loss: 0.6400, lr: 0.008623
+00019m >> Global Model Test accuracy: 0.555600
+00019m round:75
+00019m #1: Layer='stage6.2.residual.6', Score=0.4752 (Cos Sim: 0.5248)
+00019m At round: 75, avg_loss: 0.4676, lr: 0.008606
+00019m >> Global Model Test accuracy: 0.525000
+00019m round:76
+00019m #1: Layer='stage6.2.residual.6', Score=0.4020 (Cos Sim: 0.5980)
+00020m At round: 76, avg_loss: 0.6124, lr: 0.008589
+00020m >> Global Model Test accuracy: 0.540100
+00020m round:77
+00020m #1: Layer='stage6.2.residual.6', Score=0.4276 (Cos Sim: 0.5724)
+00020m At round: 77, avg_loss: 0.6012, lr: 0.008571
+00020m >> Global Model Test accuracy: 0.507000
+00020m round:78
+00020m #1: Layer='stage6.2.residual.6', Score=0.4496 (Cos Sim: 0.5504)
+00020m At round: 78, avg_loss: 0.5110, lr: 0.008554
+00020m >> Global Model Test accuracy: 0.557400
+00020m round:79
+00020m #1: Layer='stage6.2.residual.6', Score=0.3874 (Cos Sim: 0.6126)
+00020m At round: 79, avg_loss: 0.4652, lr: 0.008537
+00020m At 79: last 10 acc: 0.53167
+00020m >> Global Model Test accuracy: 0.538900
+00020m round:80
+00020m #1: Layer='stage6.2.residual.6', Score=0.3608 (Cos Sim: 0.6392)
+00020m At round: 80, avg_loss: 0.6275, lr: 0.008520
+00020m >> Global Model Test accuracy: 0.545800
+00020m round:81
+00020m #1: Layer='stage6.2.residual.6', Score=0.4653 (Cos Sim: 0.5347)
+00021m At round: 81, avg_loss: 0.5235, lr: 0.008503
+00021m >> Global Model Test accuracy: 0.531400
+00021m round:82
+00021m #1: Layer='stage6.2.residual.6', Score=0.4265 (Cos Sim: 0.5735)
+00021m At round: 82, avg_loss: 0.5674, lr: 0.008486
+00021m >> Global Model Test accuracy: 0.563700
+00021m round:83
+00021m #1: Layer='stage6.2.residual.6', Score=0.3964 (Cos Sim: 0.6036)
+00021m At round: 83, avg_loss: 0.4882, lr: 0.008469
+00021m >> Global Model Test accuracy: 0.563700
+00021m round:84
+00021m #1: Layer='stage6.2.residual.6', Score=0.4287 (Cos Sim: 0.5713)
+00021m At round: 84, avg_loss: 0.4562, lr: 0.008452
+00021m >> Global Model Test accuracy: 0.544400
+00021m round:85
+00021m #1: Layer='stage6.2.residual.6', Score=0.4118 (Cos Sim: 0.5882)
+00022m At round: 85, avg_loss: 0.5346, lr: 0.008435
+00022m >> Global Model Test accuracy: 0.568700
+00022m round:86
+00022m #1: Layer='stage6.2.residual.6', Score=0.4169 (Cos Sim: 0.5831)
+00022m At round: 86, avg_loss: 0.5345, lr: 0.008418
+00022m >> Global Model Test accuracy: 0.536000
+00022m round:87
+00022m #1: Layer='stage6.2.residual.6', Score=0.3736 (Cos Sim: 0.6264)
+00022m At round: 87, avg_loss: 0.5680, lr: 0.008402
+00022m >> Global Model Test accuracy: 0.572600
+00022m round:88
+00022m #1: Layer='stage6.2.residual.6', Score=0.4862 (Cos Sim: 0.5138)
+00022m At round: 88, avg_loss: 0.5033, lr: 0.008385
+00022m >> Global Model Test accuracy: 0.533200
+00022m round:89
+00022m #1: Layer='stage6.2.residual.6', Score=0.4055 (Cos Sim: 0.5945)
+00023m At round: 89, avg_loss: 0.5952, lr: 0.008368
+00023m At 89: last 10 acc: 0.55248
+00023m >> Global Model Test accuracy: 0.565300
+00023m round:90
+00023m #1: Layer='stage6.2.residual.6', Score=0.4743 (Cos Sim: 0.5257)
+00023m At round: 90, avg_loss: 0.4015, lr: 0.008351
+00023m >> Global Model Test accuracy: 0.583800
+00023m round:91
+00023m #1: Layer='stage6.2.residual.6', Score=0.3888 (Cos Sim: 0.6112)
+00023m At round: 91, avg_loss: 0.4700, lr: 0.008334
+00023m >> Global Model Test accuracy: 0.585600
+00023m round:92
+00023m #1: Layer='stage6.2.residual.6', Score=0.3969 (Cos Sim: 0.6031)
+00023m At round: 92, avg_loss: 0.5228, lr: 0.008318
+00023m >> Global Model Test accuracy: 0.563300
+00023m round:93
+00023m #1: Layer='stage6.2.residual.6', Score=0.4510 (Cos Sim: 0.5490)
+00024m At round: 93, avg_loss: 0.4581, lr: 0.008301
+00024m >> Global Model Test accuracy: 0.561800
+00024m round:94
+00024m #1: Layer='stage6.2.residual.6', Score=0.3688 (Cos Sim: 0.6312)
+00024m At round: 94, avg_loss: 0.6066, lr: 0.008285
+00024m >> Global Model Test accuracy: 0.572900
+00024m round:95
+00024m #1: Layer='stage6.2.residual.6', Score=0.5267 (Cos Sim: 0.4733)
+00024m At round: 95, avg_loss: 0.4969, lr: 0.008268
+00024m >> Global Model Test accuracy: 0.564500
+00024m round:96
+00024m #1: Layer='stage6.2.residual.6', Score=0.4946 (Cos Sim: 0.5054)
+00024m At round: 96, avg_loss: 0.6379, lr: 0.008251
+00024m >> Global Model Test accuracy: 0.569100
+00024m round:97
+00024m #1: Layer='stage6.2.residual.6', Score=0.5062 (Cos Sim: 0.4938)
+00024m At round: 97, avg_loss: 0.4059, lr: 0.008235
+00025m >> Global Model Test accuracy: 0.565100
+00025m round:98
+00025m #1: Layer='stage6.2.residual.6', Score=0.3920 (Cos Sim: 0.6080)
+00025m At round: 98, avg_loss: 0.4968, lr: 0.008219
+00025m >> Global Model Test accuracy: 0.591900
+00025m round:99
+00025m #1: Layer='stage6.2.residual.6', Score=0.4106 (Cos Sim: 0.5894)
+00025m At round: 99, avg_loss: 0.4980, lr: 0.008202
+00025m At 99: last 10 acc: 0.57154
+00025m >> Global Model Test accuracy: 0.557400
+00025m round:100
+00025m #1: Layer='stage6.2.residual.6', Score=0.4555 (Cos Sim: 0.5445)
+00025m At round: 100, avg_loss: 0.5555, lr: 0.008186
+00025m >> Global Model Test accuracy: 0.563100
+00025m round:101
+00025m #1: Layer='stage6.2.residual.6', Score=0.4976 (Cos Sim: 0.5024)
+00025m At round: 101, avg_loss: 0.5830, lr: 0.008169
+00026m >> Global Model Test accuracy: 0.547400
+00026m round:102
+00026m #1: Layer='stage6.2.residual.6', Score=0.4499 (Cos Sim: 0.5501)
+00026m At round: 102, avg_loss: 0.6147, lr: 0.008153
+00026m >> Global Model Test accuracy: 0.567400
+00026m round:103
+00026m #1: Layer='stage6.2.residual.6', Score=0.4952 (Cos Sim: 0.5048)
+00026m At round: 103, avg_loss: 0.5124, lr: 0.008137
+00026m >> Global Model Test accuracy: 0.539700
+00026m round:104
+00026m #1: Layer='stage6.2.residual.6', Score=0.4009 (Cos Sim: 0.5991)
+00026m At round: 104, avg_loss: 0.4991, lr: 0.008120
+00026m >> Global Model Test accuracy: 0.574100
+00026m round:105
+00026m #1: Layer='stage6.2.residual.6', Score=0.4228 (Cos Sim: 0.5772)
+00026m At round: 105, avg_loss: 0.5336, lr: 0.008104
+00026m >> Global Model Test accuracy: 0.546600
+00026m round:106
+00026m #1: Layer='stage6.2.residual.6', Score=0.4579 (Cos Sim: 0.5421)
+00027m At round: 106, avg_loss: 0.5490, lr: 0.008088
+00027m >> Global Model Test accuracy: 0.550100
+00027m round:107
+00027m #1: Layer='stage6.2.residual.6', Score=0.4519 (Cos Sim: 0.5481)
+00027m At round: 107, avg_loss: 0.5923, lr: 0.008072
+00027m >> Global Model Test accuracy: 0.581600
+00027m round:108
+00027m #1: Layer='classifier', Score=0.4965 (Cos Sim: 0.5035)
+00027m At round: 108, avg_loss: 0.5722, lr: 0.008056
+00027m >> Global Model Test accuracy: 0.582400
+00027m round:109
+00027m #1: Layer='stage6.2.residual.6', Score=0.4947 (Cos Sim: 0.5053)
+00027m At round: 109, avg_loss: 0.3995, lr: 0.008039
+00027m At 109: last 10 acc: 0.56348
+00027m >> Global Model Test accuracy: 0.582400
+00027m round:110
+00027m #1: Layer='stage6.2.residual.6', Score=0.3797 (Cos Sim: 0.6203)
+00028m At round: 110, avg_loss: 0.4545, lr: 0.008023
+00028m >> Global Model Test accuracy: 0.570000
+00028m round:111
+00028m #1: Layer='stage6.2.residual.6', Score=0.4681 (Cos Sim: 0.5319)
+00028m At round: 111, avg_loss: 0.4267, lr: 0.008007
+00028m >> Global Model Test accuracy: 0.578300
+00028m round:112
+00028m #1: Layer='stage6.2.residual.6', Score=0.4101 (Cos Sim: 0.5899)
+00028m At round: 112, avg_loss: 0.6026, lr: 0.007991
+00028m >> Global Model Test accuracy: 0.592500
+00028m round:113
+00028m #1: Layer='stage6.2.residual.6', Score=0.5431 (Cos Sim: 0.4569)
+00028m At round: 113, avg_loss: 0.4490, lr: 0.007975
+00028m >> Global Model Test accuracy: 0.597800
+00028m round:114
+00028m #1: Layer='stage6.2.residual.6', Score=0.4879 (Cos Sim: 0.5121)
+00028m At round: 114, avg_loss: 0.4358, lr: 0.007959
+00028m >> Global Model Test accuracy: 0.601900
+00028m round:115
+00028m #1: Layer='stage6.2.residual.6', Score=0.4474 (Cos Sim: 0.5526)
+00029m At round: 115, avg_loss: 0.3722, lr: 0.007944
+00029m >> Global Model Test accuracy: 0.599400
+00029m round:116
+00029m #1: Layer='stage6.2.residual.6', Score=0.3835 (Cos Sim: 0.6165)
+00029m At round: 116, avg_loss: 0.5067, lr: 0.007928
+00029m >> Global Model Test accuracy: 0.545500
+00029m round:117
+00029m #1: Layer='stage6.2.residual.6', Score=0.4678 (Cos Sim: 0.5322)
+00029m At round: 117, avg_loss: 0.4211, lr: 0.007912
+00029m >> Global Model Test accuracy: 0.582500
+00029m round:118
+00029m #1: Layer='stage6.2.residual.6', Score=0.3900 (Cos Sim: 0.6100)
+00030m At round: 118, avg_loss: 0.4908, lr: 0.007896
+00030m >> Global Model Test accuracy: 0.602500
+00030m round:119
+00030m #1: Layer='stage6.2.residual.6', Score=0.4737 (Cos Sim: 0.5263)
+00030m At round: 119, avg_loss: 0.5352, lr: 0.007880
+00030m At 119: last 10 acc: 0.58366
+00030m >> Global Model Test accuracy: 0.566200
+00030m round:120
+00030m #1: Layer='classifier', Score=0.4390 (Cos Sim: 0.5610)
+00030m At round: 120, avg_loss: 0.4326, lr: 0.007864
+00030m >> Global Model Test accuracy: 0.589800
+00030m round:121
+00030m #1: Layer='stage6.2.residual.6', Score=0.4422 (Cos Sim: 0.5578)
+00030m At round: 121, avg_loss: 0.4566, lr: 0.007849
+00030m >> Global Model Test accuracy: 0.562400
+00030m round:122
+00030m #1: Layer='stage6.2.residual.6', Score=0.5084 (Cos Sim: 0.4916)
+00030m At round: 122, avg_loss: 0.4800, lr: 0.007833
+00031m >> Global Model Test accuracy: 0.548500
+00031m round:123
+00031m #1: Layer='stage6.2.residual.6', Score=0.4524 (Cos Sim: 0.5476)
+00031m At round: 123, avg_loss: 0.5463, lr: 0.007817
+00031m >> Global Model Test accuracy: 0.590400
+00031m round:124
+00031m #1: Layer='stage6.2.residual.6', Score=0.4850 (Cos Sim: 0.5150)
+00031m At round: 124, avg_loss: 0.3643, lr: 0.007802
+00031m >> Global Model Test accuracy: 0.572400
+00031m round:125
+00031m #1: Layer='stage6.2.residual.6', Score=0.3786 (Cos Sim: 0.6214)
+00031m At round: 125, avg_loss: 0.5098, lr: 0.007786
+00031m >> Global Model Test accuracy: 0.588400
+00031m round:126
+00031m #1: Layer='stage6.2.residual.6', Score=0.4718 (Cos Sim: 0.5282)
+00032m At round: 126, avg_loss: 0.3750, lr: 0.007770
+00032m >> Global Model Test accuracy: 0.582100
+00032m round:127
+00032m #1: Layer='stage6.2.residual.6', Score=0.4491 (Cos Sim: 0.5509)
+00032m At round: 127, avg_loss: 0.4397, lr: 0.007755
+00032m >> Global Model Test accuracy: 0.574400
+00032m round:128
+00032m #1: Layer='stage6.2.residual.6', Score=0.4694 (Cos Sim: 0.5306)
+00032m At round: 128, avg_loss: 0.4415, lr: 0.007739
+00032m >> Global Model Test accuracy: 0.602200
+00032m round:129
+00032m #1: Layer='pre.0', Score=0.4752 (Cos Sim: 0.5248)
+00032m At round: 129, avg_loss: 0.4227, lr: 0.007724
+00032m At 129: last 10 acc: 0.5807
+00032m >> Global Model Test accuracy: 0.596400
+00032m round:130
+00032m #1: Layer='stage6.2.residual.6', Score=0.4619 (Cos Sim: 0.5381)
+00032m At round: 130, avg_loss: 0.4379, lr: 0.007709
+00033m >> Global Model Test accuracy: 0.608200
+00033m round:131
+00033m #1: Layer='stage6.2.residual.6', Score=0.4413 (Cos Sim: 0.5587)
+00033m At round: 131, avg_loss: 0.4763, lr: 0.007693
+00033m >> Global Model Test accuracy: 0.603200
+00033m round:132
+00033m #1: Layer='stage6.2.residual.6', Score=0.4491 (Cos Sim: 0.5509)
+00033m At round: 132, avg_loss: 0.4272, lr: 0.007678
+00033m >> Global Model Test accuracy: 0.594300
+00033m round:133
+00033m #1: Layer='stage6.2.residual.6', Score=0.4556 (Cos Sim: 0.5444)
+00033m At round: 133, avg_loss: 0.4267, lr: 0.007662
+00033m >> Global Model Test accuracy: 0.580900
+00033m round:134
+00033m #1: Layer='stage6.2.residual.6', Score=0.4628 (Cos Sim: 0.5372)
+00034m At round: 134, avg_loss: 0.4998, lr: 0.007647
+00034m >> Global Model Test accuracy: 0.569300
+00034m round:135
+00034m #1: Layer='stage6.2.residual.6', Score=0.4918 (Cos Sim: 0.5082)
+00034m At round: 135, avg_loss: 0.4458, lr: 0.007632
+00034m >> Global Model Test accuracy: 0.633100
+00034m round:136
+00034m #1: Layer='stage6.2.residual.6', Score=0.5381 (Cos Sim: 0.4619)
+00034m At round: 136, avg_loss: 0.4479, lr: 0.007616
+00034m >> Global Model Test accuracy: 0.586700
+00034m round:137
+00034m #1: Layer='stage6.2.residual.6', Score=0.4940 (Cos Sim: 0.5060)
+00034m At round: 137, avg_loss: 0.4604, lr: 0.007601
+00034m >> Global Model Test accuracy: 0.607300
+00034m round:138
+00034m #1: Layer='stage6.2.residual.6', Score=0.4502 (Cos Sim: 0.5498)
+00035m At round: 138, avg_loss: 0.4134, lr: 0.007586
+00035m >> Global Model Test accuracy: 0.631300
+00035m round:139
+00035m #1: Layer='stage6.2.residual.6', Score=0.4779 (Cos Sim: 0.5221)
+00035m At round: 139, avg_loss: 0.5168, lr: 0.007571
+00035m At 139: last 10 acc: 0.6021899999999999
+00035m >> Global Model Test accuracy: 0.607600
+00035m round:140
+00035m #1: Layer='stage6.2.residual.6', Score=0.5465 (Cos Sim: 0.4535)
+00035m At round: 140, avg_loss: 0.3920, lr: 0.007556
+00035m >> Global Model Test accuracy: 0.600400
+00035m round:141
+00035m #1: Layer='stage6.2.residual.6', Score=0.4973 (Cos Sim: 0.5027)
+00035m At round: 141, avg_loss: 0.4668, lr: 0.007541
+00035m >> Global Model Test accuracy: 0.580000
+00035m round:142
+00035m #1: Layer='stage6.2.residual.6', Score=0.4990 (Cos Sim: 0.5010)
+00035m At round: 142, avg_loss: 0.4296, lr: 0.007526
+00036m >> Global Model Test accuracy: 0.587400
+00036m round:143
+00036m #1: Layer='stage6.2.residual.6', Score=0.5255 (Cos Sim: 0.4745)
+00036m At round: 143, avg_loss: 0.4149, lr: 0.007510
+00036m >> Global Model Test accuracy: 0.621100
+00036m round:144
+00036m #1: Layer='stage6.2.residual.6', Score=0.4366 (Cos Sim: 0.5634)
+00036m At round: 144, avg_loss: 0.4194, lr: 0.007495
+00036m >> Global Model Test accuracy: 0.623100
+00036m round:145
+00036m #1: Layer='stage6.2.residual.6', Score=0.5087 (Cos Sim: 0.4913)
+00036m At round: 145, avg_loss: 0.4523, lr: 0.007480
+00036m >> Global Model Test accuracy: 0.619600
+00036m round:146
+00036m #1: Layer='stage6.2.residual.6', Score=0.4907 (Cos Sim: 0.5093)
+00037m At round: 146, avg_loss: 0.4517, lr: 0.007466
+00037m >> Global Model Test accuracy: 0.595100
+00037m round:147
+00037m #1: Layer='stage6.2.residual.6', Score=0.4941 (Cos Sim: 0.5059)
+00037m At round: 147, avg_loss: 0.4725, lr: 0.007451
+00037m >> Global Model Test accuracy: 0.604500
+00037m round:148
+00037m #1: Layer='pre.0', Score=0.4456 (Cos Sim: 0.5544)
+00037m At round: 148, avg_loss: 0.5332, lr: 0.007436
+00037m >> Global Model Test accuracy: 0.558600
+00037m round:149
+00037m #1: Layer='stage6.2.residual.6', Score=0.5677 (Cos Sim: 0.4323)
+00037m At round: 149, avg_loss: 0.3973, lr: 0.007421
+00037m At 149: last 10 acc: 0.5979600000000002
+00037m >> Global Model Test accuracy: 0.589800
+00037m round:150
+00037m #1: Layer='stage6.2.residual.6', Score=0.4572 (Cos Sim: 0.5428)
+00038m At round: 150, avg_loss: 0.3575, lr: 0.007406
+00038m >> Global Model Test accuracy: 0.543200
+00038m round:151
+00038m #1: Layer='stage6.2.residual.6', Score=0.4714 (Cos Sim: 0.5286)
+00038m At round: 151, avg_loss: 0.4332, lr: 0.007391
+00038m >> Global Model Test accuracy: 0.616900
+00038m round:152
+00038m #1: Layer='stage6.2.residual.6', Score=0.5456 (Cos Sim: 0.4544)
+00038m At round: 152, avg_loss: 0.3904, lr: 0.007376
+00038m >> Global Model Test accuracy: 0.623400
+00038m round:153
+00038m #1: Layer='stage6.2.residual.6', Score=0.4687 (Cos Sim: 0.5313)
+00038m At round: 153, avg_loss: 0.3391, lr: 0.007362
+00038m >> Global Model Test accuracy: 0.616000
+00038m round:154
+00038m #1: Layer='stage6.2.residual.6', Score=0.4533 (Cos Sim: 0.5467)
+00039m At round: 154, avg_loss: 0.3152, lr: 0.007347
+00039m >> Global Model Test accuracy: 0.617500
+00039m round:155
+00039m #1: Layer='stage6.2.residual.6', Score=0.4531 (Cos Sim: 0.5469)
+00039m At round: 155, avg_loss: 0.3459, lr: 0.007332
+00039m >> Global Model Test accuracy: 0.608600
+00039m round:156
+00039m #1: Layer='stage6.2.residual.6', Score=0.4767 (Cos Sim: 0.5233)
+00039m At round: 156, avg_loss: 0.4152, lr: 0.007318
+00039m >> Global Model Test accuracy: 0.625900
+00039m round:157
+00039m #1: Layer='stage6.2.residual.6', Score=0.5028 (Cos Sim: 0.4972)
+00039m At round: 157, avg_loss: 0.4724, lr: 0.007303
+00039m >> Global Model Test accuracy: 0.618800
+00039m round:158
+00039m #1: Layer='stage6.2.residual.6', Score=0.5261 (Cos Sim: 0.4739)
+00040m At round: 158, avg_loss: 0.3880, lr: 0.007288
+00040m >> Global Model Test accuracy: 0.611200
+00040m round:159
+00040m #1: Layer='stage6.2.residual.6', Score=0.4968 (Cos Sim: 0.5032)
+00040m At round: 159, avg_loss: 0.4777, lr: 0.007274
+00040m At 159: last 10 acc: 0.6100200000000001
+00040m >> Global Model Test accuracy: 0.618700
+00040m round:160
+00040m #1: Layer='classifier', Score=0.5598 (Cos Sim: 0.4402)
+00040m At round: 160, avg_loss: 0.2919, lr: 0.007259
+00040m >> Global Model Test accuracy: 0.608600
+00040m round:161
+00040m #1: Layer='stage6.2.residual.6', Score=0.4571 (Cos Sim: 0.5429)
+00040m At round: 161, avg_loss: 0.4246, lr: 0.007245
+00040m >> Global Model Test accuracy: 0.589400
+00040m round:162
+00040m #1: Layer='stage6.2.residual.6', Score=0.4886 (Cos Sim: 0.5114)
+00041m At round: 162, avg_loss: 0.3111, lr: 0.007230
+00041m >> Global Model Test accuracy: 0.569100
+00041m round:163
+00041m #1: Layer='stage6.2.residual.6', Score=0.4568 (Cos Sim: 0.5432)
+00041m At round: 163, avg_loss: 0.3401, lr: 0.007216
+00041m >> Global Model Test accuracy: 0.570300
+00041m round:164
+00041m #1: Layer='stage6.2.residual.6', Score=0.4627 (Cos Sim: 0.5373)
+00041m At round: 164, avg_loss: 0.4001, lr: 0.007201
+00041m >> Global Model Test accuracy: 0.646700
+00041m round:165
+00041m #1: Layer='stage6.2.residual.6', Score=0.4924 (Cos Sim: 0.5076)
+00041m At round: 165, avg_loss: 0.3576, lr: 0.007187
+00041m >> Global Model Test accuracy: 0.622400
+00041m round:166
+00041m #1: Layer='stage6.2.residual.6', Score=0.4767 (Cos Sim: 0.5233)
+00042m At round: 166, avg_loss: 0.3911, lr: 0.007172
+00042m >> Global Model Test accuracy: 0.617900
+00042m round:167
+00042m #1: Layer='stage6.2.residual.6', Score=0.5222 (Cos Sim: 0.4778)
+00042m At round: 167, avg_loss: 0.4048, lr: 0.007158
+00042m >> Global Model Test accuracy: 0.590300
+00042m round:168
+00042m #1: Layer='stage6.2.residual.6', Score=0.5219 (Cos Sim: 0.4781)
+00042m At round: 168, avg_loss: 0.4374, lr: 0.007144
+00042m >> Global Model Test accuracy: 0.640700
+00042m round:169
+00042m #1: Layer='stage6.2.residual.6', Score=0.5589 (Cos Sim: 0.4411)
+00042m At round: 169, avg_loss: 0.4694, lr: 0.007130
+00042m At 169: last 10 acc: 0.6056
+00042m >> Global Model Test accuracy: 0.600600
+00042m round:170
+00042m #1: Layer='stage6.2.residual.6', Score=0.5491 (Cos Sim: 0.4509)
+00043m At round: 170, avg_loss: 0.3988, lr: 0.007115
+00043m >> Global Model Test accuracy: 0.596200
+00043m round:171
+00043m #1: Layer='stage6.2.residual.6', Score=0.5581 (Cos Sim: 0.4419)
+00043m At round: 171, avg_loss: 0.5496, lr: 0.007101
+00043m >> Global Model Test accuracy: 0.614200
+00043m round:172
+00043m #1: Layer='classifier', Score=0.4210 (Cos Sim: 0.5790)
+00043m At round: 172, avg_loss: 0.3243, lr: 0.007087
+00043m >> Global Model Test accuracy: 0.595800
+00043m round:173
+00043m #1: Layer='stage6.2.residual.6', Score=0.4827 (Cos Sim: 0.5173)
+00043m At round: 173, avg_loss: 0.3544, lr: 0.007073
+00043m >> Global Model Test accuracy: 0.597100
+00043m round:174
+00043m #1: Layer='stage6.2.residual.6', Score=0.4678 (Cos Sim: 0.5322)
+00043m At round: 174, avg_loss: 0.5990, lr: 0.007059
+00044m >> Global Model Test accuracy: 0.608600
+00044m round:175
+00044m #1: Layer='classifier', Score=0.4454 (Cos Sim: 0.5546)
+00044m At round: 175, avg_loss: 0.3379, lr: 0.007044
+00044m >> Global Model Test accuracy: 0.612200
+00044m round:176
+00044m #1: Layer='stage6.2.residual.6', Score=0.4922 (Cos Sim: 0.5078)
+00044m At round: 176, avg_loss: 0.4412, lr: 0.007030
+00044m >> Global Model Test accuracy: 0.599900
+00044m round:177
+00044m #1: Layer='stage6.2.residual.6', Score=0.5376 (Cos Sim: 0.4624)
+00044m At round: 177, avg_loss: 0.4486, lr: 0.007016
+00044m >> Global Model Test accuracy: 0.627500
+00044m round:178
+00044m #1: Layer='stage6.2.residual.6', Score=0.5097 (Cos Sim: 0.4903)
+00045m At round: 178, avg_loss: 0.2637, lr: 0.007002
+00045m >> Global Model Test accuracy: 0.635300
+00045m round:179
+00045m #1: Layer='stage6.2.residual.6', Score=0.4558 (Cos Sim: 0.5442)
+00045m At round: 179, avg_loss: 0.2535, lr: 0.006988
+00045m At 179: last 10 acc: 0.6102399999999999
+00045m >> Global Model Test accuracy: 0.615600
+00045m round:180
+00045m #1: Layer='stage6.2.residual.6', Score=0.4865 (Cos Sim: 0.5135)
+00045m At round: 180, avg_loss: 0.3421, lr: 0.006974
+00045m >> Global Model Test accuracy: 0.610500
+00045m round:181
+00045m #1: Layer='stage6.2.residual.6', Score=0.4792 (Cos Sim: 0.5208)
+00045m At round: 181, avg_loss: 0.4181, lr: 0.006960
+00045m >> Global Model Test accuracy: 0.595700
+00045m round:182
+00045m #1: Layer='stage6.2.residual.6', Score=0.5770 (Cos Sim: 0.4230)
+00046m At round: 182, avg_loss: 0.4159, lr: 0.006946
+00046m >> Global Model Test accuracy: 0.614600
+00046m round:183
+00046m #1: Layer='stage6.2.residual.6', Score=0.5391 (Cos Sim: 0.4609)
+00046m At round: 183, avg_loss: 0.2843, lr: 0.006932
+00046m >> Global Model Test accuracy: 0.596900
+00046m round:184
+00046m #1: Layer='stage6.2.residual.6', Score=0.4965 (Cos Sim: 0.5035)
+00046m At round: 184, avg_loss: 0.3181, lr: 0.006919
+00046m >> Global Model Test accuracy: 0.627200
+00046m round:185
+00046m #1: Layer='stage6.2.residual.6', Score=0.4963 (Cos Sim: 0.5037)
+00046m At round: 185, avg_loss: 0.3259, lr: 0.006905
+00046m >> Global Model Test accuracy: 0.627600
+00046m round:186
+00046m #1: Layer='stage6.2.residual.6', Score=0.5274 (Cos Sim: 0.4726)
+00047m At round: 186, avg_loss: 0.3516, lr: 0.006891
+00047m >> Global Model Test accuracy: 0.617100
+00047m round:187
+00047m #1: Layer='stage6.2.residual.6', Score=0.5416 (Cos Sim: 0.4584)
+00047m At round: 187, avg_loss: 0.4398, lr: 0.006877
+00047m >> Global Model Test accuracy: 0.604800
+00047m round:188
+00047m #1: Layer='pre.0', Score=0.4249 (Cos Sim: 0.5751)
+00047m At round: 188, avg_loss: 0.2887, lr: 0.006863
+00047m >> Global Model Test accuracy: 0.574000
+00047m round:189
+00047m #1: Layer='stage6.2.residual.6', Score=0.4680 (Cos Sim: 0.5320)
+00047m At round: 189, avg_loss: 0.4302, lr: 0.006850
+00047m At 189: last 10 acc: 0.61225
+00047m >> Global Model Test accuracy: 0.654100
+00047m round:190
+00047m #1: Layer='pre.0', Score=0.4929 (Cos Sim: 0.5071)
+00048m At round: 190, avg_loss: 0.3719, lr: 0.006836
+00048m >> Global Model Test accuracy: 0.581200
+00048m round:191
+00048m #1: Layer='stage6.2.residual.6', Score=0.5259 (Cos Sim: 0.4741)
+00048m At round: 191, avg_loss: 0.4164, lr: 0.006822
+00048m >> Global Model Test accuracy: 0.616700
+00048m round:192
+00048m #1: Layer='classifier', Score=0.4645 (Cos Sim: 0.5355)
+00048m At round: 192, avg_loss: 0.3788, lr: 0.006809
+00048m >> Global Model Test accuracy: 0.633300
+00048m round:193
+00048m #1: Layer='stage6.2.residual.6', Score=0.4972 (Cos Sim: 0.5028)
+00048m At round: 193, avg_loss: 0.4417, lr: 0.006795
+00048m >> Global Model Test accuracy: 0.626000
+00048m round:194
+00048m #1: Layer='stage6.2.residual.6', Score=0.5643 (Cos Sim: 0.4357)
+00049m At round: 194, avg_loss: 0.3640, lr: 0.006781
+00049m >> Global Model Test accuracy: 0.606200
+00049m round:195
+00049m #1: Layer='stage6.2.residual.6', Score=0.5264 (Cos Sim: 0.4736)
+00049m At round: 195, avg_loss: 0.3623, lr: 0.006768
+00049m >> Global Model Test accuracy: 0.655700
+00049m round:196
+00049m #1: Layer='stage6.2.residual.6', Score=0.5174 (Cos Sim: 0.4826)
+00049m At round: 196, avg_loss: 0.3619, lr: 0.006754
+00049m >> Global Model Test accuracy: 0.652300
+00049m round:197
+00049m #1: Layer='stage6.2.residual.6', Score=0.5224 (Cos Sim: 0.4776)
+00049m At round: 197, avg_loss: 0.4450, lr: 0.006741
+00049m >> Global Model Test accuracy: 0.635300
+00049m round:198
+00049m #1: Layer='stage6.2.residual.6', Score=0.5829 (Cos Sim: 0.4171)
+00050m At round: 198, avg_loss: 0.4083, lr: 0.006727
+00050m >> Global Model Test accuracy: 0.623800
+00050m round:199
+00050m #1: Layer='stage6.2.residual.6', Score=0.5013 (Cos Sim: 0.4987)
+00050m At round: 199, avg_loss: 0.4336, lr: 0.006714
+00050m At 199: last 10 acc: 0.62705
+00050m >> Global Model Test accuracy: 0.640000
+00050m round:200
+00050m #1: Layer='stage6.2.residual.6', Score=0.5634 (Cos Sim: 0.4366)
+00050m At round: 200, avg_loss: 0.3768, lr: 0.006701
+00050m >> Global Model Test accuracy: 0.601100
+00050m round:201
+00050m #1: Layer='stage6.2.residual.6', Score=0.5402 (Cos Sim: 0.4598)
+00050m At round: 201, avg_loss: 0.2926, lr: 0.006687
+00050m >> Global Model Test accuracy: 0.621900
+00050m round:202
+00050m #1: Layer='stage6.2.residual.6', Score=0.5147 (Cos Sim: 0.4853)
+00051m At round: 202, avg_loss: 0.3274, lr: 0.006674
+00051m >> Global Model Test accuracy: 0.643900
+00051m round:203
+00051m #1: Layer='stage6.2.residual.6', Score=0.5190 (Cos Sim: 0.4810)
+00051m At round: 203, avg_loss: 0.4962, lr: 0.006660
+00051m >> Global Model Test accuracy: 0.642900
+00051m round:204
+00051m #1: Layer='stage6.2.residual.6', Score=0.5883 (Cos Sim: 0.4117)
+00051m At round: 204, avg_loss: 0.4060, lr: 0.006647
+00051m >> Global Model Test accuracy: 0.641300
+00051m round:205
+00051m #1: Layer='pre.0', Score=0.5612 (Cos Sim: 0.4388)
+00051m At round: 205, avg_loss: 0.4026, lr: 0.006634
+00051m >> Global Model Test accuracy: 0.659100
+00051m round:206
+00051m #1: Layer='classifier', Score=0.5026 (Cos Sim: 0.4974)
+00052m At round: 206, avg_loss: 0.3454, lr: 0.006621
+00052m >> Global Model Test accuracy: 0.640400
+00052m round:207
+00052m #1: Layer='stage6.2.residual.6', Score=0.5716 (Cos Sim: 0.4284)
+00052m At round: 207, avg_loss: 0.3270, lr: 0.006607
+00052m >> Global Model Test accuracy: 0.644500
+00052m round:208
+00052m #1: Layer='stage6.2.residual.6', Score=0.5398 (Cos Sim: 0.4602)
+00052m At round: 208, avg_loss: 0.3001, lr: 0.006594
+00052m >> Global Model Test accuracy: 0.623800
+00052m round:209
+00052m #1: Layer='stage6.2.residual.6', Score=0.5498 (Cos Sim: 0.4502)
+00052m At round: 209, avg_loss: 0.2856, lr: 0.006581
+00053m At 209: last 10 acc: 0.63736
+00053m >> Global Model Test accuracy: 0.654700
+00053m round:210
+00053m #1: Layer='stage6.2.residual.6', Score=0.5115 (Cos Sim: 0.4885)
+00053m At round: 210, avg_loss: 0.2828, lr: 0.006568
+00053m >> Global Model Test accuracy: 0.618600
+00053m round:211
+00053m #1: Layer='stage6.2.residual.6', Score=0.5094 (Cos Sim: 0.4906)
+00053m At round: 211, avg_loss: 0.5020, lr: 0.006555
+00053m >> Global Model Test accuracy: 0.638800
+00053m round:212
+00053m #1: Layer='classifier', Score=0.4996 (Cos Sim: 0.5004)
+00053m At round: 212, avg_loss: 0.4032, lr: 0.006541
+00053m >> Global Model Test accuracy: 0.648100
+00053m round:213
+00053m #1: Layer='classifier', Score=0.5462 (Cos Sim: 0.4538)
+00054m At round: 213, avg_loss: 0.3273, lr: 0.006528
+00054m >> Global Model Test accuracy: 0.617200
+00054m round:214
+00054m #1: Layer='pre.0', Score=0.5383 (Cos Sim: 0.4617)
+00054m At round: 214, avg_loss: 0.3357, lr: 0.006515
+00054m >> Global Model Test accuracy: 0.625900
+00054m round:215
+00054m #1: Layer='stage6.2.residual.6', Score=0.5356 (Cos Sim: 0.4644)
+00054m At round: 215, avg_loss: 0.4168, lr: 0.006502
+00054m >> Global Model Test accuracy: 0.646900
+00054m round:216
+00054m #1: Layer='stage6.2.residual.6', Score=0.5527 (Cos Sim: 0.4473)
+00054m At round: 216, avg_loss: 0.2846, lr: 0.006489
+00054m >> Global Model Test accuracy: 0.644300
+00054m round:217
+00054m #1: Layer='stage6.2.residual.6', Score=0.5211 (Cos Sim: 0.4789)
+00055m At round: 217, avg_loss: 0.3836, lr: 0.006476
+00055m >> Global Model Test accuracy: 0.665000
+00055m round:218
+00055m #1: Layer='stage6.2.residual.6', Score=0.5957 (Cos Sim: 0.4043)
+00055m At round: 218, avg_loss: 0.4705, lr: 0.006463
+00055m >> Global Model Test accuracy: 0.674500
+00055m round:219
+00055m #1: Layer='classifier', Score=0.5549 (Cos Sim: 0.4451)
+00055m At round: 219, avg_loss: 0.2903, lr: 0.006450
+00055m At 219: last 10 acc: 0.64424
+00055m >> Global Model Test accuracy: 0.663100
+00055m round:220
+00055m #1: Layer='stage6.2.residual.6', Score=0.5383 (Cos Sim: 0.4617)
+00055m At round: 220, avg_loss: 0.3007, lr: 0.006438
+00055m >> Global Model Test accuracy: 0.629900
+00055m round:221
+00055m #1: Layer='stage6.2.residual.6', Score=0.5399 (Cos Sim: 0.4601)
+00056m At round: 221, avg_loss: 0.3824, lr: 0.006425
+00056m >> Global Model Test accuracy: 0.648500
+00056m round:222
+00056m #1: Layer='stage6.2.residual.6', Score=0.5892 (Cos Sim: 0.4108)
+00056m At round: 222, avg_loss: 0.2640, lr: 0.006412
+00056m >> Global Model Test accuracy: 0.643900
+00056m round:223
+00056m #1: Layer='stage6.2.residual.6', Score=0.5318 (Cos Sim: 0.4682)
+00056m At round: 223, avg_loss: 0.3330, lr: 0.006399
+00056m >> Global Model Test accuracy: 0.608300
+00056m round:224
+00056m #1: Layer='stage6.2.residual.6', Score=0.5532 (Cos Sim: 0.4468)
+00056m At round: 224, avg_loss: 0.3152, lr: 0.006386
+00056m >> Global Model Test accuracy: 0.666300
+00056m round:225
+00056m #1: Layer='stage6.2.residual.6', Score=0.5480 (Cos Sim: 0.4520)
+00057m At round: 225, avg_loss: 0.3981, lr: 0.006373
+00057m >> Global Model Test accuracy: 0.646100
+00057m round:226
+00057m #1: Layer='stage6.2.residual.6', Score=0.5925 (Cos Sim: 0.4075)
+00057m At round: 226, avg_loss: 0.3362, lr: 0.006361
+00057m >> Global Model Test accuracy: 0.654000
+00057m round:227
+00057m #1: Layer='stage6.2.residual.6', Score=0.5382 (Cos Sim: 0.4618)
+00057m At round: 227, avg_loss: 0.3813, lr: 0.006348
+00057m >> Global Model Test accuracy: 0.650600
+00057m round:228
+00057m #1: Layer='stage6.2.residual.6', Score=0.5758 (Cos Sim: 0.4242)
+00057m At round: 228, avg_loss: 0.3207, lr: 0.006335
+00057m >> Global Model Test accuracy: 0.646800
+00057m round:229
+00057m #1: Layer='classifier', Score=0.5201 (Cos Sim: 0.4799)
+00058m At round: 229, avg_loss: 0.3738, lr: 0.006323
+00058m At 229: last 10 acc: 0.6403899999999999
+00058m >> Global Model Test accuracy: 0.609500
+00058m round:230
+00058m #1: Layer='stage6.2.residual.6', Score=0.5301 (Cos Sim: 0.4699)
+00058m At round: 230, avg_loss: 0.2972, lr: 0.006310
+00058m >> Global Model Test accuracy: 0.626600
+00058m round:231
+00058m #1: Layer='stage6.2.residual.6', Score=0.5444 (Cos Sim: 0.4556)
+00058m At round: 231, avg_loss: 0.3301, lr: 0.006297
+00058m >> Global Model Test accuracy: 0.637600
+00058m round:232
+00058m #1: Layer='stage6.2.residual.6', Score=0.5533 (Cos Sim: 0.4467)
+00058m At round: 232, avg_loss: 0.4034, lr: 0.006285
+00058m >> Global Model Test accuracy: 0.615000
+00058m round:233
+00058m #1: Layer='stage6.2.residual.6', Score=0.6007 (Cos Sim: 0.3993)
+00059m At round: 233, avg_loss: 0.3298, lr: 0.006272
+00059m >> Global Model Test accuracy: 0.637500
+00059m round:234
+00059m #1: Layer='stage6.2.residual.6', Score=0.5676 (Cos Sim: 0.4324)
+00059m At round: 234, avg_loss: 0.2991, lr: 0.006260
+00059m >> Global Model Test accuracy: 0.643200
+00059m round:235
+00059m #1: Layer='stage6.2.residual.6', Score=0.5644 (Cos Sim: 0.4356)
+00059m At round: 235, avg_loss: 0.2939, lr: 0.006247
+00059m >> Global Model Test accuracy: 0.655500
+00059m round:236
+00059m #1: Layer='pre.0', Score=0.5546 (Cos Sim: 0.4454)
+00059m At round: 236, avg_loss: 0.4356, lr: 0.006235
+00059m >> Global Model Test accuracy: 0.630000
+00059m round:237
+00059m #1: Layer='classifier', Score=0.5000 (Cos Sim: 0.5000)
+00059m At round: 237, avg_loss: 0.2994, lr: 0.006222
+00060m >> Global Model Test accuracy: 0.648500
+00060m round:238
+00060m #1: Layer='stage6.2.residual.6', Score=0.5551 (Cos Sim: 0.4449)
+00060m At round: 238, avg_loss: 0.3136, lr: 0.006210
+00060m >> Global Model Test accuracy: 0.656600
+00060m round:239
+00060m #1: Layer='stage6.2.residual.6', Score=0.5691 (Cos Sim: 0.4309)
+00060m At round: 239, avg_loss: 0.3172, lr: 0.006197
+00060m At 239: last 10 acc: 0.63792
+00060m >> Global Model Test accuracy: 0.628700
+00060m round:240
+00060m #1: Layer='stage1.residual.3', Score=0.5384 (Cos Sim: 0.4616)
+00060m At round: 240, avg_loss: 0.3677, lr: 0.006185
+00060m >> Global Model Test accuracy: 0.663700
+00060m round:241
+00060m #1: Layer='classifier', Score=0.5213 (Cos Sim: 0.4787)
+00061m At round: 241, avg_loss: 0.4035, lr: 0.006172
+00061m >> Global Model Test accuracy: 0.669200
+00061m round:242
+00061m #1: Layer='classifier', Score=0.5172 (Cos Sim: 0.4828)
+00061m At round: 242, avg_loss: 0.3623, lr: 0.006160
+00061m >> Global Model Test accuracy: 0.657700
+00061m round:243
+00061m #1: Layer='pre.0', Score=0.5905 (Cos Sim: 0.4095)
+00061m At round: 243, avg_loss: 0.2425, lr: 0.006148
+00061m >> Global Model Test accuracy: 0.626700
+00061m round:244
+00061m #1: Layer='stage6.2.residual.6', Score=0.5293 (Cos Sim: 0.4707)
+00061m At round: 244, avg_loss: 0.2443, lr: 0.006136
+00061m >> Global Model Test accuracy: 0.626800
+00061m round:245
+00061m #1: Layer='classifier', Score=0.4677 (Cos Sim: 0.5323)
+00061m At round: 245, avg_loss: 0.3465, lr: 0.006123
+00062m >> Global Model Test accuracy: 0.613800
+00062m round:246
+00062m #1: Layer='stage6.2.residual.6', Score=0.5833 (Cos Sim: 0.4167)
+00062m At round: 246, avg_loss: 0.2904, lr: 0.006111
+00062m >> Global Model Test accuracy: 0.614300
+00062m round:247
+00062m #1: Layer='classifier', Score=0.5638 (Cos Sim: 0.4362)
+00062m At round: 247, avg_loss: 0.3078, lr: 0.006099
+00062m >> Global Model Test accuracy: 0.634900
+00062m round:248
+00062m #1: Layer='stage6.2.residual.6', Score=0.5898 (Cos Sim: 0.4102)
+00062m At round: 248, avg_loss: 0.3614, lr: 0.006087
+00062m >> Global Model Test accuracy: 0.646200
+00062m round:249
+00062m #1: Layer='stage6.2.residual.6', Score=0.5877 (Cos Sim: 0.4123)
+00062m At round: 249, avg_loss: 0.3414, lr: 0.006074
+00062m At 249: last 10 acc: 0.6394900000000001
+00062m >> Global Model Test accuracy: 0.641600
+00062m round:250
+00062m #1: Layer='stage6.2.residual.6', Score=0.5738 (Cos Sim: 0.4262)
+00063m At round: 250, avg_loss: 0.3450, lr: 0.006062
+00063m >> Global Model Test accuracy: 0.665300
+00063m round:251
+00063m #1: Layer='stage1.residual.0', Score=0.5961 (Cos Sim: 0.4039)
+00063m At round: 251, avg_loss: 0.3148, lr: 0.006050
+00063m >> Global Model Test accuracy: 0.617700
+00063m round:252
+00063m #1: Layer='stage6.2.residual.6', Score=0.5403 (Cos Sim: 0.4597)
+00063m At round: 252, avg_loss: 0.3759, lr: 0.006038
+00063m >> Global Model Test accuracy: 0.650800
+00063m round:253
+00063m #1: Layer='classifier', Score=0.5331 (Cos Sim: 0.4669)
+00063m At round: 253, avg_loss: 0.2900, lr: 0.006026
+00063m >> Global Model Test accuracy: 0.650600
+00063m round:254
+00063m #1: Layer='classifier', Score=0.5216 (Cos Sim: 0.4784)
+00064m At round: 254, avg_loss: 0.3634, lr: 0.006014
+00064m >> Global Model Test accuracy: 0.634700
+00064m round:255
+00064m #1: Layer='stage6.2.residual.6', Score=0.5579 (Cos Sim: 0.4421)
+00064m At round: 255, avg_loss: 0.3903, lr: 0.006002
+00064m >> Global Model Test accuracy: 0.640300
+00064m round:256
+00064m #1: Layer='stage6.2.residual.6', Score=0.6013 (Cos Sim: 0.3987)
+00064m At round: 256, avg_loss: 0.4329, lr: 0.005990
+00064m >> Global Model Test accuracy: 0.672900
+00064m round:257
+00064m #1: Layer='stage3.2.residual.6', Score=0.5955 (Cos Sim: 0.4045)
+00064m At round: 257, avg_loss: 0.2622, lr: 0.005978
+00064m >> Global Model Test accuracy: 0.651000
+00064m round:258
+00064m #1: Layer='stage6.2.residual.6', Score=0.5748 (Cos Sim: 0.4252)
+00065m At round: 258, avg_loss: 0.2917, lr: 0.005966
+00065m >> Global Model Test accuracy: 0.612700
+00065m round:259
+00065m #1: Layer='stage6.2.residual.6', Score=0.5988 (Cos Sim: 0.4012)
+00065m At round: 259, avg_loss: 0.2829, lr: 0.005954
+00065m At 259: last 10 acc: 0.6470400000000001
+00065m >> Global Model Test accuracy: 0.674400
+00065m round:260
+00065m #1: Layer='stage6.2.residual.6', Score=0.5497 (Cos Sim: 0.4503)
+00065m At round: 260, avg_loss: 0.3131, lr: 0.005942
+00065m >> Global Model Test accuracy: 0.673100
+00065m round:261
+00065m #1: Layer='stage6.2.residual.6', Score=0.5795 (Cos Sim: 0.4205)
+00065m At round: 261, avg_loss: 0.3277, lr: 0.005930
+00065m >> Global Model Test accuracy: 0.661400
+00065m round:262
+00065m #1: Layer='stage6.2.residual.6', Score=0.5928 (Cos Sim: 0.4072)
+00066m At round: 262, avg_loss: 0.3976, lr: 0.005918
+00066m >> Global Model Test accuracy: 0.658600
+00066m round:263
+00066m #1: Layer='classifier', Score=0.5938 (Cos Sim: 0.4062)
+00066m At round: 263, avg_loss: 0.3905, lr: 0.005907
+00066m >> Global Model Test accuracy: 0.657100
+00066m round:264
+00066m #1: Layer='stage6.2.residual.6', Score=0.6251 (Cos Sim: 0.3749)
+00066m At round: 264, avg_loss: 0.2735, lr: 0.005895
+00066m >> Global Model Test accuracy: 0.676400
+00066m round:265
+00066m #1: Layer='pre.0', Score=0.5686 (Cos Sim: 0.4314)
+00066m At round: 265, avg_loss: 0.3627, lr: 0.005883
+00066m >> Global Model Test accuracy: 0.640600
+00066m round:266
+00066m #1: Layer='stage3.2.residual.6', Score=0.6051 (Cos Sim: 0.3949)
+00067m At round: 266, avg_loss: 0.3060, lr: 0.005871
+00067m >> Global Model Test accuracy: 0.658900
+00067m round:267
+00067m #1: Layer='stage6.2.residual.6', Score=0.5730 (Cos Sim: 0.4270)
+00067m At round: 267, avg_loss: 0.2399, lr: 0.005859
+00067m >> Global Model Test accuracy: 0.648900
+00067m round:268
+00067m #1: Layer='stage6.2.residual.6', Score=0.5774 (Cos Sim: 0.4226)
+00067m At round: 268, avg_loss: 0.3174, lr: 0.005848
+00067m >> Global Model Test accuracy: 0.659200
+00067m round:269
+00067m #1: Layer='classifier', Score=0.5452 (Cos Sim: 0.4548)
+00067m At round: 269, avg_loss: 0.2594, lr: 0.005836
+00067m At 269: last 10 acc: 0.6593100000000001
+00067m >> Global Model Test accuracy: 0.658900
+00067m round:270
+00067m #1: Layer='stage6.2.residual.6', Score=0.5816 (Cos Sim: 0.4184)
+00068m At round: 270, avg_loss: 0.2663, lr: 0.005824
+00068m >> Global Model Test accuracy: 0.623700
+00068m round:271
+00068m #1: Layer='stage6.2.residual.6', Score=0.5633 (Cos Sim: 0.4367)
+00068m At round: 271, avg_loss: 0.2520, lr: 0.005813
+00068m >> Global Model Test accuracy: 0.596600
+00068m round:272
+00068m #1: Layer='stage6.2.residual.6', Score=0.5672 (Cos Sim: 0.4328)
+00068m At round: 272, avg_loss: 0.4686, lr: 0.005801
+00068m >> Global Model Test accuracy: 0.661600
+00068m round:273
+00068m #1: Layer='classifier', Score=0.4848 (Cos Sim: 0.5152)
+00068m At round: 273, avg_loss: 0.3145, lr: 0.005789
+00068m >> Global Model Test accuracy: 0.679700
+00068m round:274
+00068m #1: Layer='stage6.2.residual.6', Score=0.6221 (Cos Sim: 0.3779)
+00069m At round: 274, avg_loss: 0.3020, lr: 0.005778
+00069m >> Global Model Test accuracy: 0.662100
+00069m round:275
+00069m #1: Layer='stage6.2.residual.6', Score=0.5869 (Cos Sim: 0.4131)
+00069m At round: 275, avg_loss: 0.2811, lr: 0.005766
+00069m >> Global Model Test accuracy: 0.625000
+00069m round:276
+00069m #1: Layer='stage6.2.residual.6', Score=0.5889 (Cos Sim: 0.4111)
+00069m At round: 276, avg_loss: 0.2342, lr: 0.005755
+00069m >> Global Model Test accuracy: 0.665900
+00069m round:277
+00069m #1: Layer='stage6.2.residual.6', Score=0.5638 (Cos Sim: 0.4362)
+00069m At round: 277, avg_loss: 0.3108, lr: 0.005743
+00069m >> Global Model Test accuracy: 0.655900
+00069m round:278
+00069m #1: Layer='stage6.2.residual.6', Score=0.6252 (Cos Sim: 0.3748)
+00070m At round: 278, avg_loss: 0.2797, lr: 0.005732
+00070m >> Global Model Test accuracy: 0.677000
+00070m round:279
+00070m #1: Layer='stage6.2.residual.6', Score=0.6042 (Cos Sim: 0.3958)
+00070m At round: 279, avg_loss: 0.2691, lr: 0.005720
+00070m At 279: last 10 acc: 0.6487700000000001
+00070m >> Global Model Test accuracy: 0.640200
+00070m round:280
+00070m #1: Layer='stage6.2.residual.6', Score=0.5607 (Cos Sim: 0.4393)
+00070m At round: 280, avg_loss: 0.3745, lr: 0.005709
+00070m >> Global Model Test accuracy: 0.669200
+00070m round:281
+00070m #1: Layer='classifier', Score=0.5406 (Cos Sim: 0.4594)
+00070m At round: 281, avg_loss: 0.3052, lr: 0.005697
+00070m >> Global Model Test accuracy: 0.668400
+00070m round:282
+00070m #1: Layer='pre.0', Score=0.6154 (Cos Sim: 0.3846)
+00070m At round: 282, avg_loss: 0.2923, lr: 0.005686
+00071m >> Global Model Test accuracy: 0.602900
+00071m round:283
+00071m #1: Layer='stage6.2.residual.6', Score=0.6006 (Cos Sim: 0.3994)
+00071m At round: 283, avg_loss: 0.2958, lr: 0.005675
+00071m >> Global Model Test accuracy: 0.652500
+00071m round:284
+00071m #1: Layer='stage6.2.residual.6', Score=0.5787 (Cos Sim: 0.4213)
+00071m At round: 284, avg_loss: 0.3138, lr: 0.005663
+00071m >> Global Model Test accuracy: 0.682600
+00071m round:285
+00071m #1: Layer='classifier', Score=0.5929 (Cos Sim: 0.4071)
+00071m At round: 285, avg_loss: 0.2173, lr: 0.005652
+00071m >> Global Model Test accuracy: 0.667800
+00071m round:286
+00071m #1: Layer='stage6.2.residual.6', Score=0.5710 (Cos Sim: 0.4290)
+00072m At round: 286, avg_loss: 0.2837, lr: 0.005641
+00072m >> Global Model Test accuracy: 0.654000
+00072m round:287
+00072m #1: Layer='stage6.2.residual.6', Score=0.5880 (Cos Sim: 0.4120)
+00072m At round: 287, avg_loss: 0.3203, lr: 0.005629
+00072m >> Global Model Test accuracy: 0.617400
+00072m round:288
+00072m #1: Layer='stage6.2.residual.6', Score=0.6076 (Cos Sim: 0.3924)
+00072m At round: 288, avg_loss: 0.3558, lr: 0.005618
+00072m >> Global Model Test accuracy: 0.660500
+00072m round:289
+00072m #1: Layer='stage6.2.residual.6', Score=0.6355 (Cos Sim: 0.3645)
+00072m At round: 289, avg_loss: 0.2891, lr: 0.005607
+00072m At 289: last 10 acc: 0.65228
+00072m >> Global Model Test accuracy: 0.647500
+00072m round:290
+00072m #1: Layer='pre.0', Score=0.5230 (Cos Sim: 0.4770)
+00072m At round: 290, avg_loss: 0.2533, lr: 0.005596
+00072m >> Global Model Test accuracy: 0.656200
+00072m round:291
+00072m #1: Layer='stage6.2.residual.6', Score=0.5851 (Cos Sim: 0.4149)
+00073m At round: 291, avg_loss: 0.2636, lr: 0.005585
+00073m >> Global Model Test accuracy: 0.664200
+00073m round:292
+00073m #1: Layer='stage6.2.residual.6', Score=0.6022 (Cos Sim: 0.3978)
+00073m At round: 292, avg_loss: 0.3369, lr: 0.005573
+00073m >> Global Model Test accuracy: 0.661800
+00073m round:293
+00073m #1: Layer='classifier', Score=0.5480 (Cos Sim: 0.4520)
+00073m At round: 293, avg_loss: 0.4224, lr: 0.005562
+00073m >> Global Model Test accuracy: 0.659700
+00073m round:294
+00073m #1: Layer='pre.0', Score=0.6098 (Cos Sim: 0.3902)
+00073m At round: 294, avg_loss: 0.2764, lr: 0.005551
+00073m >> Global Model Test accuracy: 0.670900
+00073m round:295
+00073m #1: Layer='stage2.1.residual.3', Score=0.6356 (Cos Sim: 0.3644)
+00074m At round: 295, avg_loss: 0.2453, lr: 0.005540
+00074m >> Global Model Test accuracy: 0.634500
+00074m round:296
+00074m #1: Layer='stage1.residual.3', Score=0.5796 (Cos Sim: 0.4204)
+00074m At round: 296, avg_loss: 0.2611, lr: 0.005529
+00074m >> Global Model Test accuracy: 0.669900
+00074m round:297
+00074m #1: Layer='pre.0', Score=0.5469 (Cos Sim: 0.4531)
+00074m At round: 297, avg_loss: 0.2209, lr: 0.005518
+00074m >> Global Model Test accuracy: 0.659100
+00074m round:298
+00074m #1: Layer='stage6.2.residual.6', Score=0.5808 (Cos Sim: 0.4192)
+00074m At round: 298, avg_loss: 0.2245, lr: 0.005507
+00074m >> Global Model Test accuracy: 0.658500
+00074m round:299
+00074m #1: Layer='pre.0', Score=0.5539 (Cos Sim: 0.4461)
+00075m At round: 299, avg_loss: 0.2908, lr: 0.005496
+00075m At 299: last 10 acc: 0.6545799999999999
+00075m >> Global Model Test accuracy: 0.611000
+00075m round:300
+00075m #1: Layer='stage6.2.residual.6', Score=0.6121 (Cos Sim: 0.3879)
+00075m At round: 300, avg_loss: 0.5223, lr: 0.005485
+00075m >> Global Model Test accuracy: 0.673800
+00075m round:301
+00075m #1: Layer='classifier', Score=0.4695 (Cos Sim: 0.5305)
+00075m At round: 301, avg_loss: 0.3180, lr: 0.005474
+00075m >> Global Model Test accuracy: 0.662000
+00075m round:302
+00075m #1: Layer='pre.0', Score=0.5526 (Cos Sim: 0.4474)
+00075m At round: 302, avg_loss: 0.3445, lr: 0.005463
+00075m >> Global Model Test accuracy: 0.688600
+00075m round:303
+00075m #1: Layer='stage6.2.residual.6', Score=0.6139 (Cos Sim: 0.3861)
+00076m At round: 303, avg_loss: 0.3292, lr: 0.005452
+00076m >> Global Model Test accuracy: 0.691400
+00076m round:304
+00076m #1: Layer='stage6.2.residual.6', Score=0.6207 (Cos Sim: 0.3793)
+00076m At round: 304, avg_loss: 0.2962, lr: 0.005441
+00076m >> Global Model Test accuracy: 0.669200
+00076m round:305
+00076m #1: Layer='classifier', Score=0.5933 (Cos Sim: 0.4067)
+00076m At round: 305, avg_loss: 0.2536, lr: 0.005430
+00076m >> Global Model Test accuracy: 0.668300
+00076m round:306
+00076m #1: Layer='stage6.2.residual.6', Score=0.6104 (Cos Sim: 0.3896)
+00076m At round: 306, avg_loss: 0.2921, lr: 0.005419
+00076m >> Global Model Test accuracy: 0.675400
+00076m round:307
+00076m #1: Layer='stage6.2.residual.6', Score=0.6028 (Cos Sim: 0.3972)
+00077m At round: 307, avg_loss: 0.3101, lr: 0.005408
+00077m >> Global Model Test accuracy: 0.647400
+00077m round:308
+00077m #1: Layer='pre.0', Score=0.5408 (Cos Sim: 0.4592)
+00077m At round: 308, avg_loss: 0.3437, lr: 0.005398
+00077m >> Global Model Test accuracy: 0.685900
+00077m round:309
+00077m #1: Layer='stage6.2.residual.6', Score=0.6292 (Cos Sim: 0.3708)
+00077m At round: 309, avg_loss: 0.2666, lr: 0.005387
+00077m At 309: last 10 acc: 0.6728799999999999
+00077m >> Global Model Test accuracy: 0.666800
+00077m round:310
+00077m #1: Layer='pre.0', Score=0.5131 (Cos Sim: 0.4869)
+00077m At round: 310, avg_loss: 0.2223, lr: 0.005376
+00078m >> Global Model Test accuracy: 0.677700
+00078m round:311
+00078m #1: Layer='pre.0', Score=0.4992 (Cos Sim: 0.5008)
+00078m At round: 311, avg_loss: 0.3239, lr: 0.005365
+00078m >> Global Model Test accuracy: 0.686100
+00078m round:312
+00078m #1: Layer='classifier', Score=0.5715 (Cos Sim: 0.4285)
+00078m At round: 312, avg_loss: 0.2600, lr: 0.005355
+00078m >> Global Model Test accuracy: 0.661300
+00078m round:313
+00078m #1: Layer='classifier', Score=0.5692 (Cos Sim: 0.4308)
+00078m At round: 313, avg_loss: 0.2601, lr: 0.005344
+00078m >> Global Model Test accuracy: 0.663500
+00078m round:314
+00078m #1: Layer='stage6.2.residual.6', Score=0.5728 (Cos Sim: 0.4272)
+00078m At round: 314, avg_loss: 0.2927, lr: 0.005333
+00078m >> Global Model Test accuracy: 0.664300
+00078m round:315
+00078m #1: Layer='classifier', Score=0.6123 (Cos Sim: 0.3877)
+00079m At round: 315, avg_loss: 0.2510, lr: 0.005323
+00079m >> Global Model Test accuracy: 0.661700
+00079m round:316
+00079m #1: Layer='stage2.1.residual.6', Score=0.6002 (Cos Sim: 0.3998)
+00079m At round: 316, avg_loss: 0.3263, lr: 0.005312
+00079m >> Global Model Test accuracy: 0.668300
+00079m round:317
+00079m #1: Layer='stage1.residual.3', Score=0.6156 (Cos Sim: 0.3844)
+00079m At round: 317, avg_loss: 0.3759, lr: 0.005301
+00079m >> Global Model Test accuracy: 0.672900
+00079m round:318
+00079m #1: Layer='stage6.2.residual.6', Score=0.5931 (Cos Sim: 0.4069)
+00079m At round: 318, avg_loss: 0.2180, lr: 0.005291
+00080m >> Global Model Test accuracy: 0.665300
+00080m round:319
+00080m #1: Layer='classifier', Score=0.5798 (Cos Sim: 0.4202)
+00080m At round: 319, avg_loss: 0.4136, lr: 0.005280
+00080m At 319: last 10 acc: 0.67005
+00080m >> Global Model Test accuracy: 0.679400
+00080m round:320
+00080m #1: Layer='classifier', Score=0.5185 (Cos Sim: 0.4815)
+00080m At round: 320, avg_loss: 0.3297, lr: 0.005270
+00080m >> Global Model Test accuracy: 0.660600
+00080m round:321
+00080m #1: Layer='stage1.residual.3', Score=0.6079 (Cos Sim: 0.3921)
+00080m At round: 321, avg_loss: 0.2712, lr: 0.005259
+00080m >> Global Model Test accuracy: 0.675800
+00080m round:322
+00080m #1: Layer='stage1.residual.3', Score=0.5945 (Cos Sim: 0.4055)
+00080m At round: 322, avg_loss: 0.2393, lr: 0.005248
+00080m >> Global Model Test accuracy: 0.661800
+00080m round:323
+00080m #1: Layer='stage6.2.residual.6', Score=0.5934 (Cos Sim: 0.4066)
+00081m At round: 323, avg_loss: 0.2502, lr: 0.005238
+00081m >> Global Model Test accuracy: 0.675000
+00081m round:324
+00081m #1: Layer='stage6.2.residual.6', Score=0.6073 (Cos Sim: 0.3927)
+00081m At round: 324, avg_loss: 0.2949, lr: 0.005228
+00081m >> Global Model Test accuracy: 0.677700
+00081m round:325
+00081m #1: Layer='stage6.2.residual.6', Score=0.6450 (Cos Sim: 0.3550)
+00081m At round: 325, avg_loss: 0.2968, lr: 0.005217
+00081m >> Global Model Test accuracy: 0.679100
+00081m round:326
+00081m #1: Layer='stage6.2.residual.6', Score=0.6187 (Cos Sim: 0.3813)
+00081m At round: 326, avg_loss: 0.2888, lr: 0.005207
+00081m >> Global Model Test accuracy: 0.639800
+00081m round:327
+00081m #1: Layer='stage6.2.residual.6', Score=0.6208 (Cos Sim: 0.3792)
+00082m At round: 327, avg_loss: 0.4127, lr: 0.005196
+00082m >> Global Model Test accuracy: 0.690300
+00082m round:328
+00082m #1: Layer='classifier', Score=0.4902 (Cos Sim: 0.5098)
+00082m At round: 328, avg_loss: 0.2577, lr: 0.005186
+00082m >> Global Model Test accuracy: 0.658000
+00082m round:329
+00082m #1: Layer='stage1.residual.3', Score=0.6027 (Cos Sim: 0.3973)
+00082m At round: 329, avg_loss: 0.2714, lr: 0.005175
+00082m At 329: last 10 acc: 0.6646400000000001
+00082m >> Global Model Test accuracy: 0.628300
+00082m round:330
+00082m #1: Layer='stage6.2.residual.6', Score=0.5957 (Cos Sim: 0.4043)
+00082m At round: 330, avg_loss: 0.2952, lr: 0.005165
+00082m >> Global Model Test accuracy: 0.690000
+00082m round:331
+00082m #1: Layer='classifier', Score=0.5994 (Cos Sim: 0.4006)
+00083m At round: 331, avg_loss: 0.2744, lr: 0.005155
+00083m >> Global Model Test accuracy: 0.669800
+00083m round:332
+00083m #1: Layer='stage6.2.residual.6', Score=0.6158 (Cos Sim: 0.3842)
+00083m At round: 332, avg_loss: 0.2317, lr: 0.005144
+00083m >> Global Model Test accuracy: 0.656200
+00083m round:333
+00083m #1: Layer='pre.0', Score=0.5407 (Cos Sim: 0.4593)
+00083m At round: 333, avg_loss: 0.2141, lr: 0.005134
+00083m >> Global Model Test accuracy: 0.653000
+00083m round:334
+00083m #1: Layer='stage6.2.residual.6', Score=0.5942 (Cos Sim: 0.4058)
+00083m At round: 334, avg_loss: 0.2785, lr: 0.005124
+00083m >> Global Model Test accuracy: 0.692800
+00083m round:335
+00083m #1: Layer='pre.0', Score=0.5658 (Cos Sim: 0.4342)
+00084m At round: 335, avg_loss: 0.1843, lr: 0.005114
+00084m >> Global Model Test accuracy: 0.640000
+00084m round:336
+00084m #1: Layer='stage6.2.residual.6', Score=0.5781 (Cos Sim: 0.4219)
+00084m At round: 336, avg_loss: 0.3400, lr: 0.005103
+00084m >> Global Model Test accuracy: 0.643100
+00084m round:337
+00084m #1: Layer='classifier', Score=0.5717 (Cos Sim: 0.4283)
+00084m At round: 337, avg_loss: 0.2622, lr: 0.005093
+00084m >> Global Model Test accuracy: 0.681800
+00084m round:338
+00084m #1: Layer='stage1.residual.3', Score=0.5821 (Cos Sim: 0.4179)
+00084m At round: 338, avg_loss: 0.3138, lr: 0.005083
+00085m >> Global Model Test accuracy: 0.645500
+00085m round:339
+00085m #1: Layer='stage1.residual.0', Score=0.6295 (Cos Sim: 0.3705)
+00085m At round: 339, avg_loss: 0.2238, lr: 0.005073
+00085m At 339: last 10 acc: 0.6629400000000001
+00085m >> Global Model Test accuracy: 0.657200
+00085m round:340
+00085m #1: Layer='stage1.residual.3', Score=0.5282 (Cos Sim: 0.4718)
+00085m At round: 340, avg_loss: 0.2469, lr: 0.005063
+00085m >> Global Model Test accuracy: 0.674900
+00085m round:341
+00085m #1: Layer='classifier', Score=0.5131 (Cos Sim: 0.4869)
+00085m At round: 341, avg_loss: 0.2475, lr: 0.005053
+00085m >> Global Model Test accuracy: 0.682100
+00085m round:342
+00085m #1: Layer='stage6.2.residual.6', Score=0.6123 (Cos Sim: 0.3877)
+00086m At round: 342, avg_loss: 0.2299, lr: 0.005042
+00086m >> Global Model Test accuracy: 0.660000
+00086m round:343
+00086m #1: Layer='stage6.2.residual.6', Score=0.6111 (Cos Sim: 0.3889)
+00086m At round: 343, avg_loss: 0.2612, lr: 0.005032
+00086m >> Global Model Test accuracy: 0.690900
+00086m round:344
+00086m #1: Layer='classifier', Score=0.5505 (Cos Sim: 0.4495)
+00086m At round: 344, avg_loss: 0.2427, lr: 0.005022
+00086m >> Global Model Test accuracy: 0.667800
+00086m round:345
+00086m #1: Layer='pre.0', Score=0.5806 (Cos Sim: 0.4194)
+00086m At round: 345, avg_loss: 0.3291, lr: 0.005012
+00086m >> Global Model Test accuracy: 0.680100
+00086m round:346
+00086m #1: Layer='stage2.1.residual.6', Score=0.6231 (Cos Sim: 0.3769)
+00086m At round: 346, avg_loss: 0.2324, lr: 0.005002
+00087m >> Global Model Test accuracy: 0.711000
+00087m round:347
+00087m #1: Layer='stage6.2.residual.6', Score=0.6206 (Cos Sim: 0.3794)
+00087m At round: 347, avg_loss: 0.1889, lr: 0.004992
+00087m >> Global Model Test accuracy: 0.658200
+00087m round:348
+00087m #1: Layer='classifier', Score=0.5594 (Cos Sim: 0.4406)
+00087m At round: 348, avg_loss: 0.4612, lr: 0.004982
+00087m >> Global Model Test accuracy: 0.664300
+00087m round:349
+00087m #1: Layer='stage3.1.residual.3', Score=0.5923 (Cos Sim: 0.4077)
+00087m At round: 349, avg_loss: 0.2784, lr: 0.004972
+00087m At 349: last 10 acc: 0.67743
+00087m >> Global Model Test accuracy: 0.685000
+00087m round:350
+00087m #1: Layer='pre.0', Score=0.5481 (Cos Sim: 0.4519)
+00087m At round: 350, avg_loss: 0.3417, lr: 0.004962
+00087m >> Global Model Test accuracy: 0.632000
+00087m round:351
+00087m #1: Layer='stage1.residual.0', Score=0.6047 (Cos Sim: 0.3953)
+00088m At round: 351, avg_loss: 0.2867, lr: 0.004952
+00088m >> Global Model Test accuracy: 0.643100
+00088m round:352
+00088m #1: Layer='pre.0', Score=0.6060 (Cos Sim: 0.3940)
+00088m At round: 352, avg_loss: 0.3315, lr: 0.004943
+00088m >> Global Model Test accuracy: 0.687000
+00088m round:353
+00088m #1: Layer='classifier', Score=0.5902 (Cos Sim: 0.4098)
+00088m At round: 353, avg_loss: 0.4510, lr: 0.004933
+00088m >> Global Model Test accuracy: 0.670800
+00088m round:354
+00088m #1: Layer='stage2.1.residual.6', Score=0.6342 (Cos Sim: 0.3658)
+00088m At round: 354, avg_loss: 0.2067, lr: 0.004923
+00088m >> Global Model Test accuracy: 0.680100
+00088m round:355
+00088m #1: Layer='stage6.2.residual.6', Score=0.5965 (Cos Sim: 0.4035)
+00089m At round: 355, avg_loss: 0.2284, lr: 0.004913
+00089m >> Global Model Test accuracy: 0.665600
+00089m round:356
+00089m #1: Layer='stage6.2.residual.6', Score=0.5956 (Cos Sim: 0.4044)
+00089m At round: 356, avg_loss: 0.3574, lr: 0.004903
+00089m >> Global Model Test accuracy: 0.647100
+00089m round:357
+00089m #1: Layer='stage2.0.residual.6', Score=0.6101 (Cos Sim: 0.3899)
+00089m At round: 357, avg_loss: 0.1974, lr: 0.004893
+00089m >> Global Model Test accuracy: 0.669100
+00089m round:358
+00089m #1: Layer='stage2.0.residual.3', Score=0.6014 (Cos Sim: 0.3986)
+00089m At round: 358, avg_loss: 0.2652, lr: 0.004884
+00089m >> Global Model Test accuracy: 0.671200
+00089m round:359
+00089m #1: Layer='stage1.residual.0', Score=0.6279 (Cos Sim: 0.3721)
+00090m At round: 359, avg_loss: 0.2259, lr: 0.004874
+00090m At 359: last 10 acc: 0.6652600000000001
+00090m >> Global Model Test accuracy: 0.686600
+00090m round:360
+00090m #1: Layer='pre.0', Score=0.5948 (Cos Sim: 0.4052)
+00090m At round: 360, avg_loss: 0.2477, lr: 0.004864
+00090m >> Global Model Test accuracy: 0.692100
+00090m round:361
+00090m #1: Layer='stage4.3.residual.6', Score=0.6521 (Cos Sim: 0.3479)
+00090m At round: 361, avg_loss: 0.2736, lr: 0.004854
+00090m >> Global Model Test accuracy: 0.682300
+00090m round:362
+00090m #1: Layer='stage6.2.residual.6', Score=0.6182 (Cos Sim: 0.3818)
+00090m At round: 362, avg_loss: 0.3020, lr: 0.004845
+00090m >> Global Model Test accuracy: 0.607300
+00090m round:363
+00090m #1: Layer='pre.0', Score=0.5509 (Cos Sim: 0.4491)
+00091m At round: 363, avg_loss: 0.2213, lr: 0.004835
+00091m >> Global Model Test accuracy: 0.653100
+00091m round:364
+00091m #1: Layer='stage1.residual.3', Score=0.5612 (Cos Sim: 0.4388)
+00091m At round: 364, avg_loss: 0.2331, lr: 0.004825
+00091m >> Global Model Test accuracy: 0.645700
+00091m round:365
+00091m #1: Layer='pre.0', Score=0.6172 (Cos Sim: 0.3828)
+00091m At round: 365, avg_loss: 0.2701, lr: 0.004816
+00091m >> Global Model Test accuracy: 0.655300
+00091m round:366
+00091m #1: Layer='stage3.2.residual.6', Score=0.6251 (Cos Sim: 0.3749)
+00091m At round: 366, avg_loss: 0.2630, lr: 0.004806
+00091m >> Global Model Test accuracy: 0.692500
+00091m round:367
+00091m #1: Layer='classifier', Score=0.5889 (Cos Sim: 0.4111)
+00092m At round: 367, avg_loss: 0.1842, lr: 0.004796
+00092m >> Global Model Test accuracy: 0.680000
+00092m round:368
+00092m #1: Layer='pre.0', Score=0.5759 (Cos Sim: 0.4241)
+00092m At round: 368, avg_loss: 0.2792, lr: 0.004787
+00092m >> Global Model Test accuracy: 0.655100
+00092m round:369
+00092m #1: Layer='classifier', Score=0.5798 (Cos Sim: 0.4202)
+00092m At round: 369, avg_loss: 0.2948, lr: 0.004777
+00092m At 369: last 10 acc: 0.66463
+00092m >> Global Model Test accuracy: 0.682900
+00092m round:370
+00092m #1: Layer='classifier', Score=0.5863 (Cos Sim: 0.4137)
+00092m At round: 370, avg_loss: 0.2644, lr: 0.004768
+00092m >> Global Model Test accuracy: 0.665800
+00092m round:371
+00092m #1: Layer='classifier', Score=0.4955 (Cos Sim: 0.5045)
+00093m At round: 371, avg_loss: 0.2767, lr: 0.004758
+00093m >> Global Model Test accuracy: 0.636700
+00093m round:372
+00093m #1: Layer='classifier', Score=0.5823 (Cos Sim: 0.4177)
+00093m At round: 372, avg_loss: 0.2147, lr: 0.004749
+00093m >> Global Model Test accuracy: 0.679800
+00093m round:373
+00093m #1: Layer='stage6.2.residual.6', Score=0.6153 (Cos Sim: 0.3847)
+00093m At round: 373, avg_loss: 0.2508, lr: 0.004739
+00093m >> Global Model Test accuracy: 0.683300
+00093m round:374
+00093m #1: Layer='stage1.residual.6', Score=0.6303 (Cos Sim: 0.3697)
+00093m At round: 374, avg_loss: 0.2323, lr: 0.004730
+00093m >> Global Model Test accuracy: 0.686100
+00093m round:375
+00093m #1: Layer='pre.0', Score=0.6228 (Cos Sim: 0.3772)
+00094m At round: 375, avg_loss: 0.2391, lr: 0.004720
+00094m >> Global Model Test accuracy: 0.692500
+00094m round:376
+00094m #1: Layer='pre.0', Score=0.5586 (Cos Sim: 0.4414)
+00094m At round: 376, avg_loss: 0.2882, lr: 0.004711
+00094m >> Global Model Test accuracy: 0.670000
+00094m round:377
+00094m #1: Layer='pre.0', Score=0.5945 (Cos Sim: 0.4055)
+00094m At round: 377, avg_loss: 0.2005, lr: 0.004701
+00094m >> Global Model Test accuracy: 0.653400
+00094m round:378
+00094m #1: Layer='stage6.2.residual.6', Score=0.6000 (Cos Sim: 0.4000)
+00094m At round: 378, avg_loss: 0.2119, lr: 0.004692
+00094m >> Global Model Test accuracy: 0.665800
+00094m round:379
+00094m #1: Layer='stage6.2.residual.6', Score=0.6261 (Cos Sim: 0.3739)
+00095m At round: 379, avg_loss: 0.3215, lr: 0.004682
+00095m At 379: last 10 acc: 0.67024
+00095m >> Global Model Test accuracy: 0.669000
+00095m round:380
+00095m #1: Layer='stage3.1.residual.6', Score=0.6051 (Cos Sim: 0.3949)
+00095m At round: 380, avg_loss: 0.2106, lr: 0.004673
+00095m >> Global Model Test accuracy: 0.669500
+00095m round:381
+00095m #1: Layer='stage1.residual.3', Score=0.5743 (Cos Sim: 0.4257)
+00095m At round: 381, avg_loss: 0.2437, lr: 0.004664
+00095m >> Global Model Test accuracy: 0.674700
+00095m round:382
+00095m #1: Layer='classifier', Score=0.5625 (Cos Sim: 0.4375)
+00095m At round: 382, avg_loss: 0.2093, lr: 0.004654
+00095m >> Global Model Test accuracy: 0.692700
+00095m round:383
+00095m #1: Layer='stage1.residual.3', Score=0.5651 (Cos Sim: 0.4349)
+00096m At round: 383, avg_loss: 0.2659, lr: 0.004645
+00096m >> Global Model Test accuracy: 0.631500
+00096m round:384
+00096m #1: Layer='pre.0', Score=0.5382 (Cos Sim: 0.4618)
+00096m At round: 384, avg_loss: 0.2484, lr: 0.004636
+00096m >> Global Model Test accuracy: 0.678500
+00096m round:385
+00096m #1: Layer='stage3.2.residual.6', Score=0.6126 (Cos Sim: 0.3874)
+00096m At round: 385, avg_loss: 0.2002, lr: 0.004627
+00096m >> Global Model Test accuracy: 0.675200
+00096m round:386
+00096m #1: Layer='stage6.2.residual.6', Score=0.6360 (Cos Sim: 0.3640)
+00096m At round: 386, avg_loss: 0.2947, lr: 0.004617
+00096m >> Global Model Test accuracy: 0.701600
+00096m round:387
+00096m #1: Layer='stage3.1.residual.6', Score=0.5989 (Cos Sim: 0.4011)
+00097m At round: 387, avg_loss: 0.2989, lr: 0.004608
+00097m >> Global Model Test accuracy: 0.687600
+00097m round:388
+00097m #1: Layer='stage2.0.residual.3', Score=0.6250 (Cos Sim: 0.3750)
+00097m At round: 388, avg_loss: 0.2128, lr: 0.004599
+00097m >> Global Model Test accuracy: 0.637800
+00097m round:389
+00097m #1: Layer='stage1.residual.3', Score=0.5891 (Cos Sim: 0.4109)
+00097m At round: 389, avg_loss: 0.2126, lr: 0.004590
+00097m At 389: last 10 acc: 0.6732899999999999
+00097m >> Global Model Test accuracy: 0.683800
+00097m round:390
+00097m #1: Layer='stage2.1.residual.6', Score=0.6120 (Cos Sim: 0.3880)
+00097m At round: 390, avg_loss: 0.2520, lr: 0.004580
+00097m >> Global Model Test accuracy: 0.684100
+00097m round:391
+00097m #1: Layer='stage2.1.residual.6', Score=0.6086 (Cos Sim: 0.3914)
+00098m At round: 391, avg_loss: 0.1891, lr: 0.004571
+00098m >> Global Model Test accuracy: 0.690900
+00098m round:392
+00098m #1: Layer='stage1.residual.0', Score=0.6182 (Cos Sim: 0.3818)
+00098m At round: 392, avg_loss: 0.2621, lr: 0.004562
+00098m >> Global Model Test accuracy: 0.697800
+00098m round:393
+00098m #1: Layer='stage2.0.residual.3', Score=0.5948 (Cos Sim: 0.4052)
+00098m At round: 393, avg_loss: 0.2763, lr: 0.004553
+00098m >> Global Model Test accuracy: 0.702900
+00098m round:394
+00098m #1: Layer='classifier', Score=0.5214 (Cos Sim: 0.4786)
+00098m At round: 394, avg_loss: 0.2642, lr: 0.004544
+00098m >> Global Model Test accuracy: 0.694400
+00098m round:395
+00098m #1: Layer='classifier', Score=0.5788 (Cos Sim: 0.4212)
+00099m At round: 395, avg_loss: 0.2868, lr: 0.004535
+00099m >> Global Model Test accuracy: 0.684400
+00099m round:396
+00099m #1: Layer='classifier', Score=0.5718 (Cos Sim: 0.4282)
+00099m At round: 396, avg_loss: 0.1985, lr: 0.004526
+00099m >> Global Model Test accuracy: 0.679700
+00099m round:397
+00099m #1: Layer='stage3.1.residual.6', Score=0.5970 (Cos Sim: 0.4030)
+00099m At round: 397, avg_loss: 0.3590, lr: 0.004517
+00099m >> Global Model Test accuracy: 0.689000
+00099m round:398
+00099m #1: Layer='classifier', Score=0.5834 (Cos Sim: 0.4166)
+00099m At round: 398, avg_loss: 0.2731, lr: 0.004508
+00099m >> Global Model Test accuracy: 0.659500
+00099m round:399
+00099m #1: Layer='classifier', Score=0.5903 (Cos Sim: 0.4097)
+00100m At round: 399, avg_loss: 0.2320, lr: 0.004499
+00100m At 399: last 10 acc: 0.68598
+00100m >> Global Model Test accuracy: 0.677100
+00100m round:400
+00100m #1: Layer='classifier', Score=0.5469 (Cos Sim: 0.4531)
+00100m At round: 400, avg_loss: 0.3141, lr: 0.004490
+00100m >> Global Model Test accuracy: 0.691400
+00100m round:401
+00100m #1: Layer='conv1.0', Score=0.6059 (Cos Sim: 0.3941)
+00100m At round: 401, avg_loss: 0.1895, lr: 0.004481
+00100m >> Global Model Test accuracy: 0.690400
+00100m round:402
+00100m #1: Layer='stage1.residual.3', Score=0.5681 (Cos Sim: 0.4319)
+00100m At round: 402, avg_loss: 0.2403, lr: 0.004472
+00100m >> Global Model Test accuracy: 0.720900
+00100m round:403
+00100m #1: Layer='pre.0', Score=0.6254 (Cos Sim: 0.3746)
+00101m At round: 403, avg_loss: 0.2770, lr: 0.004463
+00101m >> Global Model Test accuracy: 0.676400
+00101m round:404
+00101m #1: Layer='stage1.residual.3', Score=0.6320 (Cos Sim: 0.3680)
+00101m At round: 404, avg_loss: 0.2749, lr: 0.004454
+00101m >> Global Model Test accuracy: 0.685700
+00101m round:405
+00101m #1: Layer='classifier', Score=0.5897 (Cos Sim: 0.4103)
+00101m At round: 405, avg_loss: 0.1860, lr: 0.004445
+00101m >> Global Model Test accuracy: 0.715700
+00101m round:406
+00101m #1: Layer='stage1.residual.3', Score=0.6152 (Cos Sim: 0.3848)
+00101m At round: 406, avg_loss: 0.2175, lr: 0.004436
+00101m >> Global Model Test accuracy: 0.674900
+00101m round:407
+00101m #1: Layer='pre.0', Score=0.5631 (Cos Sim: 0.4369)
+00102m At round: 407, avg_loss: 0.2200, lr: 0.004427
+00102m >> Global Model Test accuracy: 0.692600
+00102m round:408
+00102m #1: Layer='stage2.1.residual.6', Score=0.6248 (Cos Sim: 0.3752)
+00102m At round: 408, avg_loss: 0.2698, lr: 0.004418
+00102m >> Global Model Test accuracy: 0.678900
+00102m round:409
+00102m #1: Layer='classifier', Score=0.6106 (Cos Sim: 0.3894)
+00102m At round: 409, avg_loss: 0.2218, lr: 0.004410
+00102m At 409: last 10 acc: 0.69155
+00102m >> Global Model Test accuracy: 0.688600
+00102m round:410
+00102m #1: Layer='classifier', Score=0.5929 (Cos Sim: 0.4071)
+00102m At round: 410, avg_loss: 0.1889, lr: 0.004401
+00102m >> Global Model Test accuracy: 0.670400
+00102m round:411
+00102m #1: Layer='stage3.1.residual.6', Score=0.6266 (Cos Sim: 0.3734)
+00103m At round: 411, avg_loss: 0.2408, lr: 0.004392
+00103m >> Global Model Test accuracy: 0.663300
+00103m round:412
+00103m #1: Layer='stage6.2.residual.6', Score=0.6412 (Cos Sim: 0.3588)
+00103m At round: 412, avg_loss: 0.2148, lr: 0.004383
+00103m >> Global Model Test accuracy: 0.705300
+00103m round:413
+00103m #1: Layer='pre.0', Score=0.5762 (Cos Sim: 0.4238)
+00103m At round: 413, avg_loss: 0.2221, lr: 0.004374
+00103m >> Global Model Test accuracy: 0.666300
+00103m round:414
+00103m #1: Layer='stage7.residual.6', Score=0.6364 (Cos Sim: 0.3636)
+00103m At round: 414, avg_loss: 0.3070, lr: 0.004366
+00103m >> Global Model Test accuracy: 0.686000
+00103m round:415
+00103m #1: Layer='classifier', Score=0.5635 (Cos Sim: 0.4365)
+00104m At round: 415, avg_loss: 0.2276, lr: 0.004357
+00104m >> Global Model Test accuracy: 0.700600
+00104m round:416
+00104m #1: Layer='stage4.3.residual.6', Score=0.6152 (Cos Sim: 0.3848)
+00104m At round: 416, avg_loss: 0.1584, lr: 0.004348
+00104m >> Global Model Test accuracy: 0.679700
+00104m round:417
+00104m #1: Layer='pre.0', Score=0.5615 (Cos Sim: 0.4385)
+00104m At round: 417, avg_loss: 0.1681, lr: 0.004339
+00104m >> Global Model Test accuracy: 0.678500
+00104m round:418
+00104m #1: Layer='stage1.residual.3', Score=0.6040 (Cos Sim: 0.3960)
+00104m At round: 418, avg_loss: 0.1658, lr: 0.004331
+00104m >> Global Model Test accuracy: 0.651500
+00104m round:419
+00104m #1: Layer='pre.0', Score=0.5953 (Cos Sim: 0.4047)
+00105m At round: 419, avg_loss: 0.2561, lr: 0.004322
+00105m At 419: last 10 acc: 0.6750299999999999
+00105m >> Global Model Test accuracy: 0.648700
+00105m round:420
+00105m #1: Layer='stage6.2.residual.6', Score=0.6442 (Cos Sim: 0.3558)
+00105m At round: 420, avg_loss: 0.1801, lr: 0.004313
+00105m >> Global Model Test accuracy: 0.646700
+00105m round:421
+00105m #1: Layer='stage2.1.residual.3', Score=0.5861 (Cos Sim: 0.4139)
+00105m At round: 421, avg_loss: 0.2632, lr: 0.004305
+00105m >> Global Model Test accuracy: 0.660800
+00105m round:422
+00105m #1: Layer='stage1.residual.0', Score=0.6038 (Cos Sim: 0.3962)
+00105m At round: 422, avg_loss: 0.2888, lr: 0.004296
+00105m >> Global Model Test accuracy: 0.685300
+00105m round:423
+00105m #1: Layer='stage3.1.residual.6', Score=0.6048 (Cos Sim: 0.3952)
+00106m At round: 423, avg_loss: 0.1581, lr: 0.004288
+00106m >> Global Model Test accuracy: 0.713900
+00106m round:424
+00106m #1: Layer='pre.0', Score=0.5438 (Cos Sim: 0.4562)
+00106m At round: 424, avg_loss: 0.2127, lr: 0.004279
+00106m >> Global Model Test accuracy: 0.689500
+00106m round:425
+00106m #1: Layer='stage3.0.residual.6', Score=0.6404 (Cos Sim: 0.3596)
+00106m At round: 425, avg_loss: 0.2164, lr: 0.004271
+00106m >> Global Model Test accuracy: 0.698600
+00106m round:426
+00106m #1: Layer='classifier', Score=0.5768 (Cos Sim: 0.4232)
+00107m At round: 426, avg_loss: 0.1771, lr: 0.004262
+00107m >> Global Model Test accuracy: 0.680300
+00107m round:427
+00107m #1: Layer='pre.0', Score=0.6070 (Cos Sim: 0.3930)
+00107m At round: 427, avg_loss: 0.2867, lr: 0.004253
+00107m >> Global Model Test accuracy: 0.672500
+00107m round:428
+00107m #1: Layer='stage1.residual.3', Score=0.6373 (Cos Sim: 0.3627)
+00107m At round: 428, avg_loss: 0.1834, lr: 0.004245
+00107m >> Global Model Test accuracy: 0.679200
+00107m round:429
+00107m #1: Layer='classifier', Score=0.5729 (Cos Sim: 0.4271)
+00107m At round: 429, avg_loss: 0.2267, lr: 0.004236
+00107m At 429: last 10 acc: 0.6829699999999999
+00107m >> Global Model Test accuracy: 0.702900
+00107m round:430
+00107m #1: Layer='classifier', Score=0.5784 (Cos Sim: 0.4216)
+00107m At round: 430, avg_loss: 0.2701, lr: 0.004228
+00108m >> Global Model Test accuracy: 0.679100
+00108m round:431
+00108m #1: Layer='classifier', Score=0.5649 (Cos Sim: 0.4351)
+00108m At round: 431, avg_loss: 0.1900, lr: 0.004220
+00108m >> Global Model Test accuracy: 0.655400
+00108m round:432
+00108m #1: Layer='stage1.residual.3', Score=0.6135 (Cos Sim: 0.3865)
+00108m At round: 432, avg_loss: 0.2202, lr: 0.004211
+00108m >> Global Model Test accuracy: 0.646200
+00108m round:433
+00108m #1: Layer='classifier', Score=0.6075 (Cos Sim: 0.3925)
+00108m At round: 433, avg_loss: 0.2133, lr: 0.004203
+00108m >> Global Model Test accuracy: 0.683400
+00108m round:434
+00108m #1: Layer='stage2.0.residual.3', Score=0.6314 (Cos Sim: 0.3686)
+00109m At round: 434, avg_loss: 0.2296, lr: 0.004194
+00109m >> Global Model Test accuracy: 0.623200
+00109m round:435
+00109m #1: Layer='stage1.residual.0', Score=0.6076 (Cos Sim: 0.3924)
+00109m At round: 435, avg_loss: 0.2289, lr: 0.004186
+00109m >> Global Model Test accuracy: 0.699000
+00109m round:436
+00109m #1: Layer='classifier', Score=0.5951 (Cos Sim: 0.4049)
+00109m At round: 436, avg_loss: 0.2687, lr: 0.004177
+00109m >> Global Model Test accuracy: 0.687000
+00109m round:437
+00109m #1: Layer='classifier', Score=0.6177 (Cos Sim: 0.3823)
+00109m At round: 437, avg_loss: 0.2201, lr: 0.004169
+00109m >> Global Model Test accuracy: 0.686400
+00109m round:438
+00109m #1: Layer='pre.0', Score=0.5506 (Cos Sim: 0.4494)
+00109m At round: 438, avg_loss: 0.3681, lr: 0.004161
+00109m >> Global Model Test accuracy: 0.697900
+00109m round:439
+00109m #1: Layer='classifier', Score=0.6193 (Cos Sim: 0.3807)
+00110m At round: 439, avg_loss: 0.2125, lr: 0.004152
+00110m At 439: last 10 acc: 0.67426
+00110m >> Global Model Test accuracy: 0.685000
+00110m round:440
+00110m #1: Layer='stage2.0.residual.3', Score=0.6076 (Cos Sim: 0.3924)
+00110m At round: 440, avg_loss: 0.2024, lr: 0.004144
+00110m >> Global Model Test accuracy: 0.673800
+00110m round:441
+00110m #1: Layer='stage7.residual.6', Score=0.6086 (Cos Sim: 0.3914)
+00110m At round: 441, avg_loss: 0.2576, lr: 0.004136
+00110m >> Global Model Test accuracy: 0.696100
+00110m round:442
+00110m #1: Layer='classifier', Score=0.5311 (Cos Sim: 0.4689)
+00110m At round: 442, avg_loss: 0.2155, lr: 0.004128
+00111m >> Global Model Test accuracy: 0.682800
+00111m round:443
+00111m #1: Layer='stage1.residual.3', Score=0.5819 (Cos Sim: 0.4181)
+00111m At round: 443, avg_loss: 0.1739, lr: 0.004119
+00111m >> Global Model Test accuracy: 0.667700
+00111m round:444
+00111m #1: Layer='stage3.2.residual.6', Score=0.6439 (Cos Sim: 0.3561)
+00111m At round: 444, avg_loss: 0.1508, lr: 0.004111
+00111m >> Global Model Test accuracy: 0.658000
+00111m round:445
+00111m #1: Layer='stage1.residual.3', Score=0.5784 (Cos Sim: 0.4216)
+00111m At round: 445, avg_loss: 0.1759, lr: 0.004103
+00111m >> Global Model Test accuracy: 0.676600
+00111m round:446
+00111m #1: Layer='classifier', Score=0.6115 (Cos Sim: 0.3885)
+00112m At round: 446, avg_loss: 0.2780, lr: 0.004095
+00112m >> Global Model Test accuracy: 0.669100
+00112m round:447
+00112m #1: Layer='stage2.0.residual.3', Score=0.5855 (Cos Sim: 0.4145)
+00112m At round: 447, avg_loss: 0.2218, lr: 0.004087
+00112m >> Global Model Test accuracy: 0.706600
+00112m round:448
+00112m #1: Layer='pre.0', Score=0.5874 (Cos Sim: 0.4126)
+00112m At round: 448, avg_loss: 0.2536, lr: 0.004078
+00112m >> Global Model Test accuracy: 0.707400
+00112m round:449
+00112m #1: Layer='stage1.residual.3', Score=0.5881 (Cos Sim: 0.4119)
+00112m At round: 449, avg_loss: 0.1459, lr: 0.004070
+00112m At 449: last 10 acc: 0.67954
+00112m >> Global Model Test accuracy: 0.657300
+00112m round:450
+00112m #1: Layer='stage6.2.residual.6', Score=0.6161 (Cos Sim: 0.3839)
+00113m At round: 450, avg_loss: 0.2645, lr: 0.004062
+00113m >> Global Model Test accuracy: 0.708100
+00113m round:451
+00113m #1: Layer='stage1.residual.3', Score=0.5948 (Cos Sim: 0.4052)
+00113m At round: 451, avg_loss: 0.1599, lr: 0.004054
+00113m >> Global Model Test accuracy: 0.671800
+00113m round:452
+00113m #1: Layer='stage1.residual.3', Score=0.5415 (Cos Sim: 0.4585)
+00113m At round: 452, avg_loss: 0.2020, lr: 0.004046
+00113m >> Global Model Test accuracy: 0.683100
+00113m round:453
+00113m #1: Layer='stage1.residual.3', Score=0.6144 (Cos Sim: 0.3856)
+00113m At round: 453, avg_loss: 0.1973, lr: 0.004038
+00113m >> Global Model Test accuracy: 0.691400
+00113m round:454
+00113m #1: Layer='classifier', Score=0.5470 (Cos Sim: 0.4530)
+00113m At round: 454, avg_loss: 0.1904, lr: 0.004030
+00114m >> Global Model Test accuracy: 0.642500
+00114m round:455
+00114m #1: Layer='pre.0', Score=0.6106 (Cos Sim: 0.3894)
+00114m At round: 455, avg_loss: 0.3028, lr: 0.004022
+00114m >> Global Model Test accuracy: 0.690400
+00114m round:456
+00114m #1: Layer='stage1.residual.3', Score=0.5266 (Cos Sim: 0.4734)
+00114m At round: 456, avg_loss: 0.1776, lr: 0.004014
+00114m >> Global Model Test accuracy: 0.698600
+00114m round:457
+00114m #1: Layer='classifier', Score=0.5821 (Cos Sim: 0.4179)
+00114m At round: 457, avg_loss: 0.1737, lr: 0.004006
+00114m >> Global Model Test accuracy: 0.684400
+00114m round:458
+00114m #1: Layer='pre.0', Score=0.5778 (Cos Sim: 0.4222)
+00114m At round: 458, avg_loss: 0.1948, lr: 0.003997
+00115m >> Global Model Test accuracy: 0.690600
+00115m round:459
+00115m #1: Layer='stage7.residual.6', Score=0.6067 (Cos Sim: 0.3933)
+00115m At round: 459, avg_loss: 0.2316, lr: 0.003989
+00115m At 459: last 10 acc: 0.6830999999999999
+00115m >> Global Model Test accuracy: 0.670100
+00115m round:460
+00115m #1: Layer='classifier', Score=0.4882 (Cos Sim: 0.5118)
+00115m At round: 460, avg_loss: 0.1401, lr: 0.003982
+00115m >> Global Model Test accuracy: 0.671500
+00115m round:461
+00115m #1: Layer='stage3.2.residual.6', Score=0.6272 (Cos Sim: 0.3728)
+00115m At round: 461, avg_loss: 0.1735, lr: 0.003974
+00115m >> Global Model Test accuracy: 0.693900
+00115m round:462
+00115m #1: Layer='classifier', Score=0.5667 (Cos Sim: 0.4333)
+00116m At round: 462, avg_loss: 0.2265, lr: 0.003966
+00116m >> Global Model Test accuracy: 0.699800
+00116m round:463
+00116m #1: Layer='stage7.residual.6', Score=0.6174 (Cos Sim: 0.3826)
+00116m At round: 463, avg_loss: 0.3009, lr: 0.003958
+00116m >> Global Model Test accuracy: 0.700000
+00116m round:464
+00116m #1: Layer='stage1.residual.3', Score=0.6030 (Cos Sim: 0.3970)
+00116m At round: 464, avg_loss: 0.1778, lr: 0.003950
+00116m >> Global Model Test accuracy: 0.697100
+00116m round:465
+00116m #1: Layer='classifier', Score=0.5884 (Cos Sim: 0.4116)
+00116m At round: 465, avg_loss: 0.1782, lr: 0.003942
+00116m >> Global Model Test accuracy: 0.667100
+00116m round:466
+00116m #1: Layer='stage3.2.residual.6', Score=0.6504 (Cos Sim: 0.3496)
+00117m At round: 466, avg_loss: 0.2849, lr: 0.003934
+00117m >> Global Model Test accuracy: 0.706900
+00117m round:467
+00117m #1: Layer='classifier', Score=0.5416 (Cos Sim: 0.4584)
+00117m At round: 467, avg_loss: 0.2620, lr: 0.003926
+00117m >> Global Model Test accuracy: 0.721800
+00117m round:468
+00117m #1: Layer='conv1.0', Score=0.6270 (Cos Sim: 0.3730)
+00117m At round: 468, avg_loss: 0.2065, lr: 0.003918
+00117m >> Global Model Test accuracy: 0.691500
+00117m round:469
+00117m #1: Layer='stage7.residual.6', Score=0.6316 (Cos Sim: 0.3684)
+00117m At round: 469, avg_loss: 0.3824, lr: 0.003910
+00117m At 469: last 10 acc: 0.6935100000000001
+00117m >> Global Model Test accuracy: 0.685500
+00117m round:470
+00117m #1: Layer='classifier', Score=0.5044 (Cos Sim: 0.4956)
+00117m At round: 470, avg_loss: 0.2080, lr: 0.003903
+00117m >> Global Model Test accuracy: 0.720600
+00117m round:471
+00117m #1: Layer='stage1.residual.3', Score=0.5847 (Cos Sim: 0.4153)
+00118m At round: 471, avg_loss: 0.1793, lr: 0.003895
+00118m >> Global Model Test accuracy: 0.675300
+00118m round:472
+00118m #1: Layer='classifier', Score=0.6063 (Cos Sim: 0.3937)
+00118m At round: 472, avg_loss: 0.2232, lr: 0.003887
+00118m >> Global Model Test accuracy: 0.697800
+00118m round:473
+00118m #1: Layer='stage1.residual.3', Score=0.6077 (Cos Sim: 0.3923)
+00118m At round: 473, avg_loss: 0.2931, lr: 0.003879
+00118m >> Global Model Test accuracy: 0.705200
+00118m round:474
+00118m #1: Layer='stage1.residual.3', Score=0.6173 (Cos Sim: 0.3827)
+00118m At round: 474, avg_loss: 0.2244, lr: 0.003871
+00118m >> Global Model Test accuracy: 0.653400
+00118m round:475
+00118m #1: Layer='stage1.residual.3', Score=0.6278 (Cos Sim: 0.3722)
+00119m At round: 475, avg_loss: 0.2193, lr: 0.003864
+00119m >> Global Model Test accuracy: 0.682200
+00119m round:476
+00119m #1: Layer='classifier', Score=0.6178 (Cos Sim: 0.3822)
+00119m At round: 476, avg_loss: 0.2270, lr: 0.003856
+00119m >> Global Model Test accuracy: 0.710800
+00119m round:477
+00119m #1: Layer='classifier', Score=0.6255 (Cos Sim: 0.3745)
+00119m At round: 477, avg_loss: 0.1704, lr: 0.003848
+00119m >> Global Model Test accuracy: 0.684900
+00119m round:478
+00119m #1: Layer='stage7.residual.6', Score=0.6159 (Cos Sim: 0.3841)
+00119m At round: 478, avg_loss: 0.2568, lr: 0.003841
+00119m >> Global Model Test accuracy: 0.714700
+00119m round:479
+00119m #1: Layer='classifier', Score=0.5708 (Cos Sim: 0.4292)
+00120m At round: 479, avg_loss: 0.1556, lr: 0.003833
+00120m At 479: last 10 acc: 0.6923
+00120m >> Global Model Test accuracy: 0.678100
+00120m round:480
+00120m #1: Layer='conv1.0', Score=0.5849 (Cos Sim: 0.4151)
+00120m At round: 480, avg_loss: 0.1867, lr: 0.003825
+00120m >> Global Model Test accuracy: 0.693900
+00120m round:481
+00120m #1: Layer='stage1.residual.3', Score=0.6337 (Cos Sim: 0.3663)
+00120m At round: 481, avg_loss: 0.2399, lr: 0.003818
+00120m >> Global Model Test accuracy: 0.671700
+00120m round:482
+00120m #1: Layer='classifier', Score=0.5871 (Cos Sim: 0.4129)
+00120m At round: 482, avg_loss: 0.1648, lr: 0.003810
+00120m >> Global Model Test accuracy: 0.686800
+00120m round:483
+00120m #1: Layer='stage1.residual.3', Score=0.6197 (Cos Sim: 0.3803)
+00121m At round: 483, avg_loss: 0.1744, lr: 0.003802
+00121m >> Global Model Test accuracy: 0.684100
+00121m round:484
+00121m #1: Layer='stage1.residual.6', Score=0.6362 (Cos Sim: 0.3638)
+00121m At round: 484, avg_loss: 0.1453, lr: 0.003795
+00121m >> Global Model Test accuracy: 0.699000
+00121m round:485
+00121m #1: Layer='stage3.2.residual.6', Score=0.6407 (Cos Sim: 0.3593)
+00121m At round: 485, avg_loss: 0.1939, lr: 0.003787
+00121m >> Global Model Test accuracy: 0.715800
+00121m round:486
+00121m #1: Layer='stage1.residual.3', Score=0.6347 (Cos Sim: 0.3653)
+00121m At round: 486, avg_loss: 0.2508, lr: 0.003780
+00121m >> Global Model Test accuracy: 0.676400
+00121m round:487
+00121m #1: Layer='stage2.0.residual.3', Score=0.6334 (Cos Sim: 0.3666)
+00122m At round: 487, avg_loss: 0.2774, lr: 0.003772
+00122m >> Global Model Test accuracy: 0.698400
+00122m round:488
+00122m #1: Layer='stage1.residual.3', Score=0.5762 (Cos Sim: 0.4238)
+00122m At round: 488, avg_loss: 0.2524, lr: 0.003764
+00122m >> Global Model Test accuracy: 0.685900
+00122m round:489
+00122m #1: Layer='classifier', Score=0.5282 (Cos Sim: 0.4718)
+00122m At round: 489, avg_loss: 0.2050, lr: 0.003757
+00122m At 489: last 10 acc: 0.6903699999999999
+00122m >> Global Model Test accuracy: 0.691700
+00122m round:490
+00122m #1: Layer='stage1.residual.3', Score=0.4840 (Cos Sim: 0.5160)
+00122m At round: 490, avg_loss: 0.1728, lr: 0.003749
+00122m >> Global Model Test accuracy: 0.706200
+00122m round:491
+00122m #1: Layer='stage3.2.residual.6', Score=0.6445 (Cos Sim: 0.3555)
+00123m At round: 491, avg_loss: 0.2115, lr: 0.003742
+00123m >> Global Model Test accuracy: 0.647800
+00123m round:492
+00123m #1: Layer='classifier', Score=0.5576 (Cos Sim: 0.4424)
+00123m At round: 492, avg_loss: 0.1985, lr: 0.003734
+00123m >> Global Model Test accuracy: 0.687300
+00123m round:493
+00123m #1: Layer='stage1.residual.3', Score=0.6052 (Cos Sim: 0.3948)
+00123m At round: 493, avg_loss: 0.1492, lr: 0.003727
+00123m >> Global Model Test accuracy: 0.719200
+00123m round:494
+00123m #1: Layer='stage1.residual.3', Score=0.5085 (Cos Sim: 0.4915)
+00123m At round: 494, avg_loss: 0.2349, lr: 0.003720
+00123m >> Global Model Test accuracy: 0.697700
+00123m round:495
+00123m #1: Layer='stage1.residual.3', Score=0.6102 (Cos Sim: 0.3898)
+00124m At round: 495, avg_loss: 0.1654, lr: 0.003712
+00124m >> Global Model Test accuracy: 0.726300
+00124m round:496
+00124m #1: Layer='stage2.0.residual.3', Score=0.6461 (Cos Sim: 0.3539)
+00124m At round: 496, avg_loss: 0.1761, lr: 0.003705
+00124m >> Global Model Test accuracy: 0.723800
+00124m round:497
+00124m #1: Layer='stage1.residual.3', Score=0.5870 (Cos Sim: 0.4130)
+00124m At round: 497, avg_loss: 0.1215, lr: 0.003697
+00124m >> Global Model Test accuracy: 0.704600
+00124m round:498
+00124m #1: Layer='pre.0', Score=0.5897 (Cos Sim: 0.4103)
+00124m At round: 498, avg_loss: 0.2474, lr: 0.003690
+00124m >> Global Model Test accuracy: 0.697200
+00124m round:499
+00124m #1: Layer='pre.0', Score=0.5781 (Cos Sim: 0.4219)
+00125m At round: 499, avg_loss: 0.1600, lr: 0.003682
+00125m At 499: last 10 acc: 0.7008300000000001
+00125m >> Global Model Test accuracy: 0.698200
+00125m max: 0.7263
+00125m acc10: 0.7008300000000001
+00125m acc30: 0.6944999999999999
+00125m acc50: 0.6920220000000001

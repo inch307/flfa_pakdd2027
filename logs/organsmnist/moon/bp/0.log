@@ -1,0 +1,314 @@
+00000m round:0
+00000m At round: 0, avg_loss: 5.3901, lr: 0.010000
+00000m >> Global Model Test accuracy: 0.079755
+00000m round:1
+00000m At round: 1, avg_loss: 3.0076, lr: 0.009980
+00000m >> Global Model Test accuracy: 0.079755
+00000m round:2
+00000m At round: 2, avg_loss: 2.0957, lr: 0.009960
+00000m >> Global Model Test accuracy: 0.079755
+00000m round:3
+00000m At round: 3, avg_loss: 1.7010, lr: 0.009940
+00000m >> Global Model Test accuracy: 0.079755
+00000m round:4
+00000m At round: 4, avg_loss: 2.2917, lr: 0.009920
+00000m >> Global Model Test accuracy: 0.078509
+00000m round:5
+00000m At round: 5, avg_loss: 2.8277, lr: 0.009900
+00000m >> Global Model Test accuracy: 0.107964
+00000m round:6
+00001m At round: 6, avg_loss: 3.4245, lr: 0.009881
+00001m >> Global Model Test accuracy: 0.166195
+00001m round:7
+00001m At round: 7, avg_loss: 1.5447, lr: 0.009861
+00001m >> Global Model Test accuracy: 0.236094
+00001m round:8
+00001m At round: 8, avg_loss: 3.0631, lr: 0.009841
+00001m >> Global Model Test accuracy: 0.274046
+00001m round:9
+00001m At round: 9, avg_loss: 2.4527, lr: 0.009821
+00001m At 9: last 10 acc: 0.14665231675540955
+00001m >> Global Model Test accuracy: 0.284695
+00001m round:10
+00001m At round: 10, avg_loss: 3.4139, lr: 0.009802
+00001m >> Global Model Test accuracy: 0.260338
+00001m round:11
+00001m At round: 11, avg_loss: 4.7054, lr: 0.009782
+00001m >> Global Model Test accuracy: 0.319134
+00001m round:12
+00001m At round: 12, avg_loss: 2.0969, lr: 0.009763
+00001m >> Global Model Test accuracy: 0.230543
+00001m round:13
+00001m At round: 13, avg_loss: 1.3583, lr: 0.009743
+00001m >> Global Model Test accuracy: 0.269401
+00001m round:14
+00001m At round: 14, avg_loss: 3.0104, lr: 0.009724
+00001m >> Global Model Test accuracy: 0.273706
+00001m round:15
+00001m At round: 15, avg_loss: 1.7152, lr: 0.009704
+00001m >> Global Model Test accuracy: 0.359692
+00001m round:16
+00001m At round: 16, avg_loss: 1.5119, lr: 0.009685
+00001m >> Global Model Test accuracy: 0.253767
+00001m round:17
+00002m At round: 17, avg_loss: 1.1635, lr: 0.009665
+00002m >> Global Model Test accuracy: 0.309845
+00002m round:18
+00002m At round: 18, avg_loss: 2.0898, lr: 0.009646
+00002m >> Global Model Test accuracy: 0.270987
+00002m round:19
+00002m At round: 19, avg_loss: 2.4848, lr: 0.009627
+00002m At 19: last 10 acc: 0.2868358445678033
+00002m >> Global Model Test accuracy: 0.320947
+00002m round:20
+00002m At round: 20, avg_loss: 1.8297, lr: 0.009608
+00002m >> Global Model Test accuracy: 0.259545
+00002m round:21
+00002m At round: 21, avg_loss: 1.6607, lr: 0.009588
+00002m >> Global Model Test accuracy: 0.298856
+00002m round:22
+00002m At round: 22, avg_loss: 1.3290, lr: 0.009569
+00002m >> Global Model Test accuracy: 0.309052
+00002m round:23
+00002m At round: 23, avg_loss: 1.2297, lr: 0.009550
+00002m >> Global Model Test accuracy: 0.471281
+00002m round:24
+00002m At round: 24, avg_loss: 1.5337, lr: 0.009531
+00002m >> Global Model Test accuracy: 0.425626
+00002m round:25
+00002m At round: 25, avg_loss: 1.2047, lr: 0.009512
+00002m >> Global Model Test accuracy: 0.272120
+00002m round:26
+00002m At round: 26, avg_loss: 1.2450, lr: 0.009493
+00002m >> Global Model Test accuracy: 0.317095
+00002m round:27
+00002m At round: 27, avg_loss: 1.8043, lr: 0.009474
+00002m >> Global Model Test accuracy: 0.449643
+00002m round:28
+00002m At round: 28, avg_loss: 1.9745, lr: 0.009455
+00003m >> Global Model Test accuracy: 0.210377
+00003m round:29
+00003m At round: 29, avg_loss: 1.5393, lr: 0.009436
+00003m At 29: last 10 acc: 0.3279370114421661
+00003m >> Global Model Test accuracy: 0.265775
+00003m round:30
+00003m At round: 30, avg_loss: 1.4364, lr: 0.009417
+00003m >> Global Model Test accuracy: 0.432197
+00003m round:31
+00003m At round: 31, avg_loss: 1.3044, lr: 0.009398
+00003m >> Global Model Test accuracy: 0.334768
+00003m round:32
+00003m At round: 32, avg_loss: 1.2092, lr: 0.009379
+00003m >> Global Model Test accuracy: 0.411465
+00003m round:33
+00003m At round: 33, avg_loss: 1.0567, lr: 0.009361
+00003m >> Global Model Test accuracy: 0.305427
+00003m round:34
+00003m At round: 34, avg_loss: 1.2503, lr: 0.009342
+00003m >> Global Model Test accuracy: 0.274725
+00003m round:35
+00003m At round: 35, avg_loss: 2.8811, lr: 0.009323
+00003m >> Global Model Test accuracy: 0.428345
+00003m round:36
+00003m At round: 36, avg_loss: 1.2427, lr: 0.009305
+00003m >> Global Model Test accuracy: 0.393678
+00003m round:37
+00003m At round: 37, avg_loss: 1.3235, lr: 0.009286
+00003m >> Global Model Test accuracy: 0.348250
+00003m round:38
+00003m At round: 38, avg_loss: 1.3954, lr: 0.009267
+00003m >> Global Model Test accuracy: 0.392092
+00003m round:39
+00003m At round: 39, avg_loss: 1.5275, lr: 0.009249
+00004m At 39: last 10 acc: 0.3777160983346551
+00004m >> Global Model Test accuracy: 0.456214
+00004m round:40
+00004m At round: 40, avg_loss: 1.5741, lr: 0.009230
+00004m >> Global Model Test accuracy: 0.314036
+00004m round:41
+00004m At round: 41, avg_loss: 2.7176, lr: 0.009212
+00004m >> Global Model Test accuracy: 0.319814
+00004m round:42
+00004m At round: 42, avg_loss: 2.4126, lr: 0.009194
+00004m >> Global Model Test accuracy: 0.351875
+00004m round:43
+00004m At round: 43, avg_loss: 2.5706, lr: 0.009175
+00004m >> Global Model Test accuracy: 0.301461
+00004m round:44
+00004m At round: 44, avg_loss: 1.3035, lr: 0.009157
+00004m >> Global Model Test accuracy: 0.422114
+00004m round:45
+00004m At round: 45, avg_loss: 1.3172, lr: 0.009138
+00004m >> Global Model Test accuracy: 0.312111
+00004m round:46
+00004m At round: 46, avg_loss: 1.3573, lr: 0.009120
+00004m >> Global Model Test accuracy: 0.382576
+00004m round:47
+00004m At round: 47, avg_loss: 1.4811, lr: 0.009102
+00004m >> Global Model Test accuracy: 0.343038
+00004m round:48
+00004m At round: 48, avg_loss: 2.4357, lr: 0.009084
+00004m >> Global Model Test accuracy: 0.270534
+00004m round:49
+00004m At round: 49, avg_loss: 1.3426, lr: 0.009066
+00004m At 49: last 10 acc: 0.33997960802084515
+00004m >> Global Model Test accuracy: 0.382236
+00004m round:50
+00005m At round: 50, avg_loss: 2.3581, lr: 0.009047
+00005m >> Global Model Test accuracy: 0.374533
+00005m round:51
+00005m At round: 51, avg_loss: 1.8090, lr: 0.009029
+00005m >> Global Model Test accuracy: 0.386994
+00005m round:52
+00005m At round: 52, avg_loss: 1.6387, lr: 0.009011
+00005m >> Global Model Test accuracy: 0.387674
+00005m round:53
+00005m At round: 53, avg_loss: 1.1051, lr: 0.008993
+00005m >> Global Model Test accuracy: 0.504135
+00005m round:54
+00005m At round: 54, avg_loss: 1.2716, lr: 0.008975
+00005m >> Global Model Test accuracy: 0.340319
+00005m round:55
+00005m At round: 55, avg_loss: 1.4116, lr: 0.008957
+00005m >> Global Model Test accuracy: 0.500736
+00005m round:56
+00005m At round: 56, avg_loss: 1.2878, lr: 0.008939
+00005m >> Global Model Test accuracy: 0.482837
+00005m round:57
+00005m At round: 57, avg_loss: 1.0334, lr: 0.008922
+00005m >> Global Model Test accuracy: 0.461992
+00005m round:58
+00005m At round: 58, avg_loss: 1.2000, lr: 0.008904
+00005m >> Global Model Test accuracy: 0.487255
+00005m round:59
+00005m At round: 59, avg_loss: 0.9528, lr: 0.008886
+00005m At 59: last 10 acc: 0.42947773875608924
+00005m >> Global Model Test accuracy: 0.368302
+00005m round:60
+00005m At round: 60, avg_loss: 1.2813, lr: 0.008868
+00005m >> Global Model Test accuracy: 0.496205
+00005m round:61
+00005m At round: 61, avg_loss: 1.1414, lr: 0.008850
+00005m >> Global Model Test accuracy: 0.561346
+00005m round:62
+00006m At round: 62, avg_loss: 0.9811, lr: 0.008833
+00006m >> Global Model Test accuracy: 0.392885
+00006m round:63
+00006m At round: 63, avg_loss: 1.2065, lr: 0.008815
+00006m >> Global Model Test accuracy: 0.494845
+00006m round:64
+00006m At round: 64, avg_loss: 1.1712, lr: 0.008797
+00006m >> Global Model Test accuracy: 0.563612
+00006m round:65
+00006m At round: 65, avg_loss: 0.8462, lr: 0.008780
+00006m >> Global Model Test accuracy: 0.420075
+00006m round:66
+00006m At round: 66, avg_loss: 0.8879, lr: 0.008762
+00006m >> Global Model Test accuracy: 0.484989
+00006m round:67
+00006m At round: 67, avg_loss: 1.3516, lr: 0.008745
+00006m >> Global Model Test accuracy: 0.519769
+00006m round:68
+00006m At round: 68, avg_loss: 0.8738, lr: 0.008727
+00006m >> Global Model Test accuracy: 0.437181
+00006m round:69
+00006m At round: 69, avg_loss: 1.0970, lr: 0.008710
+00006m At 69: last 10 acc: 0.47729692987424954
+00006m >> Global Model Test accuracy: 0.402062
+00006m round:70
+00006m At round: 70, avg_loss: 1.2739, lr: 0.008692
+00006m >> Global Model Test accuracy: 0.482723
+00006m round:71
+00006m At round: 71, avg_loss: 0.6436, lr: 0.008675
+00006m >> Global Model Test accuracy: 0.374646
+00006m round:72
+00006m At round: 72, avg_loss: 1.4030, lr: 0.008658
+00006m >> Global Model Test accuracy: 0.404101
+00006m round:73
+00007m At round: 73, avg_loss: 1.2857, lr: 0.008640
+00007m >> Global Model Test accuracy: 0.514218
+00007m round:74
+00007m At round: 74, avg_loss: 0.8681, lr: 0.008623
+00007m >> Global Model Test accuracy: 0.498810
+00007m round:75
+00007m At round: 75, avg_loss: 1.2097, lr: 0.008606
+00007m >> Global Model Test accuracy: 0.348929
+00007m round:76
+00007m At round: 76, avg_loss: 1.0851, lr: 0.008589
+00007m >> Global Model Test accuracy: 0.448963
+00007m round:77
+00007m At round: 77, avg_loss: 1.3282, lr: 0.008571
+00007m >> Global Model Test accuracy: 0.370907
+00007m round:78
+00007m At round: 78, avg_loss: 1.5434, lr: 0.008554
+00007m >> Global Model Test accuracy: 0.517390
+00007m round:79
+00007m At round: 79, avg_loss: 0.8988, lr: 0.008537
+00007m At 79: last 10 acc: 0.43990030587968726
+00007m >> Global Model Test accuracy: 0.438314
+00007m round:80
+00007m At round: 80, avg_loss: 1.4118, lr: 0.008520
+00007m >> Global Model Test accuracy: 0.478758
+00007m round:81
+00007m At round: 81, avg_loss: 0.7377, lr: 0.008503
+00007m >> Global Model Test accuracy: 0.537329
+00007m round:82
+00007m At round: 82, avg_loss: 1.3988, lr: 0.008486
+00007m >> Global Model Test accuracy: 0.496771
+00007m round:83
+00008m At round: 83, avg_loss: 0.8040, lr: 0.008469
+00008m >> Global Model Test accuracy: 0.610626
+00008m round:84
+00008m At round: 84, avg_loss: 0.7547, lr: 0.008452
+00008m >> Global Model Test accuracy: 0.605982
+00008m round:85
+00008m At round: 85, avg_loss: 0.5851, lr: 0.008435
+00008m >> Global Model Test accuracy: 0.484310
+00008m round:86
+00008m At round: 86, avg_loss: 1.1298, lr: 0.008418
+00008m >> Global Model Test accuracy: 0.553982
+00008m round:87
+00008m At round: 87, avg_loss: 0.6870, lr: 0.008402
+00008m >> Global Model Test accuracy: 0.551490
+00008m round:88
+00008m At round: 88, avg_loss: 0.7759, lr: 0.008385
+00008m >> Global Model Test accuracy: 0.455308
+00008m round:89
+00008m At round: 89, avg_loss: 0.8768, lr: 0.008368
+00008m At 89: last 10 acc: 0.5308032174011557
+00008m >> Global Model Test accuracy: 0.533477
+00008m round:90
+00008m At round: 90, avg_loss: 1.2503, lr: 0.008351
+00008m >> Global Model Test accuracy: 0.581171
+00008m round:91
+00008m At round: 91, avg_loss: 0.8511, lr: 0.008334
+00008m >> Global Model Test accuracy: 0.613572
+00008m round:92
+00008m At round: 92, avg_loss: 0.7422, lr: 0.008318
+00008m >> Global Model Test accuracy: 0.568143
+00008m round:93
+00008m At round: 93, avg_loss: 0.8017, lr: 0.008301
+00008m >> Global Model Test accuracy: 0.545599
+00008m round:94
+00008m At round: 94, avg_loss: 0.7518, lr: 0.008285
+00008m >> Global Model Test accuracy: 0.626487
+00008m round:95
+00009m At round: 95, avg_loss: 0.6338, lr: 0.008268
+00009m >> Global Model Test accuracy: 0.570975
+00009m round:96
+00009m At round: 96, avg_loss: 0.7557, lr: 0.008251
+00009m >> Global Model Test accuracy: 0.534950
+00009m round:97
+00009m At round: 97, avg_loss: 0.5887, lr: 0.008235
+00009m >> Global Model Test accuracy: 0.371927
+00009m round:98
+00009m At round: 98, avg_loss: 1.5010, lr: 0.008219
+00009m >> Global Model Test accuracy: 0.469355
+00009m round:99
+00009m At round: 99, avg_loss: 0.9388, lr: 0.008202
+00009m At 99: last 10 acc: 0.5397756882292966
+00009m >> Global Model Test accuracy: 0.515577
+00009m max: 0.626486915146709
+00009m acc10: 0.5397756882292966
+00009m acc30: 0.5034930705033797
+00009m acc50: 0.48345077602809583
