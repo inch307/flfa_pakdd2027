@@ -1,0 +1,601 @@
+round:0
+At round: 0, avg_loss: 3.4203, lr: 0.010000
+>> Global Model Test accuracy: 0.100000
+round:1
+--- FA Layers Selected for Round 1 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.7581 (Cos Sim: 0.2419)
+At round: 1, avg_loss: 3.3417, lr: 0.009980
+>> Global Model Test accuracy: 0.100000
+round:2
+--- FA Layers Selected for Round 2 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.3', Score=0.6529 (Cos Sim: 0.3471)
+At round: 2, avg_loss: 0.9031, lr: 0.009960
+>> Global Model Test accuracy: 0.191500
+round:3
+--- FA Layers Selected for Round 3 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.0.residual.3', Score=0.5766 (Cos Sim: 0.4234)
+At round: 3, avg_loss: 1.0182, lr: 0.009940
+>> Global Model Test accuracy: 0.316500
+round:4
+--- FA Layers Selected for Round 4 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.3', Score=0.5732 (Cos Sim: 0.4268)
+At round: 4, avg_loss: 1.0653, lr: 0.009920
+>> Global Model Test accuracy: 0.225000
+round:5
+--- FA Layers Selected for Round 5 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage3.1.residual.3', Score=0.5751 (Cos Sim: 0.4249)
+At round: 5, avg_loss: 1.1611, lr: 0.009900
+>> Global Model Test accuracy: 0.348000
+round:6
+--- FA Layers Selected for Round 6 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.3', Score=0.6998 (Cos Sim: 0.3002)
+At round: 6, avg_loss: 1.0862, lr: 0.009881
+>> Global Model Test accuracy: 0.385200
+round:7
+--- FA Layers Selected for Round 7 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.0.residual.0', Score=0.5808 (Cos Sim: 0.4192)
+At round: 7, avg_loss: 0.8134, lr: 0.009861
+>> Global Model Test accuracy: 0.494900
+round:8
+--- FA Layers Selected for Round 8 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.3', Score=0.5564 (Cos Sim: 0.4436)
+At round: 8, avg_loss: 0.8016, lr: 0.009841
+>> Global Model Test accuracy: 0.475900
+round:9
+--- FA Layers Selected for Round 9 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.0.residual.0', Score=0.5778 (Cos Sim: 0.4222)
+At round: 9, avg_loss: 0.9752, lr: 0.009821
+>> Global Model Test accuracy: 0.344400
+round:10
+--- FA Layers Selected for Round 10 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage3.0.residual.3', Score=0.5193 (Cos Sim: 0.4807)
+At round: 10, avg_loss: 0.9042, lr: 0.009802
+>> Global Model Test accuracy: 0.549600
+round:11
+--- FA Layers Selected for Round 11 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.1.residual.0', Score=0.5231 (Cos Sim: 0.4769)
+At round: 11, avg_loss: 0.6326, lr: 0.009782
+>> Global Model Test accuracy: 0.605100
+round:12
+--- FA Layers Selected for Round 12 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.0.residual.3', Score=0.5835 (Cos Sim: 0.4165)
+At round: 12, avg_loss: 0.3954, lr: 0.009763
+>> Global Model Test accuracy: 0.289300
+round:13
+--- FA Layers Selected for Round 13 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.6', Score=0.6261 (Cos Sim: 0.3739)
+At round: 13, avg_loss: 1.4204, lr: 0.009743
+>> Global Model Test accuracy: 0.617400
+round:14
+--- FA Layers Selected for Round 14 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.3', Score=0.5205 (Cos Sim: 0.4795)
+At round: 14, avg_loss: 2.1762, lr: 0.009724
+>> Global Model Test accuracy: 0.415200
+round:15
+--- FA Layers Selected for Round 15 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.6', Score=0.6137 (Cos Sim: 0.3863)
+At round: 15, avg_loss: 0.9768, lr: 0.009704
+>> Global Model Test accuracy: 0.521100
+round:16
+--- FA Layers Selected for Round 16 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.0.residual.0', Score=0.5492 (Cos Sim: 0.4508)
+At round: 16, avg_loss: 0.5780, lr: 0.009685
+>> Global Model Test accuracy: 0.451300
+round:17
+--- FA Layers Selected for Round 17 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage4.0.residual.3', Score=0.5062 (Cos Sim: 0.4938)
+At round: 17, avg_loss: 0.7381, lr: 0.009665
+>> Global Model Test accuracy: 0.639100
+round:18
+--- FA Layers Selected for Round 18 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage4.0.residual.3', Score=0.4991 (Cos Sim: 0.5009)
+At round: 18, avg_loss: 0.8459, lr: 0.009646
+>> Global Model Test accuracy: 0.472800
+round:19
+--- FA Layers Selected for Round 19 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.0.residual.0', Score=0.4637 (Cos Sim: 0.5363)
+At round: 19, avg_loss: 0.5668, lr: 0.009627
+>> Global Model Test accuracy: 0.584900
+round:20
+--- FA Layers Selected for Round 20 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage3.0.residual.3', Score=0.5026 (Cos Sim: 0.4974)
+At round: 20, avg_loss: 0.6358, lr: 0.009608
+>> Global Model Test accuracy: 0.661200
+round:21
+--- FA Layers Selected for Round 21 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.3', Score=0.5742 (Cos Sim: 0.4258)
+At round: 21, avg_loss: 0.4261, lr: 0.009588
+>> Global Model Test accuracy: 0.614900
+round:22
+--- FA Layers Selected for Round 22 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.3', Score=0.5508 (Cos Sim: 0.4492)
+At round: 22, avg_loss: 0.3950, lr: 0.009569
+>> Global Model Test accuracy: 0.476100
+round:23
+--- FA Layers Selected for Round 23 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage4.0.residual.0', Score=0.5425 (Cos Sim: 0.4575)
+At round: 23, avg_loss: 0.8902, lr: 0.009550
+>> Global Model Test accuracy: 0.637900
+round:24
+--- FA Layers Selected for Round 24 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage4.0.residual.3', Score=0.5073 (Cos Sim: 0.4927)
+At round: 24, avg_loss: 0.4415, lr: 0.009531
+>> Global Model Test accuracy: 0.621500
+round:25
+--- FA Layers Selected for Round 25 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.6', Score=0.5449 (Cos Sim: 0.4551)
+At round: 25, avg_loss: 0.3922, lr: 0.009512
+>> Global Model Test accuracy: 0.719600
+round:26
+--- FA Layers Selected for Round 26 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage4.1.residual.3', Score=0.5211 (Cos Sim: 0.4789)
+At round: 26, avg_loss: 0.3498, lr: 0.009493
+>> Global Model Test accuracy: 0.482900
+round:27
+--- FA Layers Selected for Round 27 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage4.2.residual.3', Score=0.5470 (Cos Sim: 0.4530)
+At round: 27, avg_loss: 1.2850, lr: 0.009474
+>> Global Model Test accuracy: 0.540700
+round:28
+--- FA Layers Selected for Round 28 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.3', Score=0.4986 (Cos Sim: 0.5014)
+At round: 28, avg_loss: 0.9004, lr: 0.009455
+>> Global Model Test accuracy: 0.722000
+round:29
+--- FA Layers Selected for Round 29 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage3.0.residual.0', Score=0.5289 (Cos Sim: 0.4711)
+At round: 29, avg_loss: 0.5619, lr: 0.009436
+>> Global Model Test accuracy: 0.654600
+round:30
+--- FA Layers Selected for Round 30 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage3.0.residual.0', Score=0.5360 (Cos Sim: 0.4640)
+At round: 30, avg_loss: 0.4971, lr: 0.009417
+>> Global Model Test accuracy: 0.603400
+round:31
+--- FA Layers Selected for Round 31 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.3', Score=0.5401 (Cos Sim: 0.4599)
+At round: 31, avg_loss: 0.6080, lr: 0.009398
+>> Global Model Test accuracy: 0.764100
+round:32
+--- FA Layers Selected for Round 32 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.1.residual.0', Score=0.5427 (Cos Sim: 0.4573)
+At round: 32, avg_loss: 0.2882, lr: 0.009379
+>> Global Model Test accuracy: 0.720800
+round:33
+--- FA Layers Selected for Round 33 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.5645 (Cos Sim: 0.4355)
+At round: 33, avg_loss: 0.4740, lr: 0.009361
+>> Global Model Test accuracy: 0.768200
+round:34
+--- FA Layers Selected for Round 34 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage3.2.residual.3', Score=0.5611 (Cos Sim: 0.4389)
+At round: 34, avg_loss: 0.4920, lr: 0.009342
+>> Global Model Test accuracy: 0.396200
+round:35
+--- FA Layers Selected for Round 35 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.0', Score=0.6703 (Cos Sim: 0.3297)
+At round: 35, avg_loss: 0.4594, lr: 0.009323
+>> Global Model Test accuracy: 0.712800
+round:36
+--- FA Layers Selected for Round 36 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.0.residual.0', Score=0.5513 (Cos Sim: 0.4487)
+At round: 36, avg_loss: 0.4812, lr: 0.009305
+>> Global Model Test accuracy: 0.727700
+round:37
+--- FA Layers Selected for Round 37 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage3.0.residual.0', Score=0.5124 (Cos Sim: 0.4876)
+At round: 37, avg_loss: 0.5254, lr: 0.009286
+>> Global Model Test accuracy: 0.728400
+round:38
+--- FA Layers Selected for Round 38 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.3', Score=0.5861 (Cos Sim: 0.4139)
+At round: 38, avg_loss: 0.4801, lr: 0.009267
+>> Global Model Test accuracy: 0.732800
+round:39
+--- FA Layers Selected for Round 39 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.3', Score=0.5550 (Cos Sim: 0.4450)
+At round: 39, avg_loss: 0.3490, lr: 0.009249
+>> Global Model Test accuracy: 0.695600
+round:40
+--- FA Layers Selected for Round 40 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.3', Score=0.5020 (Cos Sim: 0.4980)
+At round: 40, avg_loss: 0.3557, lr: 0.009230
+>> Global Model Test accuracy: 0.549300
+round:41
+--- FA Layers Selected for Round 41 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage3.2.residual.0', Score=0.5126 (Cos Sim: 0.4874)
+At round: 41, avg_loss: 0.6080, lr: 0.009212
+>> Global Model Test accuracy: 0.687300
+round:42
+--- FA Layers Selected for Round 42 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.1.residual.3', Score=0.4885 (Cos Sim: 0.5115)
+At round: 42, avg_loss: 0.5440, lr: 0.009194
+>> Global Model Test accuracy: 0.664800
+round:43
+--- FA Layers Selected for Round 43 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.3', Score=0.5774 (Cos Sim: 0.4226)
+At round: 43, avg_loss: 0.4316, lr: 0.009175
+>> Global Model Test accuracy: 0.654700
+round:44
+--- FA Layers Selected for Round 44 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.1.residual.0', Score=0.5204 (Cos Sim: 0.4796)
+At round: 44, avg_loss: 0.3535, lr: 0.009157
+>> Global Model Test accuracy: 0.577800
+round:45
+--- FA Layers Selected for Round 45 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage4.3.residual.3', Score=0.5188 (Cos Sim: 0.4812)
+At round: 45, avg_loss: 0.4902, lr: 0.009138
+>> Global Model Test accuracy: 0.713400
+round:46
+--- FA Layers Selected for Round 46 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.3', Score=0.5695 (Cos Sim: 0.4305)
+At round: 46, avg_loss: 0.3607, lr: 0.009120
+>> Global Model Test accuracy: 0.683800
+round:47
+--- FA Layers Selected for Round 47 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage3.2.residual.3', Score=0.4987 (Cos Sim: 0.5013)
+At round: 47, avg_loss: 0.4532, lr: 0.009102
+>> Global Model Test accuracy: 0.658200
+round:48
+--- FA Layers Selected for Round 48 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage3.2.residual.3', Score=0.5298 (Cos Sim: 0.4702)
+At round: 48, avg_loss: 0.4145, lr: 0.009084
+>> Global Model Test accuracy: 0.659600
+round:49
+--- FA Layers Selected for Round 49 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage3.1.residual.0', Score=0.5061 (Cos Sim: 0.4939)
+At round: 49, avg_loss: 0.3701, lr: 0.009066
+>> Global Model Test accuracy: 0.693100
+round:50
+--- FA Layers Selected for Round 50 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.5506 (Cos Sim: 0.4494)
+At round: 50, avg_loss: 0.4211, lr: 0.009047
+>> Global Model Test accuracy: 0.585600
+round:51
+--- FA Layers Selected for Round 51 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.3', Score=0.5619 (Cos Sim: 0.4381)
+At round: 51, avg_loss: 0.4051, lr: 0.009029
+>> Global Model Test accuracy: 0.634000
+round:52
+--- FA Layers Selected for Round 52 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.3', Score=0.5004 (Cos Sim: 0.4996)
+At round: 52, avg_loss: 0.3851, lr: 0.009011
+>> Global Model Test accuracy: 0.667900
+round:53
+--- FA Layers Selected for Round 53 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.1.residual.0', Score=0.5294 (Cos Sim: 0.4706)
+At round: 53, avg_loss: 0.2702, lr: 0.008993
+>> Global Model Test accuracy: 0.762500
+round:54
+--- FA Layers Selected for Round 54 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.7010 (Cos Sim: 0.2990)
+At round: 54, avg_loss: 0.3858, lr: 0.008975
+>> Global Model Test accuracy: 0.507000
+round:55
+--- FA Layers Selected for Round 55 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.3', Score=0.5919 (Cos Sim: 0.4081)
+At round: 55, avg_loss: 0.6051, lr: 0.008957
+>> Global Model Test accuracy: 0.772700
+round:56
+--- FA Layers Selected for Round 56 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage3.0.residual.0', Score=0.4625 (Cos Sim: 0.5375)
+At round: 56, avg_loss: 0.2791, lr: 0.008939
+>> Global Model Test accuracy: 0.774000
+round:57
+--- FA Layers Selected for Round 57 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.0.residual.0', Score=0.5118 (Cos Sim: 0.4882)
+At round: 57, avg_loss: 0.3837, lr: 0.008922
+>> Global Model Test accuracy: 0.758600
+round:58
+--- FA Layers Selected for Round 58 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.0.residual.0', Score=0.5383 (Cos Sim: 0.4617)
+At round: 58, avg_loss: 0.2670, lr: 0.008904
+>> Global Model Test accuracy: 0.651000
+round:59
+--- FA Layers Selected for Round 59 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.5822 (Cos Sim: 0.4178)
+At round: 59, avg_loss: 0.4927, lr: 0.008886
+>> Global Model Test accuracy: 0.790900
+round:60
+--- FA Layers Selected for Round 60 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.3', Score=0.5389 (Cos Sim: 0.4611)
+At round: 60, avg_loss: 0.3954, lr: 0.008868
+>> Global Model Test accuracy: 0.697500
+round:61
+--- FA Layers Selected for Round 61 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.1.residual.3', Score=0.5544 (Cos Sim: 0.4456)
+At round: 61, avg_loss: 0.5453, lr: 0.008850
+>> Global Model Test accuracy: 0.736900
+round:62
+--- FA Layers Selected for Round 62 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.1.residual.0', Score=0.5330 (Cos Sim: 0.4670)
+At round: 62, avg_loss: 0.3521, lr: 0.008833
+>> Global Model Test accuracy: 0.697100
+round:63
+--- FA Layers Selected for Round 63 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.0.residual.0', Score=0.5055 (Cos Sim: 0.4945)
+At round: 63, avg_loss: 0.3687, lr: 0.008815
+>> Global Model Test accuracy: 0.804900
+round:64
+--- FA Layers Selected for Round 64 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage3.0.residual.0', Score=0.5120 (Cos Sim: 0.4880)
+At round: 64, avg_loss: 0.3331, lr: 0.008797
+>> Global Model Test accuracy: 0.561000
+round:65
+--- FA Layers Selected for Round 65 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage3.0.residual.3', Score=0.4923 (Cos Sim: 0.5077)
+At round: 65, avg_loss: 0.3873, lr: 0.008780
+>> Global Model Test accuracy: 0.698300
+round:66
+--- FA Layers Selected for Round 66 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.6', Score=0.5058 (Cos Sim: 0.4942)
+At round: 66, avg_loss: 0.3363, lr: 0.008762
+>> Global Model Test accuracy: 0.807800
+round:67
+--- FA Layers Selected for Round 67 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='conv1.0', Score=0.6388 (Cos Sim: 0.3612)
+At round: 67, avg_loss: 0.3564, lr: 0.008745
+>> Global Model Test accuracy: 0.736300
+round:68
+--- FA Layers Selected for Round 68 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='conv1.0', Score=0.5865 (Cos Sim: 0.4135)
+At round: 68, avg_loss: 0.3629, lr: 0.008727
+>> Global Model Test accuracy: 0.774600
+round:69
+--- FA Layers Selected for Round 69 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.1.residual.0', Score=0.5224 (Cos Sim: 0.4776)
+At round: 69, avg_loss: 0.3124, lr: 0.008710
+>> Global Model Test accuracy: 0.758700
+round:70
+--- FA Layers Selected for Round 70 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage3.0.residual.3', Score=0.4935 (Cos Sim: 0.5065)
+At round: 70, avg_loss: 0.3636, lr: 0.008692
+>> Global Model Test accuracy: 0.695500
+round:71
+--- FA Layers Selected for Round 71 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage3.0.residual.0', Score=0.5602 (Cos Sim: 0.4398)
+At round: 71, avg_loss: 0.4620, lr: 0.008675
+>> Global Model Test accuracy: 0.781300
+round:72
+--- FA Layers Selected for Round 72 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.0', Score=0.5335 (Cos Sim: 0.4665)
+At round: 72, avg_loss: 0.3041, lr: 0.008658
+>> Global Model Test accuracy: 0.810800
+round:73
+--- FA Layers Selected for Round 73 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage4.2.residual.0', Score=0.5550 (Cos Sim: 0.4450)
+At round: 73, avg_loss: 0.3446, lr: 0.008640
+>> Global Model Test accuracy: 0.807200
+round:74
+--- FA Layers Selected for Round 74 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.6', Score=0.5738 (Cos Sim: 0.4262)
+At round: 74, avg_loss: 0.4707, lr: 0.008623
+>> Global Model Test accuracy: 0.735800
+round:75
+--- FA Layers Selected for Round 75 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.1.residual.3', Score=0.5408 (Cos Sim: 0.4592)
+At round: 75, avg_loss: 0.3919, lr: 0.008606
+>> Global Model Test accuracy: 0.732600
+round:76
+--- FA Layers Selected for Round 76 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage5.2.residual.3', Score=0.4903 (Cos Sim: 0.5097)
+At round: 76, avg_loss: 0.4111, lr: 0.008589
+>> Global Model Test accuracy: 0.683300
+round:77
+--- FA Layers Selected for Round 77 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage3.0.residual.0', Score=0.5128 (Cos Sim: 0.4872)
+At round: 77, avg_loss: 0.3182, lr: 0.008571
+>> Global Model Test accuracy: 0.660100
+round:78
+--- FA Layers Selected for Round 78 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.0.residual.0', Score=0.3938 (Cos Sim: 0.6062)
+At round: 78, avg_loss: 0.4291, lr: 0.008554
+>> Global Model Test accuracy: 0.750800
+round:79
+--- FA Layers Selected for Round 79 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.6', Score=0.4816 (Cos Sim: 0.5184)
+At round: 79, avg_loss: 0.2797, lr: 0.008537
+>> Global Model Test accuracy: 0.687500
+round:80
+--- FA Layers Selected for Round 80 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.8026 (Cos Sim: 0.1974)
+At round: 80, avg_loss: 0.3012, lr: 0.008520
+>> Global Model Test accuracy: 0.680800
+round:81
+--- FA Layers Selected for Round 81 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.6075 (Cos Sim: 0.3925)
+At round: 81, avg_loss: 0.4014, lr: 0.008503
+>> Global Model Test accuracy: 0.792700
+round:82
+--- FA Layers Selected for Round 82 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.3', Score=0.6020 (Cos Sim: 0.3980)
+At round: 82, avg_loss: 0.4862, lr: 0.008486
+>> Global Model Test accuracy: 0.733100
+round:83
+--- FA Layers Selected for Round 83 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage3.0.residual.3', Score=0.5215 (Cos Sim: 0.4785)
+At round: 83, avg_loss: 0.3731, lr: 0.008469
+>> Global Model Test accuracy: 0.772200
+round:84
+--- FA Layers Selected for Round 84 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.1.residual.0', Score=0.5467 (Cos Sim: 0.4533)
+At round: 84, avg_loss: 0.3168, lr: 0.008452
+>> Global Model Test accuracy: 0.793300
+round:85
+--- FA Layers Selected for Round 85 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage3.2.residual.0', Score=0.5037 (Cos Sim: 0.4963)
+At round: 85, avg_loss: 0.3036, lr: 0.008435
+>> Global Model Test accuracy: 0.809900
+round:86
+--- FA Layers Selected for Round 86 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.0.residual.0', Score=0.5741 (Cos Sim: 0.4259)
+At round: 86, avg_loss: 0.2775, lr: 0.008418
+>> Global Model Test accuracy: 0.797100
+round:87
+--- FA Layers Selected for Round 87 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage3.0.residual.0', Score=0.5400 (Cos Sim: 0.4600)
+At round: 87, avg_loss: 0.2885, lr: 0.008402
+>> Global Model Test accuracy: 0.635000
+round:88
+--- FA Layers Selected for Round 88 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.5855 (Cos Sim: 0.4145)
+At round: 88, avg_loss: 0.3781, lr: 0.008385
+>> Global Model Test accuracy: 0.790900
+round:89
+--- FA Layers Selected for Round 89 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.1.residual.0', Score=0.5157 (Cos Sim: 0.4843)
+At round: 89, avg_loss: 0.2670, lr: 0.008368
+>> Global Model Test accuracy: 0.725100
+round:90
+--- FA Layers Selected for Round 90 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage3.2.residual.3', Score=0.5852 (Cos Sim: 0.4148)
+At round: 90, avg_loss: 0.3483, lr: 0.008351
+>> Global Model Test accuracy: 0.849000
+round:91
+--- FA Layers Selected for Round 91 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.1.residual.0', Score=0.5382 (Cos Sim: 0.4618)
+At round: 91, avg_loss: 0.2024, lr: 0.008334
+>> Global Model Test accuracy: 0.726100
+round:92
+--- FA Layers Selected for Round 92 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='conv1.0', Score=0.5827 (Cos Sim: 0.4173)
+At round: 92, avg_loss: 0.3116, lr: 0.008318
+>> Global Model Test accuracy: 0.617100
+round:93
+--- FA Layers Selected for Round 93 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage4.0.residual.0', Score=0.5624 (Cos Sim: 0.4376)
+At round: 93, avg_loss: 0.3492, lr: 0.008301
+>> Global Model Test accuracy: 0.813700
+round:94
+--- FA Layers Selected for Round 94 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage3.0.residual.0', Score=0.5229 (Cos Sim: 0.4771)
+At round: 94, avg_loss: 0.3563, lr: 0.008285
+>> Global Model Test accuracy: 0.724000
+round:95
+--- FA Layers Selected for Round 95 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage2.0.residual.0', Score=0.6012 (Cos Sim: 0.3988)
+At round: 95, avg_loss: 0.2894, lr: 0.008268
+>> Global Model Test accuracy: 0.689300
+round:96
+--- FA Layers Selected for Round 96 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage1.residual.3', Score=0.5300 (Cos Sim: 0.4700)
+At round: 96, avg_loss: 0.3148, lr: 0.008251
+>> Global Model Test accuracy: 0.736600
+round:97
+--- FA Layers Selected for Round 97 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage6.1.residual.3', Score=0.4653 (Cos Sim: 0.5347)
+At round: 97, avg_loss: 0.3140, lr: 0.008235
+>> Global Model Test accuracy: 0.719500
+round:98
+--- FA Layers Selected for Round 98 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage4.3.residual.0', Score=0.4672 (Cos Sim: 0.5328)
+At round: 98, avg_loss: 0.4578, lr: 0.008219
+>> Global Model Test accuracy: 0.774300
+round:99
+--- FA Layers Selected for Round 99 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='stage4.1.residual.0', Score=0.4682 (Cos Sim: 0.5318)
+At round: 99, avg_loss: 0.3117, lr: 0.008202
+>> Global Model Test accuracy: 0.810200
+max: 0.849
+acc10: 0.7459800000000001
+acc30: 0.7444933333333333
+acc50: 0.7302420000000002

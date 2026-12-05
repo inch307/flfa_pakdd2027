@@ -1,0 +1,28 @@
+{
+  "setting": "feddyn",
+  "dataset": "organcmnist",
+  "model": "mobilenet",
+  "method": "feddyn",
+  "variant": "cos_asc",
+  "seed": 0,
+  "rounds": 100,
+  "clients": 100,
+  "sample_fraction": 0.1,
+  "beta": 0.3,
+  "minimum_samples": 64,
+  "epochs": 5,
+  "batch_size": 64,
+  "test_batch_size": 512,
+  "num_workers": 0,
+  "lr": 0.01,
+  "lr_decay": 0.998,
+  "momentum": 0.9,
+  "weight_decay": 0.001,
+  "alpha_feddyn": 0.03,
+  "archived_settings": {
+    "record_type": "training_log",
+    "fa_ratio_start": 0.03,
+    "fa_cos": true,
+    "fa_cos_asc": true
+  }
+}

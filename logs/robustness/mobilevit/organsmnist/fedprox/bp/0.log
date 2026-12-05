@@ -1,0 +1,304 @@
+round:0
+At round: 0, avg_loss: 2.0424, lr: 0.010000
+>> Global Model Test accuracy: 0.150787
+round:1
+At round: 1, avg_loss: 2.1716, lr: 0.009980
+>> Global Model Test accuracy: 0.115441
+round:2
+At round: 2, avg_loss: 1.9705, lr: 0.009960
+>> Global Model Test accuracy: 0.170726
+round:3
+At round: 3, avg_loss: 1.7975, lr: 0.009940
+>> Global Model Test accuracy: 0.235414
+round:4
+At round: 4, avg_loss: 2.1971, lr: 0.009920
+>> Global Model Test accuracy: 0.158378
+round:5
+At round: 5, avg_loss: 1.9806, lr: 0.009900
+>> Global Model Test accuracy: 0.239379
+round:6
+At round: 6, avg_loss: 2.1777, lr: 0.009881
+>> Global Model Test accuracy: 0.269967
+round:7
+At round: 7, avg_loss: 1.4455, lr: 0.009861
+>> Global Model Test accuracy: 0.256033
+round:8
+At round: 8, avg_loss: 2.0848, lr: 0.009841
+>> Global Model Test accuracy: 0.331596
+round:9
+At round: 9, avg_loss: 1.7712, lr: 0.009821
+>> Global Model Test accuracy: 0.323439
+round:10
+At round: 10, avg_loss: 1.9245, lr: 0.009802
+>> Global Model Test accuracy: 0.206186
+round:11
+At round: 11, avg_loss: 2.1039, lr: 0.009782
+>> Global Model Test accuracy: 0.364677
+round:12
+At round: 12, avg_loss: 1.7983, lr: 0.009763
+>> Global Model Test accuracy: 0.401609
+round:13
+At round: 13, avg_loss: 1.4515, lr: 0.009743
+>> Global Model Test accuracy: 0.306899
+round:14
+At round: 14, avg_loss: 1.9727, lr: 0.009724
+>> Global Model Test accuracy: 0.375099
+round:15
+At round: 15, avg_loss: 1.8157, lr: 0.009704
+>> Global Model Test accuracy: 0.327744
+round:16
+At round: 16, avg_loss: 1.6241, lr: 0.009685
+>> Global Model Test accuracy: 0.396851
+round:17
+At round: 17, avg_loss: 1.4396, lr: 0.009665
+>> Global Model Test accuracy: 0.377478
+round:18
+At round: 18, avg_loss: 1.6034, lr: 0.009646
+>> Global Model Test accuracy: 0.289453
+round:19
+At round: 19, avg_loss: 1.6847, lr: 0.009627
+>> Global Model Test accuracy: 0.388354
+round:20
+At round: 20, avg_loss: 1.4829, lr: 0.009608
+>> Global Model Test accuracy: 0.305540
+round:21
+At round: 21, avg_loss: 1.6613, lr: 0.009588
+>> Global Model Test accuracy: 0.340433
+round:22
+At round: 22, avg_loss: 1.5498, lr: 0.009569
+>> Global Model Test accuracy: 0.298856
+round:23
+At round: 23, avg_loss: 1.4714, lr: 0.009550
+>> Global Model Test accuracy: 0.432876
+round:24
+At round: 24, avg_loss: 1.6294, lr: 0.009531
+>> Global Model Test accuracy: 0.405234
+round:25
+At round: 25, avg_loss: 1.5732, lr: 0.009512
+>> Global Model Test accuracy: 0.431177
+round:26
+At round: 26, avg_loss: 1.3950, lr: 0.009493
+>> Global Model Test accuracy: 0.332616
+round:27
+At round: 27, avg_loss: 1.8664, lr: 0.009474
+>> Global Model Test accuracy: 0.454968
+round:28
+At round: 28, avg_loss: 1.5922, lr: 0.009455
+>> Global Model Test accuracy: 0.449870
+round:29
+At round: 29, avg_loss: 1.7328, lr: 0.009436
+>> Global Model Test accuracy: 0.285035
+round:30
+At round: 30, avg_loss: 1.6119, lr: 0.009417
+>> Global Model Test accuracy: 0.435595
+round:31
+At round: 31, avg_loss: 1.3424, lr: 0.009398
+>> Global Model Test accuracy: 0.451796
+round:32
+At round: 32, avg_loss: 1.3696, lr: 0.009379
+>> Global Model Test accuracy: 0.440353
+round:33
+At round: 33, avg_loss: 1.1946, lr: 0.009361
+>> Global Model Test accuracy: 0.454628
+round:34
+At round: 34, avg_loss: 1.3146, lr: 0.009342
+>> Global Model Test accuracy: 0.373966
+round:35
+At round: 35, avg_loss: 1.5038, lr: 0.009323
+>> Global Model Test accuracy: 0.368642
+round:36
+At round: 36, avg_loss: 1.5328, lr: 0.009305
+>> Global Model Test accuracy: 0.444205
+round:37
+At round: 37, avg_loss: 1.3852, lr: 0.009286
+>> Global Model Test accuracy: 0.359239
+round:38
+At round: 38, avg_loss: 1.7320, lr: 0.009267
+>> Global Model Test accuracy: 0.367622
+round:39
+At round: 39, avg_loss: 1.3856, lr: 0.009249
+>> Global Model Test accuracy: 0.369775
+round:40
+At round: 40, avg_loss: 1.4921, lr: 0.009230
+>> Global Model Test accuracy: 0.351988
+round:41
+At round: 41, avg_loss: 1.9722, lr: 0.009212
+>> Global Model Test accuracy: 0.425286
+round:42
+At round: 42, avg_loss: 1.3830, lr: 0.009194
+>> Global Model Test accuracy: 0.418375
+round:43
+At round: 43, avg_loss: 1.6969, lr: 0.009175
+>> Global Model Test accuracy: 0.444319
+round:44
+At round: 44, avg_loss: 1.5545, lr: 0.009157
+>> Global Model Test accuracy: 0.460972
+round:45
+At round: 45, avg_loss: 1.6594, lr: 0.009138
+>> Global Model Test accuracy: 0.307806
+round:46
+At round: 46, avg_loss: 1.4437, lr: 0.009120
+>> Global Model Test accuracy: 0.369321
+round:47
+At round: 47, avg_loss: 1.6826, lr: 0.009102
+>> Global Model Test accuracy: 0.401722
+round:48
+At round: 48, avg_loss: 1.7418, lr: 0.009084
+>> Global Model Test accuracy: 0.501190
+round:49
+At round: 49, avg_loss: 1.2685, lr: 0.009066
+>> Global Model Test accuracy: 0.417922
+round:50
+At round: 50, avg_loss: 1.5767, lr: 0.009047
+>> Global Model Test accuracy: 0.373853
+round:51
+At round: 51, avg_loss: 1.3284, lr: 0.009029
+>> Global Model Test accuracy: 0.454515
+round:52
+At round: 52, avg_loss: 1.4133, lr: 0.009011
+>> Global Model Test accuracy: 0.492240
+round:53
+At round: 53, avg_loss: 1.5062, lr: 0.008993
+>> Global Model Test accuracy: 0.504022
+round:54
+At round: 54, avg_loss: 1.6101, lr: 0.008975
+>> Global Model Test accuracy: 0.451796
+round:55
+At round: 55, avg_loss: 1.6189, lr: 0.008957
+>> Global Model Test accuracy: 0.402288
+round:56
+At round: 56, avg_loss: 1.3590, lr: 0.008939
+>> Global Model Test accuracy: 0.464711
+round:57
+At round: 57, avg_loss: 1.3164, lr: 0.008922
+>> Global Model Test accuracy: 0.428911
+round:58
+At round: 58, avg_loss: 1.6376, lr: 0.008904
+>> Global Model Test accuracy: 0.445225
+round:59
+At round: 59, avg_loss: 1.2944, lr: 0.008886
+>> Global Model Test accuracy: 0.332729
+round:60
+At round: 60, avg_loss: 1.4770, lr: 0.008868
+>> Global Model Test accuracy: 0.459952
+round:61
+At round: 61, avg_loss: 1.2341, lr: 0.008850
+>> Global Model Test accuracy: 0.487821
+round:62
+At round: 62, avg_loss: 1.3602, lr: 0.008833
+>> Global Model Test accuracy: 0.352555
+round:63
+At round: 63, avg_loss: 1.1632, lr: 0.008815
+>> Global Model Test accuracy: 0.522261
+round:64
+At round: 64, avg_loss: 1.0282, lr: 0.008797
+>> Global Model Test accuracy: 0.477739
+round:65
+At round: 65, avg_loss: 1.2041, lr: 0.008780
+>> Global Model Test accuracy: 0.419282
+round:66
+At round: 66, avg_loss: 1.1033, lr: 0.008762
+>> Global Model Test accuracy: 0.499037
+round:67
+At round: 67, avg_loss: 1.6905, lr: 0.008745
+>> Global Model Test accuracy: 0.521808
+round:68
+At round: 68, avg_loss: 1.2914, lr: 0.008727
+>> Global Model Test accuracy: 0.470941
+round:69
+At round: 69, avg_loss: 1.3800, lr: 0.008710
+>> Global Model Test accuracy: 0.385635
+round:70
+At round: 70, avg_loss: 1.4726, lr: 0.008692
+>> Global Model Test accuracy: 0.432423
+round:71
+At round: 71, avg_loss: 1.0446, lr: 0.008675
+>> Global Model Test accuracy: 0.435369
+round:72
+At round: 72, avg_loss: 1.1805, lr: 0.008658
+>> Global Model Test accuracy: 0.479778
+round:73
+At round: 73, avg_loss: 1.1800, lr: 0.008640
+>> Global Model Test accuracy: 0.422227
+round:74
+At round: 74, avg_loss: 1.0828, lr: 0.008623
+>> Global Model Test accuracy: 0.500397
+round:75
+At round: 75, avg_loss: 1.3525, lr: 0.008606
+>> Global Model Test accuracy: 0.469809
+round:76
+At round: 76, avg_loss: 1.3442, lr: 0.008589
+>> Global Model Test accuracy: 0.515351
+round:77
+At round: 77, avg_loss: 1.3519, lr: 0.008571
+>> Global Model Test accuracy: 0.378838
+round:78
+At round: 78, avg_loss: 1.2548, lr: 0.008554
+>> Global Model Test accuracy: 0.531438
+round:79
+At round: 79, avg_loss: 1.0539, lr: 0.008537
+>> Global Model Test accuracy: 0.495525
+round:80
+At round: 80, avg_loss: 1.5420, lr: 0.008520
+>> Global Model Test accuracy: 0.462105
+round:81
+At round: 81, avg_loss: 1.2174, lr: 0.008503
+>> Global Model Test accuracy: 0.453042
+round:82
+At round: 82, avg_loss: 1.3608, lr: 0.008486
+>> Global Model Test accuracy: 0.473887
+round:83
+At round: 83, avg_loss: 1.2153, lr: 0.008469
+>> Global Model Test accuracy: 0.522488
+round:84
+At round: 84, avg_loss: 1.2475, lr: 0.008452
+>> Global Model Test accuracy: 0.525773
+round:85
+At round: 85, avg_loss: 1.0629, lr: 0.008435
+>> Global Model Test accuracy: 0.470262
+round:86
+At round: 86, avg_loss: 1.3132, lr: 0.008418
+>> Global Model Test accuracy: 0.521808
+round:87
+At round: 87, avg_loss: 1.1685, lr: 0.008402
+>> Global Model Test accuracy: 0.493486
+round:88
+At round: 88, avg_loss: 1.2279, lr: 0.008385
+>> Global Model Test accuracy: 0.488275
+round:89
+At round: 89, avg_loss: 1.0206, lr: 0.008368
+>> Global Model Test accuracy: 0.427439
+round:90
+At round: 90, avg_loss: 1.3259, lr: 0.008351
+>> Global Model Test accuracy: 0.467656
+round:91
+At round: 91, avg_loss: 1.2517, lr: 0.008334
+>> Global Model Test accuracy: 0.541634
+round:92
+At round: 92, avg_loss: 1.1077, lr: 0.008318
+>> Global Model Test accuracy: 0.491673
+round:93
+At round: 93, avg_loss: 1.3479, lr: 0.008301
+>> Global Model Test accuracy: 0.533703
+round:94
+At round: 94, avg_loss: 1.0692, lr: 0.008285
+>> Global Model Test accuracy: 0.573015
+round:95
+At round: 95, avg_loss: 0.9920, lr: 0.008268
+>> Global Model Test accuracy: 0.557154
+round:96
+At round: 96, avg_loss: 1.3121, lr: 0.008251
+>> Global Model Test accuracy: 0.555455
+round:97
+At round: 97, avg_loss: 1.0018, lr: 0.008235
+>> Global Model Test accuracy: 0.413391
+round:98
+At round: 98, avg_loss: 1.3041, lr: 0.008219
+>> Global Model Test accuracy: 0.517956
+round:99
+At round: 99, avg_loss: 1.2051, lr: 0.008202
+>> Global Model Test accuracy: 0.486802
+max: 0.5730146142517276
+acc10: 0.5138438880706921
+acc30: 0.48793852195914056
+acc50: 0.47170952758581636

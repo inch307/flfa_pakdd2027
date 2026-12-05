@@ -1,0 +1,601 @@
+round:0
+At round: 0, avg_loss: 6.5171, lr: 0.010000
+>> Global Model Test accuracy: 0.088486
+round:1
+--- FA Layers Selected for Round 1 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.1269 (Cos Sim: 0.8731)
+At round: 1, avg_loss: 3.3612, lr: 0.009980
+>> Global Model Test accuracy: 0.088486
+round:2
+--- FA Layers Selected for Round 2 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='conv1.0', Score=0.4834 (Cos Sim: 0.5166)
+At round: 2, avg_loss: 2.4101, lr: 0.009960
+>> Global Model Test accuracy: 0.088486
+round:3
+--- FA Layers Selected for Round 3 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.4516 (Cos Sim: 0.5484)
+At round: 3, avg_loss: 2.4910, lr: 0.009940
+>> Global Model Test accuracy: 0.088486
+round:4
+--- FA Layers Selected for Round 4 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.4435 (Cos Sim: 0.5565)
+At round: 4, avg_loss: 2.0488, lr: 0.009920
+>> Global Model Test accuracy: 0.088486
+round:5
+--- FA Layers Selected for Round 5 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.5567 (Cos Sim: 0.4433)
+At round: 5, avg_loss: 1.7741, lr: 0.009900
+>> Global Model Test accuracy: 0.088486
+round:6
+--- FA Layers Selected for Round 6 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='conv1.0', Score=0.5979 (Cos Sim: 0.4021)
+At round: 6, avg_loss: 1.7275, lr: 0.009881
+>> Global Model Test accuracy: 0.088486
+round:7
+--- FA Layers Selected for Round 7 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='conv1.0', Score=0.5607 (Cos Sim: 0.4393)
+At round: 7, avg_loss: 1.7378, lr: 0.009861
+>> Global Model Test accuracy: 0.088486
+round:8
+--- FA Layers Selected for Round 8 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.5305 (Cos Sim: 0.4695)
+At round: 8, avg_loss: 1.4739, lr: 0.009841
+>> Global Model Test accuracy: 0.088486
+round:9
+--- FA Layers Selected for Round 9 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.6144 (Cos Sim: 0.3856)
+At round: 9, avg_loss: 1.4879, lr: 0.009821
+>> Global Model Test accuracy: 0.088486
+round:10
+--- FA Layers Selected for Round 10 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.5726 (Cos Sim: 0.4274)
+At round: 10, avg_loss: 1.4205, lr: 0.009802
+>> Global Model Test accuracy: 0.074489
+round:11
+--- FA Layers Selected for Round 11 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.5273 (Cos Sim: 0.4727)
+At round: 11, avg_loss: 1.3391, lr: 0.009782
+>> Global Model Test accuracy: 0.059396
+round:12
+--- FA Layers Selected for Round 12 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.6469 (Cos Sim: 0.3531)
+At round: 12, avg_loss: 1.2489, lr: 0.009763
+>> Global Model Test accuracy: 0.091407
+round:13
+--- FA Layers Selected for Round 13 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.6503 (Cos Sim: 0.3497)
+At round: 13, avg_loss: 1.1322, lr: 0.009743
+>> Global Model Test accuracy: 0.271787
+round:14
+--- FA Layers Selected for Round 14 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.5324 (Cos Sim: 0.4676)
+At round: 14, avg_loss: 1.1095, lr: 0.009724
+>> Global Model Test accuracy: 0.392040
+round:15
+--- FA Layers Selected for Round 15 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.4434 (Cos Sim: 0.5566)
+At round: 15, avg_loss: 1.0626, lr: 0.009704
+>> Global Model Test accuracy: 0.408958
+round:16
+--- FA Layers Selected for Round 16 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.5886 (Cos Sim: 0.4114)
+At round: 16, avg_loss: 1.0709, lr: 0.009685
+>> Global Model Test accuracy: 0.372931
+round:17
+--- FA Layers Selected for Round 17 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.5706 (Cos Sim: 0.4294)
+At round: 17, avg_loss: 1.0722, lr: 0.009665
+>> Global Model Test accuracy: 0.451193
+round:18
+--- FA Layers Selected for Round 18 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.5977 (Cos Sim: 0.4023)
+At round: 18, avg_loss: 1.1380, lr: 0.009646
+>> Global Model Test accuracy: 0.400438
+round:19
+--- FA Layers Selected for Round 19 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.5427 (Cos Sim: 0.4573)
+At round: 19, avg_loss: 1.1308, lr: 0.009627
+>> Global Model Test accuracy: 0.454601
+round:20
+--- FA Layers Selected for Round 20 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.5913 (Cos Sim: 0.4087)
+At round: 20, avg_loss: 0.8623, lr: 0.009608
+>> Global Model Test accuracy: 0.475901
+round:21
+--- FA Layers Selected for Round 21 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.5806 (Cos Sim: 0.4194)
+At round: 21, avg_loss: 1.1109, lr: 0.009588
+>> Global Model Test accuracy: 0.461538
+round:22
+--- FA Layers Selected for Round 22 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.5614 (Cos Sim: 0.4386)
+At round: 22, avg_loss: 0.9071, lr: 0.009569
+>> Global Model Test accuracy: 0.475779
+round:23
+--- FA Layers Selected for Round 23 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.4446 (Cos Sim: 0.5554)
+At round: 23, avg_loss: 1.2369, lr: 0.009550
+>> Global Model Test accuracy: 0.363681
+round:24
+--- FA Layers Selected for Round 24 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.3674 (Cos Sim: 0.6326)
+At round: 24, avg_loss: 1.1406, lr: 0.009531
+>> Global Model Test accuracy: 0.456061
+round:25
+--- FA Layers Selected for Round 25 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.4591 (Cos Sim: 0.5409)
+At round: 25, avg_loss: 0.9395, lr: 0.009512
+>> Global Model Test accuracy: 0.572420
+round:26
+--- FA Layers Selected for Round 26 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.5427 (Cos Sim: 0.4573)
+At round: 26, avg_loss: 0.8607, lr: 0.009493
+>> Global Model Test accuracy: 0.532376
+round:27
+--- FA Layers Selected for Round 27 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.4959 (Cos Sim: 0.5041)
+At round: 27, avg_loss: 0.8206, lr: 0.009474
+>> Global Model Test accuracy: 0.499270
+round:28
+--- FA Layers Selected for Round 28 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.4429 (Cos Sim: 0.5571)
+At round: 28, avg_loss: 0.8128, lr: 0.009455
+>> Global Model Test accuracy: 0.506329
+round:29
+--- FA Layers Selected for Round 29 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.3186 (Cos Sim: 0.6814)
+At round: 29, avg_loss: 0.8626, lr: 0.009436
+>> Global Model Test accuracy: 0.494888
+round:30
+--- FA Layers Selected for Round 30 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.4045 (Cos Sim: 0.5955)
+At round: 30, avg_loss: 1.0904, lr: 0.009417
+>> Global Model Test accuracy: 0.428189
+round:31
+--- FA Layers Selected for Round 31 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.3646 (Cos Sim: 0.6354)
+At round: 31, avg_loss: 0.9011, lr: 0.009398
+>> Global Model Test accuracy: 0.497201
+round:32
+--- FA Layers Selected for Round 32 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.4445 (Cos Sim: 0.5555)
+At round: 32, avg_loss: 0.8533, lr: 0.009379
+>> Global Model Test accuracy: 0.548807
+round:33
+--- FA Layers Selected for Round 33 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.4576 (Cos Sim: 0.5424)
+At round: 33, avg_loss: 0.8887, lr: 0.009361
+>> Global Model Test accuracy: 0.404090
+round:34
+--- FA Layers Selected for Round 34 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.4480 (Cos Sim: 0.5520)
+At round: 34, avg_loss: 0.8655, lr: 0.009342
+>> Global Model Test accuracy: 0.598466
+round:35
+--- FA Layers Selected for Round 35 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.3639 (Cos Sim: 0.6361)
+At round: 35, avg_loss: 0.7616, lr: 0.009323
+>> Global Model Test accuracy: 0.636563
+round:36
+--- FA Layers Selected for Round 36 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.4113 (Cos Sim: 0.5887)
+At round: 36, avg_loss: 0.6855, lr: 0.009305
+>> Global Model Test accuracy: 0.636076
+round:37
+--- FA Layers Selected for Round 37 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.3763 (Cos Sim: 0.6237)
+At round: 37, avg_loss: 0.7881, lr: 0.009286
+>> Global Model Test accuracy: 0.588851
+round:38
+--- FA Layers Selected for Round 38 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.4233 (Cos Sim: 0.5767)
+At round: 38, avg_loss: 0.7045, lr: 0.009267
+>> Global Model Test accuracy: 0.566212
+round:39
+--- FA Layers Selected for Round 39 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.3707 (Cos Sim: 0.6293)
+At round: 39, avg_loss: 0.7257, lr: 0.009249
+>> Global Model Test accuracy: 0.559153
+round:40
+--- FA Layers Selected for Round 40 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.4242 (Cos Sim: 0.5758)
+At round: 40, avg_loss: 0.6936, lr: 0.009230
+>> Global Model Test accuracy: 0.645083
+round:41
+--- FA Layers Selected for Round 41 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2748 (Cos Sim: 0.7252)
+At round: 41, avg_loss: 0.6329, lr: 0.009212
+>> Global Model Test accuracy: 0.560979
+round:42
+--- FA Layers Selected for Round 42 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.3865 (Cos Sim: 0.6135)
+At round: 42, avg_loss: 0.6434, lr: 0.009194
+>> Global Model Test accuracy: 0.669547
+round:43
+--- FA Layers Selected for Round 43 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.3247 (Cos Sim: 0.6753)
+At round: 43, avg_loss: 0.7754, lr: 0.009175
+>> Global Model Test accuracy: 0.592016
+round:44
+--- FA Layers Selected for Round 44 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.4381 (Cos Sim: 0.5619)
+At round: 44, avg_loss: 0.7127, lr: 0.009157
+>> Global Model Test accuracy: 0.531402
+round:45
+--- FA Layers Selected for Round 45 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.3679 (Cos Sim: 0.6321)
+At round: 45, avg_loss: 0.9140, lr: 0.009138
+>> Global Model Test accuracy: 0.485881
+round:46
+--- FA Layers Selected for Round 46 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='classifier', Score=0.3251 (Cos Sim: 0.6749)
+At round: 46, avg_loss: 0.8249, lr: 0.009120
+>> Global Model Test accuracy: 0.660297
+round:47
+--- FA Layers Selected for Round 47 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.3321 (Cos Sim: 0.6679)
+At round: 47, avg_loss: 0.6458, lr: 0.009102
+>> Global Model Test accuracy: 0.629990
+round:48
+--- FA Layers Selected for Round 48 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.3050 (Cos Sim: 0.6950)
+At round: 48, avg_loss: 0.5871, lr: 0.009084
+>> Global Model Test accuracy: 0.667356
+round:49
+--- FA Layers Selected for Round 49 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2726 (Cos Sim: 0.7274)
+At round: 49, avg_loss: 0.5948, lr: 0.009066
+>> Global Model Test accuracy: 0.634859
+round:50
+--- FA Layers Selected for Round 50 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.3330 (Cos Sim: 0.6670)
+At round: 50, avg_loss: 0.5756, lr: 0.009047
+>> Global Model Test accuracy: 0.674172
+round:51
+--- FA Layers Selected for Round 51 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2799 (Cos Sim: 0.7201)
+At round: 51, avg_loss: 0.6014, lr: 0.009029
+>> Global Model Test accuracy: 0.679893
+round:52
+--- FA Layers Selected for Round 52 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2804 (Cos Sim: 0.7196)
+At round: 52, avg_loss: 0.5354, lr: 0.009011
+>> Global Model Test accuracy: 0.680258
+round:53
+--- FA Layers Selected for Round 53 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2783 (Cos Sim: 0.7217)
+At round: 53, avg_loss: 0.5271, lr: 0.008993
+>> Global Model Test accuracy: 0.683179
+round:54
+--- FA Layers Selected for Round 54 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2333 (Cos Sim: 0.7667)
+At round: 54, avg_loss: 0.5329, lr: 0.008975
+>> Global Model Test accuracy: 0.683057
+round:55
+--- FA Layers Selected for Round 55 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2970 (Cos Sim: 0.7030)
+At round: 55, avg_loss: 0.5354, lr: 0.008957
+>> Global Model Test accuracy: 0.668208
+round:56
+--- FA Layers Selected for Round 56 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2854 (Cos Sim: 0.7146)
+At round: 56, avg_loss: 0.5686, lr: 0.008939
+>> Global Model Test accuracy: 0.598345
+round:57
+--- FA Layers Selected for Round 57 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.3161 (Cos Sim: 0.6839)
+At round: 57, avg_loss: 0.6939, lr: 0.008922
+>> Global Model Test accuracy: 0.608082
+round:58
+--- FA Layers Selected for Round 58 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.3458 (Cos Sim: 0.6542)
+At round: 58, avg_loss: 0.5475, lr: 0.008904
+>> Global Model Test accuracy: 0.711295
+round:59
+--- FA Layers Selected for Round 59 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.3082 (Cos Sim: 0.6918)
+At round: 59, avg_loss: 0.5290, lr: 0.008886
+>> Global Model Test accuracy: 0.695472
+round:60
+--- FA Layers Selected for Round 60 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2666 (Cos Sim: 0.7334)
+At round: 60, avg_loss: 0.4460, lr: 0.008868
+>> Global Model Test accuracy: 0.695594
+round:61
+--- FA Layers Selected for Round 61 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2600 (Cos Sim: 0.7400)
+At round: 61, avg_loss: 0.5647, lr: 0.008850
+>> Global Model Test accuracy: 0.611003
+round:62
+--- FA Layers Selected for Round 62 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.3049 (Cos Sim: 0.6951)
+At round: 62, avg_loss: 0.5333, lr: 0.008833
+>> Global Model Test accuracy: 0.653359
+round:63
+--- FA Layers Selected for Round 63 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.3037 (Cos Sim: 0.6963)
+At round: 63, avg_loss: 0.5435, lr: 0.008815
+>> Global Model Test accuracy: 0.659445
+round:64
+--- FA Layers Selected for Round 64 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2565 (Cos Sim: 0.7435)
+At round: 64, avg_loss: 0.5253, lr: 0.008797
+>> Global Model Test accuracy: 0.708982
+round:65
+--- FA Layers Selected for Round 65 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2966 (Cos Sim: 0.7034)
+At round: 65, avg_loss: 0.5167, lr: 0.008780
+>> Global Model Test accuracy: 0.700463
+round:66
+--- FA Layers Selected for Round 66 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2738 (Cos Sim: 0.7262)
+At round: 66, avg_loss: 0.4421, lr: 0.008762
+>> Global Model Test accuracy: 0.724562
+round:67
+--- FA Layers Selected for Round 67 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.1863 (Cos Sim: 0.8137)
+At round: 67, avg_loss: 0.4722, lr: 0.008745
+>> Global Model Test accuracy: 0.700584
+round:68
+--- FA Layers Selected for Round 68 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.3046 (Cos Sim: 0.6954)
+At round: 68, avg_loss: 0.4849, lr: 0.008727
+>> Global Model Test accuracy: 0.681719
+round:69
+--- FA Layers Selected for Round 69 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2857 (Cos Sim: 0.7143)
+At round: 69, avg_loss: 0.5263, lr: 0.008710
+>> Global Model Test accuracy: 0.706913
+round:70
+--- FA Layers Selected for Round 70 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2790 (Cos Sim: 0.7210)
+At round: 70, avg_loss: 0.5096, lr: 0.008692
+>> Global Model Test accuracy: 0.708496
+round:71
+--- FA Layers Selected for Round 71 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2509 (Cos Sim: 0.7491)
+At round: 71, avg_loss: 0.4779, lr: 0.008675
+>> Global Model Test accuracy: 0.707765
+round:72
+--- FA Layers Selected for Round 72 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.3222 (Cos Sim: 0.6778)
+At round: 72, avg_loss: 0.4519, lr: 0.008658
+>> Global Model Test accuracy: 0.722006
+round:73
+--- FA Layers Selected for Round 73 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2627 (Cos Sim: 0.7373)
+At round: 73, avg_loss: 0.4445, lr: 0.008640
+>> Global Model Test accuracy: 0.689630
+round:74
+--- FA Layers Selected for Round 74 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2173 (Cos Sim: 0.7827)
+At round: 74, avg_loss: 0.5381, lr: 0.008623
+>> Global Model Test accuracy: 0.682814
+round:75
+--- FA Layers Selected for Round 75 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.1841 (Cos Sim: 0.8159)
+At round: 75, avg_loss: 0.5762, lr: 0.008606
+>> Global Model Test accuracy: 0.677215
+round:76
+--- FA Layers Selected for Round 76 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2714 (Cos Sim: 0.7286)
+At round: 76, avg_loss: 0.5627, lr: 0.008589
+>> Global Model Test accuracy: 0.697785
+round:77
+--- FA Layers Selected for Round 77 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2642 (Cos Sim: 0.7358)
+At round: 77, avg_loss: 0.4749, lr: 0.008571
+>> Global Model Test accuracy: 0.732230
+round:78
+--- FA Layers Selected for Round 78 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.3290 (Cos Sim: 0.6710)
+At round: 78, avg_loss: 0.4862, lr: 0.008554
+>> Global Model Test accuracy: 0.705574
+round:79
+--- FA Layers Selected for Round 79 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2920 (Cos Sim: 0.7080)
+At round: 79, avg_loss: 0.4544, lr: 0.008537
+>> Global Model Test accuracy: 0.730648
+round:80
+--- FA Layers Selected for Round 80 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2809 (Cos Sim: 0.7191)
+At round: 80, avg_loss: 0.4882, lr: 0.008520
+>> Global Model Test accuracy: 0.730039
+round:81
+--- FA Layers Selected for Round 81 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.3080 (Cos Sim: 0.6920)
+At round: 81, avg_loss: 0.4549, lr: 0.008503
+>> Global Model Test accuracy: 0.748539
+round:82
+--- FA Layers Selected for Round 82 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2201 (Cos Sim: 0.7799)
+At round: 82, avg_loss: 0.4630, lr: 0.008486
+>> Global Model Test accuracy: 0.726753
+round:83
+--- FA Layers Selected for Round 83 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2697 (Cos Sim: 0.7303)
+At round: 83, avg_loss: 0.4513, lr: 0.008469
+>> Global Model Test accuracy: 0.736733
+round:84
+--- FA Layers Selected for Round 84 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.1777 (Cos Sim: 0.8223)
+At round: 84, avg_loss: 0.4249, lr: 0.008452
+>> Global Model Test accuracy: 0.700949
+round:85
+--- FA Layers Selected for Round 85 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2416 (Cos Sim: 0.7584)
+At round: 85, avg_loss: 0.4257, lr: 0.008435
+>> Global Model Test accuracy: 0.748905
+round:86
+--- FA Layers Selected for Round 86 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2780 (Cos Sim: 0.7220)
+At round: 86, avg_loss: 0.4135, lr: 0.008418
+>> Global Model Test accuracy: 0.731256
+round:87
+--- FA Layers Selected for Round 87 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2462 (Cos Sim: 0.7538)
+At round: 87, avg_loss: 0.4112, lr: 0.008402
+>> Global Model Test accuracy: 0.732595
+round:88
+--- FA Layers Selected for Round 88 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2022 (Cos Sim: 0.7978)
+At round: 88, avg_loss: 0.3985, lr: 0.008385
+>> Global Model Test accuracy: 0.758885
+round:89
+--- FA Layers Selected for Round 89 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2387 (Cos Sim: 0.7613)
+At round: 89, avg_loss: 0.4261, lr: 0.008368
+>> Global Model Test accuracy: 0.703019
+round:90
+--- FA Layers Selected for Round 90 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.1963 (Cos Sim: 0.8037)
+At round: 90, avg_loss: 0.4428, lr: 0.008351
+>> Global Model Test accuracy: 0.732473
+round:91
+--- FA Layers Selected for Round 91 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2163 (Cos Sim: 0.7837)
+At round: 91, avg_loss: 0.3724, lr: 0.008334
+>> Global Model Test accuracy: 0.760954
+round:92
+--- FA Layers Selected for Round 92 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2599 (Cos Sim: 0.7401)
+At round: 92, avg_loss: 0.3562, lr: 0.008318
+>> Global Model Test accuracy: 0.757911
+round:93
+--- FA Layers Selected for Round 93 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2421 (Cos Sim: 0.7579)
+At round: 93, avg_loss: 0.4664, lr: 0.008301
+>> Global Model Test accuracy: 0.704844
+round:94
+--- FA Layers Selected for Round 94 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2547 (Cos Sim: 0.7453)
+At round: 94, avg_loss: 0.4341, lr: 0.008285
+>> Global Model Test accuracy: 0.725536
+round:95
+--- FA Layers Selected for Round 95 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.3274 (Cos Sim: 0.6726)
+At round: 95, avg_loss: 0.5063, lr: 0.008268
+>> Global Model Test accuracy: 0.726509
+round:96
+--- FA Layers Selected for Round 96 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2604 (Cos Sim: 0.7396)
+At round: 96, avg_loss: 0.3892, lr: 0.008251
+>> Global Model Test accuracy: 0.721762
+round:97
+--- FA Layers Selected for Round 97 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2510 (Cos Sim: 0.7490)
+At round: 97, avg_loss: 0.4694, lr: 0.008235
+>> Global Model Test accuracy: 0.755842
+round:98
+--- FA Layers Selected for Round 98 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2148 (Cos Sim: 0.7852)
+At round: 98, avg_loss: 0.3878, lr: 0.008219
+>> Global Model Test accuracy: 0.728213
+round:99
+--- FA Layers Selected for Round 99 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='pre.0', Score=0.2091 (Cos Sim: 0.7909)
+At round: 99, avg_loss: 0.4649, lr: 0.008202
+>> Global Model Test accuracy: 0.739533
+max: 0.76095423563778
+acc10: 0.7353578383641676
+acc30: 0.7241804608893218
+acc50: 0.705

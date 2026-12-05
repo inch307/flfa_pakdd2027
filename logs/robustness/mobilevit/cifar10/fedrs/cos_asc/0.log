@@ -1,0 +1,3001 @@
+round:0
+At round: 0, avg_loss: 1.4046, lr: 0.010000
+>> Global Model Test accuracy: 0.133500
+round:1
+--- FA Layers Selected for Round 1 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv1_1x1.conv', Score=0.0012 (Cos Sim: 0.9988)
+At round: 1, avg_loss: 1.6644, lr: 0.009980
+>> Global Model Test accuracy: 0.129300
+round:2
+--- FA Layers Selected for Round 2 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv1_1x1.conv', Score=0.0029 (Cos Sim: 0.9971)
+At round: 2, avg_loss: 1.4230, lr: 0.009960
+>> Global Model Test accuracy: 0.194500
+round:3
+--- FA Layers Selected for Round 3 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.0015 (Cos Sim: 0.9985)
+At round: 3, avg_loss: 1.2740, lr: 0.009940
+>> Global Model Test accuracy: 0.254500
+round:4
+--- FA Layers Selected for Round 4 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0014 (Cos Sim: 0.9986)
+At round: 4, avg_loss: 1.1252, lr: 0.009920
+>> Global Model Test accuracy: 0.232300
+round:5
+--- FA Layers Selected for Round 5 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0022 (Cos Sim: 0.9978)
+At round: 5, avg_loss: 1.2230, lr: 0.009900
+>> Global Model Test accuracy: 0.216600
+round:6
+--- FA Layers Selected for Round 6 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0048 (Cos Sim: 0.9952)
+At round: 6, avg_loss: 1.2094, lr: 0.009881
+>> Global Model Test accuracy: 0.263400
+round:7
+--- FA Layers Selected for Round 7 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0046 (Cos Sim: 0.9954)
+At round: 7, avg_loss: 0.9443, lr: 0.009861
+>> Global Model Test accuracy: 0.260200
+round:8
+--- FA Layers Selected for Round 8 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0047 (Cos Sim: 0.9953)
+At round: 8, avg_loss: 1.1258, lr: 0.009841
+>> Global Model Test accuracy: 0.324100
+round:9
+--- FA Layers Selected for Round 9 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0064 (Cos Sim: 0.9936)
+At round: 9, avg_loss: 0.9233, lr: 0.009821
+>> Global Model Test accuracy: 0.327200
+round:10
+--- FA Layers Selected for Round 10 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0064 (Cos Sim: 0.9936)
+At round: 10, avg_loss: 1.0755, lr: 0.009802
+>> Global Model Test accuracy: 0.346700
+round:11
+--- FA Layers Selected for Round 11 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0077 (Cos Sim: 0.9923)
+At round: 11, avg_loss: 1.0182, lr: 0.009782
+>> Global Model Test accuracy: 0.315800
+round:12
+--- FA Layers Selected for Round 12 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0106 (Cos Sim: 0.9894)
+At round: 12, avg_loss: 0.8581, lr: 0.009763
+>> Global Model Test accuracy: 0.303800
+round:13
+--- FA Layers Selected for Round 13 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0086 (Cos Sim: 0.9914)
+At round: 13, avg_loss: 1.1251, lr: 0.009743
+>> Global Model Test accuracy: 0.352500
+round:14
+--- FA Layers Selected for Round 14 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0207 (Cos Sim: 0.9793)
+At round: 14, avg_loss: 0.9626, lr: 0.009724
+>> Global Model Test accuracy: 0.354100
+round:15
+--- FA Layers Selected for Round 15 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0170 (Cos Sim: 0.9830)
+At round: 15, avg_loss: 1.0727, lr: 0.009704
+>> Global Model Test accuracy: 0.356900
+round:16
+--- FA Layers Selected for Round 16 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0204 (Cos Sim: 0.9796)
+At round: 16, avg_loss: 1.0622, lr: 0.009685
+>> Global Model Test accuracy: 0.366600
+round:17
+--- FA Layers Selected for Round 17 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0159 (Cos Sim: 0.9841)
+At round: 17, avg_loss: 1.1608, lr: 0.009665
+>> Global Model Test accuracy: 0.389900
+round:18
+--- FA Layers Selected for Round 18 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0240 (Cos Sim: 0.9760)
+At round: 18, avg_loss: 1.0161, lr: 0.009646
+>> Global Model Test accuracy: 0.361400
+round:19
+--- FA Layers Selected for Round 19 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0241 (Cos Sim: 0.9759)
+At round: 19, avg_loss: 0.9720, lr: 0.009627
+>> Global Model Test accuracy: 0.382300
+round:20
+--- FA Layers Selected for Round 20 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0291 (Cos Sim: 0.9709)
+At round: 20, avg_loss: 1.1029, lr: 0.009608
+>> Global Model Test accuracy: 0.363300
+round:21
+--- FA Layers Selected for Round 21 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0362 (Cos Sim: 0.9638)
+At round: 21, avg_loss: 0.9947, lr: 0.009588
+>> Global Model Test accuracy: 0.361200
+round:22
+--- FA Layers Selected for Round 22 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0357 (Cos Sim: 0.9643)
+At round: 22, avg_loss: 0.9712, lr: 0.009569
+>> Global Model Test accuracy: 0.362500
+round:23
+--- FA Layers Selected for Round 23 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0336 (Cos Sim: 0.9664)
+At round: 23, avg_loss: 0.9025, lr: 0.009550
+>> Global Model Test accuracy: 0.365000
+round:24
+--- FA Layers Selected for Round 24 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0234 (Cos Sim: 0.9766)
+At round: 24, avg_loss: 0.7933, lr: 0.009531
+>> Global Model Test accuracy: 0.345600
+round:25
+--- FA Layers Selected for Round 25 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0244 (Cos Sim: 0.9756)
+At round: 25, avg_loss: 0.9932, lr: 0.009512
+>> Global Model Test accuracy: 0.415300
+round:26
+--- FA Layers Selected for Round 26 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0349 (Cos Sim: 0.9651)
+At round: 26, avg_loss: 0.8380, lr: 0.009493
+>> Global Model Test accuracy: 0.402100
+round:27
+--- FA Layers Selected for Round 27 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0458 (Cos Sim: 0.9542)
+At round: 27, avg_loss: 0.8796, lr: 0.009474
+>> Global Model Test accuracy: 0.353600
+round:28
+--- FA Layers Selected for Round 28 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0393 (Cos Sim: 0.9607)
+At round: 28, avg_loss: 0.8545, lr: 0.009455
+>> Global Model Test accuracy: 0.438900
+round:29
+--- FA Layers Selected for Round 29 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0363 (Cos Sim: 0.9637)
+At round: 29, avg_loss: 1.0753, lr: 0.009436
+>> Global Model Test accuracy: 0.437600
+round:30
+--- FA Layers Selected for Round 30 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0962 (Cos Sim: 0.9038)
+At round: 30, avg_loss: 0.9740, lr: 0.009417
+>> Global Model Test accuracy: 0.458700
+round:31
+--- FA Layers Selected for Round 31 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0458 (Cos Sim: 0.9542)
+At round: 31, avg_loss: 0.7174, lr: 0.009398
+>> Global Model Test accuracy: 0.463800
+round:32
+--- FA Layers Selected for Round 32 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0252 (Cos Sim: 0.9748)
+At round: 32, avg_loss: 0.8315, lr: 0.009379
+>> Global Model Test accuracy: 0.459700
+round:33
+--- FA Layers Selected for Round 33 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0491 (Cos Sim: 0.9509)
+At round: 33, avg_loss: 0.9282, lr: 0.009361
+>> Global Model Test accuracy: 0.455600
+round:34
+--- FA Layers Selected for Round 34 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0597 (Cos Sim: 0.9403)
+At round: 34, avg_loss: 0.8671, lr: 0.009342
+>> Global Model Test accuracy: 0.430200
+round:35
+--- FA Layers Selected for Round 35 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0405 (Cos Sim: 0.9595)
+At round: 35, avg_loss: 0.8080, lr: 0.009323
+>> Global Model Test accuracy: 0.456000
+round:36
+--- FA Layers Selected for Round 36 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0583 (Cos Sim: 0.9417)
+At round: 36, avg_loss: 1.0073, lr: 0.009305
+>> Global Model Test accuracy: 0.431000
+round:37
+--- FA Layers Selected for Round 37 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0792 (Cos Sim: 0.9208)
+At round: 37, avg_loss: 0.8847, lr: 0.009286
+>> Global Model Test accuracy: 0.464100
+round:38
+--- FA Layers Selected for Round 38 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0314 (Cos Sim: 0.9686)
+At round: 38, avg_loss: 0.7114, lr: 0.009267
+>> Global Model Test accuracy: 0.473900
+round:39
+--- FA Layers Selected for Round 39 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0419 (Cos Sim: 0.9581)
+At round: 39, avg_loss: 0.9884, lr: 0.009249
+>> Global Model Test accuracy: 0.439700
+round:40
+--- FA Layers Selected for Round 40 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0766 (Cos Sim: 0.9234)
+At round: 40, avg_loss: 0.7658, lr: 0.009230
+>> Global Model Test accuracy: 0.449100
+round:41
+--- FA Layers Selected for Round 41 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0501 (Cos Sim: 0.9499)
+At round: 41, avg_loss: 0.7811, lr: 0.009212
+>> Global Model Test accuracy: 0.450700
+round:42
+--- FA Layers Selected for Round 42 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0578 (Cos Sim: 0.9422)
+At round: 42, avg_loss: 0.8742, lr: 0.009194
+>> Global Model Test accuracy: 0.478100
+round:43
+--- FA Layers Selected for Round 43 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0727 (Cos Sim: 0.9273)
+At round: 43, avg_loss: 0.8615, lr: 0.009175
+>> Global Model Test accuracy: 0.490900
+round:44
+--- FA Layers Selected for Round 44 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0594 (Cos Sim: 0.9406)
+At round: 44, avg_loss: 0.8909, lr: 0.009157
+>> Global Model Test accuracy: 0.483800
+round:45
+--- FA Layers Selected for Round 45 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0997 (Cos Sim: 0.9003)
+At round: 45, avg_loss: 0.6867, lr: 0.009138
+>> Global Model Test accuracy: 0.482900
+round:46
+--- FA Layers Selected for Round 46 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0910 (Cos Sim: 0.9090)
+At round: 46, avg_loss: 0.8002, lr: 0.009120
+>> Global Model Test accuracy: 0.467000
+round:47
+--- FA Layers Selected for Round 47 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0634 (Cos Sim: 0.9366)
+At round: 47, avg_loss: 1.0180, lr: 0.009102
+>> Global Model Test accuracy: 0.441300
+round:48
+--- FA Layers Selected for Round 48 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1039 (Cos Sim: 0.8961)
+At round: 48, avg_loss: 0.8865, lr: 0.009084
+>> Global Model Test accuracy: 0.448700
+round:49
+--- FA Layers Selected for Round 49 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0744 (Cos Sim: 0.9256)
+At round: 49, avg_loss: 0.8542, lr: 0.009066
+>> Global Model Test accuracy: 0.506100
+round:50
+--- FA Layers Selected for Round 50 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0835 (Cos Sim: 0.9165)
+At round: 50, avg_loss: 0.8050, lr: 0.009047
+>> Global Model Test accuracy: 0.505900
+round:51
+--- FA Layers Selected for Round 51 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0687 (Cos Sim: 0.9313)
+At round: 51, avg_loss: 0.7655, lr: 0.009029
+>> Global Model Test accuracy: 0.496300
+round:52
+--- FA Layers Selected for Round 52 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1304 (Cos Sim: 0.8696)
+At round: 52, avg_loss: 0.9886, lr: 0.009011
+>> Global Model Test accuracy: 0.382600
+round:53
+--- FA Layers Selected for Round 53 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1826 (Cos Sim: 0.8174)
+At round: 53, avg_loss: 0.6137, lr: 0.008993
+>> Global Model Test accuracy: 0.386400
+round:54
+--- FA Layers Selected for Round 54 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0568 (Cos Sim: 0.9432)
+At round: 54, avg_loss: 0.8446, lr: 0.008975
+>> Global Model Test accuracy: 0.470200
+round:55
+--- FA Layers Selected for Round 55 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0963 (Cos Sim: 0.9037)
+At round: 55, avg_loss: 0.9219, lr: 0.008957
+>> Global Model Test accuracy: 0.512500
+round:56
+--- FA Layers Selected for Round 56 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1179 (Cos Sim: 0.8821)
+At round: 56, avg_loss: 0.6900, lr: 0.008939
+>> Global Model Test accuracy: 0.530200
+round:57
+--- FA Layers Selected for Round 57 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1000 (Cos Sim: 0.9000)
+At round: 57, avg_loss: 0.7475, lr: 0.008922
+>> Global Model Test accuracy: 0.530900
+round:58
+--- FA Layers Selected for Round 58 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1245 (Cos Sim: 0.8755)
+At round: 58, avg_loss: 0.7694, lr: 0.008904
+>> Global Model Test accuracy: 0.512200
+round:59
+--- FA Layers Selected for Round 59 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.0818 (Cos Sim: 0.9182)
+At round: 59, avg_loss: 0.6449, lr: 0.008886
+>> Global Model Test accuracy: 0.473000
+round:60
+--- FA Layers Selected for Round 60 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1517 (Cos Sim: 0.8483)
+At round: 60, avg_loss: 0.8917, lr: 0.008868
+>> Global Model Test accuracy: 0.515400
+round:61
+--- FA Layers Selected for Round 61 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2075 (Cos Sim: 0.7925)
+At round: 61, avg_loss: 0.8361, lr: 0.008850
+>> Global Model Test accuracy: 0.510900
+round:62
+--- FA Layers Selected for Round 62 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1322 (Cos Sim: 0.8678)
+At round: 62, avg_loss: 0.7473, lr: 0.008833
+>> Global Model Test accuracy: 0.518900
+round:63
+--- FA Layers Selected for Round 63 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1310 (Cos Sim: 0.8690)
+At round: 63, avg_loss: 0.6760, lr: 0.008815
+>> Global Model Test accuracy: 0.467400
+round:64
+--- FA Layers Selected for Round 64 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1230 (Cos Sim: 0.8770)
+At round: 64, avg_loss: 0.8689, lr: 0.008797
+>> Global Model Test accuracy: 0.466700
+round:65
+--- FA Layers Selected for Round 65 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2156 (Cos Sim: 0.7844)
+At round: 65, avg_loss: 0.6494, lr: 0.008780
+>> Global Model Test accuracy: 0.485600
+round:66
+--- FA Layers Selected for Round 66 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1237 (Cos Sim: 0.8763)
+At round: 66, avg_loss: 0.8001, lr: 0.008762
+>> Global Model Test accuracy: 0.534300
+round:67
+--- FA Layers Selected for Round 67 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1249 (Cos Sim: 0.8751)
+At round: 67, avg_loss: 0.8414, lr: 0.008745
+>> Global Model Test accuracy: 0.556800
+round:68
+--- FA Layers Selected for Round 68 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1703 (Cos Sim: 0.8297)
+At round: 68, avg_loss: 0.8502, lr: 0.008727
+>> Global Model Test accuracy: 0.481600
+round:69
+--- FA Layers Selected for Round 69 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1999 (Cos Sim: 0.8001)
+At round: 69, avg_loss: 0.7810, lr: 0.008710
+>> Global Model Test accuracy: 0.531400
+round:70
+--- FA Layers Selected for Round 70 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1488 (Cos Sim: 0.8512)
+At round: 70, avg_loss: 0.7259, lr: 0.008692
+>> Global Model Test accuracy: 0.509000
+round:71
+--- FA Layers Selected for Round 71 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1160 (Cos Sim: 0.8840)
+At round: 71, avg_loss: 0.7260, lr: 0.008675
+>> Global Model Test accuracy: 0.503900
+round:72
+--- FA Layers Selected for Round 72 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1267 (Cos Sim: 0.8733)
+At round: 72, avg_loss: 0.6898, lr: 0.008658
+>> Global Model Test accuracy: 0.500100
+round:73
+--- FA Layers Selected for Round 73 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1741 (Cos Sim: 0.8259)
+At round: 73, avg_loss: 0.6927, lr: 0.008640
+>> Global Model Test accuracy: 0.533300
+round:74
+--- FA Layers Selected for Round 74 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1579 (Cos Sim: 0.8421)
+At round: 74, avg_loss: 0.5861, lr: 0.008623
+>> Global Model Test accuracy: 0.476900
+round:75
+--- FA Layers Selected for Round 75 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1630 (Cos Sim: 0.8370)
+At round: 75, avg_loss: 0.6035, lr: 0.008606
+>> Global Model Test accuracy: 0.527500
+round:76
+--- FA Layers Selected for Round 76 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1268 (Cos Sim: 0.8732)
+At round: 76, avg_loss: 0.7242, lr: 0.008589
+>> Global Model Test accuracy: 0.512900
+round:77
+--- FA Layers Selected for Round 77 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1952 (Cos Sim: 0.8048)
+At round: 77, avg_loss: 0.6122, lr: 0.008571
+>> Global Model Test accuracy: 0.542500
+round:78
+--- FA Layers Selected for Round 78 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1526 (Cos Sim: 0.8474)
+At round: 78, avg_loss: 0.6096, lr: 0.008554
+>> Global Model Test accuracy: 0.537000
+round:79
+--- FA Layers Selected for Round 79 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1748 (Cos Sim: 0.8252)
+At round: 79, avg_loss: 0.6304, lr: 0.008537
+>> Global Model Test accuracy: 0.559300
+round:80
+--- FA Layers Selected for Round 80 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1445 (Cos Sim: 0.8555)
+At round: 80, avg_loss: 0.7160, lr: 0.008520
+>> Global Model Test accuracy: 0.549900
+round:81
+--- FA Layers Selected for Round 81 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2635 (Cos Sim: 0.7365)
+At round: 81, avg_loss: 0.6715, lr: 0.008503
+>> Global Model Test accuracy: 0.549600
+round:82
+--- FA Layers Selected for Round 82 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1926 (Cos Sim: 0.8074)
+At round: 82, avg_loss: 0.7233, lr: 0.008486
+>> Global Model Test accuracy: 0.543700
+round:83
+--- FA Layers Selected for Round 83 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2266 (Cos Sim: 0.7734)
+At round: 83, avg_loss: 0.6411, lr: 0.008469
+>> Global Model Test accuracy: 0.579200
+round:84
+--- FA Layers Selected for Round 84 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2063 (Cos Sim: 0.7937)
+At round: 84, avg_loss: 0.5682, lr: 0.008452
+>> Global Model Test accuracy: 0.511300
+round:85
+--- FA Layers Selected for Round 85 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.1765 (Cos Sim: 0.8235)
+At round: 85, avg_loss: 0.7453, lr: 0.008435
+>> Global Model Test accuracy: 0.536100
+round:86
+--- FA Layers Selected for Round 86 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2816 (Cos Sim: 0.7184)
+At round: 86, avg_loss: 0.6834, lr: 0.008418
+>> Global Model Test accuracy: 0.531400
+round:87
+--- FA Layers Selected for Round 87 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2015 (Cos Sim: 0.7985)
+At round: 87, avg_loss: 0.6864, lr: 0.008402
+>> Global Model Test accuracy: 0.548000
+round:88
+--- FA Layers Selected for Round 88 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2339 (Cos Sim: 0.7661)
+At round: 88, avg_loss: 0.7170, lr: 0.008385
+>> Global Model Test accuracy: 0.508200
+round:89
+--- FA Layers Selected for Round 89 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2567 (Cos Sim: 0.7433)
+At round: 89, avg_loss: 0.7260, lr: 0.008368
+>> Global Model Test accuracy: 0.559800
+round:90
+--- FA Layers Selected for Round 90 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2685 (Cos Sim: 0.7315)
+At round: 90, avg_loss: 0.7069, lr: 0.008351
+>> Global Model Test accuracy: 0.567900
+round:91
+--- FA Layers Selected for Round 91 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2935 (Cos Sim: 0.7065)
+At round: 91, avg_loss: 0.6301, lr: 0.008334
+>> Global Model Test accuracy: 0.558400
+round:92
+--- FA Layers Selected for Round 92 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2210 (Cos Sim: 0.7790)
+At round: 92, avg_loss: 0.7409, lr: 0.008318
+>> Global Model Test accuracy: 0.591100
+round:93
+--- FA Layers Selected for Round 93 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2277 (Cos Sim: 0.7723)
+At round: 93, avg_loss: 0.8147, lr: 0.008301
+>> Global Model Test accuracy: 0.562700
+round:94
+--- FA Layers Selected for Round 94 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3095 (Cos Sim: 0.6905)
+At round: 94, avg_loss: 0.6739, lr: 0.008285
+>> Global Model Test accuracy: 0.583000
+round:95
+--- FA Layers Selected for Round 95 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2853 (Cos Sim: 0.7147)
+At round: 95, avg_loss: 0.7748, lr: 0.008268
+>> Global Model Test accuracy: 0.576700
+round:96
+--- FA Layers Selected for Round 96 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3133 (Cos Sim: 0.6867)
+At round: 96, avg_loss: 0.7162, lr: 0.008251
+>> Global Model Test accuracy: 0.572300
+round:97
+--- FA Layers Selected for Round 97 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2895 (Cos Sim: 0.7105)
+At round: 97, avg_loss: 0.6893, lr: 0.008235
+>> Global Model Test accuracy: 0.542500
+round:98
+--- FA Layers Selected for Round 98 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2799 (Cos Sim: 0.7201)
+At round: 98, avg_loss: 0.5166, lr: 0.008219
+>> Global Model Test accuracy: 0.525000
+round:99
+--- FA Layers Selected for Round 99 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2134 (Cos Sim: 0.7866)
+At round: 99, avg_loss: 0.5459, lr: 0.008202
+>> Global Model Test accuracy: 0.528000
+round:100
+--- FA Layers Selected for Round 100 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2035 (Cos Sim: 0.7965)
+At round: 100, avg_loss: 0.6251, lr: 0.008186
+>> Global Model Test accuracy: 0.526500
+round:101
+--- FA Layers Selected for Round 101 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2595 (Cos Sim: 0.7405)
+At round: 101, avg_loss: 0.6682, lr: 0.008169
+>> Global Model Test accuracy: 0.550900
+round:102
+--- FA Layers Selected for Round 102 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3082 (Cos Sim: 0.6918)
+At round: 102, avg_loss: 0.5371, lr: 0.008153
+>> Global Model Test accuracy: 0.550900
+round:103
+--- FA Layers Selected for Round 103 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2272 (Cos Sim: 0.7728)
+At round: 103, avg_loss: 0.6140, lr: 0.008137
+>> Global Model Test accuracy: 0.554500
+round:104
+--- FA Layers Selected for Round 104 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2969 (Cos Sim: 0.7031)
+At round: 104, avg_loss: 0.5759, lr: 0.008120
+>> Global Model Test accuracy: 0.576300
+round:105
+--- FA Layers Selected for Round 105 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2739 (Cos Sim: 0.7261)
+At round: 105, avg_loss: 0.6240, lr: 0.008104
+>> Global Model Test accuracy: 0.559100
+round:106
+--- FA Layers Selected for Round 106 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3153 (Cos Sim: 0.6847)
+At round: 106, avg_loss: 0.6018, lr: 0.008088
+>> Global Model Test accuracy: 0.544200
+round:107
+--- FA Layers Selected for Round 107 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3174 (Cos Sim: 0.6826)
+At round: 107, avg_loss: 0.7047, lr: 0.008072
+>> Global Model Test accuracy: 0.551000
+round:108
+--- FA Layers Selected for Round 108 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3515 (Cos Sim: 0.6485)
+At round: 108, avg_loss: 0.6815, lr: 0.008056
+>> Global Model Test accuracy: 0.576600
+round:109
+--- FA Layers Selected for Round 109 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3716 (Cos Sim: 0.6284)
+At round: 109, avg_loss: 0.6058, lr: 0.008039
+>> Global Model Test accuracy: 0.581200
+round:110
+--- FA Layers Selected for Round 110 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2818 (Cos Sim: 0.7182)
+At round: 110, avg_loss: 0.6212, lr: 0.008023
+>> Global Model Test accuracy: 0.583300
+round:111
+--- FA Layers Selected for Round 111 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3475 (Cos Sim: 0.6525)
+At round: 111, avg_loss: 0.5338, lr: 0.008007
+>> Global Model Test accuracy: 0.543300
+round:112
+--- FA Layers Selected for Round 112 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3156 (Cos Sim: 0.6844)
+At round: 112, avg_loss: 0.5679, lr: 0.007991
+>> Global Model Test accuracy: 0.604200
+round:113
+--- FA Layers Selected for Round 113 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.2965 (Cos Sim: 0.7035)
+At round: 113, avg_loss: 0.6366, lr: 0.007975
+>> Global Model Test accuracy: 0.608600
+round:114
+--- FA Layers Selected for Round 114 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3540 (Cos Sim: 0.6460)
+At round: 114, avg_loss: 0.6123, lr: 0.007959
+>> Global Model Test accuracy: 0.588400
+round:115
+--- FA Layers Selected for Round 115 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3541 (Cos Sim: 0.6459)
+At round: 115, avg_loss: 0.7345, lr: 0.007944
+>> Global Model Test accuracy: 0.568700
+round:116
+--- FA Layers Selected for Round 116 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3914 (Cos Sim: 0.6086)
+At round: 116, avg_loss: 0.6355, lr: 0.007928
+>> Global Model Test accuracy: 0.593400
+round:117
+--- FA Layers Selected for Round 117 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3101 (Cos Sim: 0.6899)
+At round: 117, avg_loss: 0.5704, lr: 0.007912
+>> Global Model Test accuracy: 0.587400
+round:118
+--- FA Layers Selected for Round 118 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3204 (Cos Sim: 0.6796)
+At round: 118, avg_loss: 0.5651, lr: 0.007896
+>> Global Model Test accuracy: 0.564300
+round:119
+--- FA Layers Selected for Round 119 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.2981 (Cos Sim: 0.7019)
+At round: 119, avg_loss: 0.5860, lr: 0.007880
+>> Global Model Test accuracy: 0.588900
+round:120
+--- FA Layers Selected for Round 120 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3001 (Cos Sim: 0.6999)
+At round: 120, avg_loss: 0.5353, lr: 0.007864
+>> Global Model Test accuracy: 0.584000
+round:121
+--- FA Layers Selected for Round 121 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.3312 (Cos Sim: 0.6688)
+At round: 121, avg_loss: 0.6097, lr: 0.007849
+>> Global Model Test accuracy: 0.562800
+round:122
+--- FA Layers Selected for Round 122 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3695 (Cos Sim: 0.6305)
+At round: 122, avg_loss: 0.5102, lr: 0.007833
+>> Global Model Test accuracy: 0.582200
+round:123
+--- FA Layers Selected for Round 123 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3064 (Cos Sim: 0.6936)
+At round: 123, avg_loss: 0.7077, lr: 0.007817
+>> Global Model Test accuracy: 0.598000
+round:124
+--- FA Layers Selected for Round 124 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3538 (Cos Sim: 0.6462)
+At round: 124, avg_loss: 0.5975, lr: 0.007802
+>> Global Model Test accuracy: 0.587700
+round:125
+--- FA Layers Selected for Round 125 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3657 (Cos Sim: 0.6343)
+At round: 125, avg_loss: 0.6355, lr: 0.007786
+>> Global Model Test accuracy: 0.538400
+round:126
+--- FA Layers Selected for Round 126 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3833 (Cos Sim: 0.6167)
+At round: 126, avg_loss: 0.6265, lr: 0.007770
+>> Global Model Test accuracy: 0.562600
+round:127
+--- FA Layers Selected for Round 127 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4284 (Cos Sim: 0.5716)
+At round: 127, avg_loss: 0.6857, lr: 0.007755
+>> Global Model Test accuracy: 0.593500
+round:128
+--- FA Layers Selected for Round 128 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3709 (Cos Sim: 0.6291)
+At round: 128, avg_loss: 0.5089, lr: 0.007739
+>> Global Model Test accuracy: 0.585000
+round:129
+--- FA Layers Selected for Round 129 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3187 (Cos Sim: 0.6813)
+At round: 129, avg_loss: 0.5764, lr: 0.007724
+>> Global Model Test accuracy: 0.625200
+round:130
+--- FA Layers Selected for Round 130 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4120 (Cos Sim: 0.5880)
+At round: 130, avg_loss: 0.7580, lr: 0.007709
+>> Global Model Test accuracy: 0.613700
+round:131
+--- FA Layers Selected for Round 131 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv3_1x1.conv', Score=0.5227 (Cos Sim: 0.4773)
+At round: 131, avg_loss: 0.6652, lr: 0.007693
+>> Global Model Test accuracy: 0.636200
+round:132
+--- FA Layers Selected for Round 132 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4534 (Cos Sim: 0.5466)
+At round: 132, avg_loss: 0.6098, lr: 0.007678
+>> Global Model Test accuracy: 0.626100
+round:133
+--- FA Layers Selected for Round 133 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4182 (Cos Sim: 0.5818)
+At round: 133, avg_loss: 0.6980, lr: 0.007662
+>> Global Model Test accuracy: 0.529800
+round:134
+--- FA Layers Selected for Round 134 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4377 (Cos Sim: 0.5623)
+At round: 134, avg_loss: 0.5483, lr: 0.007647
+>> Global Model Test accuracy: 0.593200
+round:135
+--- FA Layers Selected for Round 135 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3458 (Cos Sim: 0.6542)
+At round: 135, avg_loss: 0.5643, lr: 0.007632
+>> Global Model Test accuracy: 0.583200
+round:136
+--- FA Layers Selected for Round 136 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3726 (Cos Sim: 0.6274)
+At round: 136, avg_loss: 0.4765, lr: 0.007616
+>> Global Model Test accuracy: 0.592200
+round:137
+--- FA Layers Selected for Round 137 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3696 (Cos Sim: 0.6304)
+At round: 137, avg_loss: 0.6416, lr: 0.007601
+>> Global Model Test accuracy: 0.598100
+round:138
+--- FA Layers Selected for Round 138 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3812 (Cos Sim: 0.6188)
+At round: 138, avg_loss: 0.5699, lr: 0.007586
+>> Global Model Test accuracy: 0.582900
+round:139
+--- FA Layers Selected for Round 139 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.4397 (Cos Sim: 0.5603)
+At round: 139, avg_loss: 0.6512, lr: 0.007571
+>> Global Model Test accuracy: 0.618000
+round:140
+--- FA Layers Selected for Round 140 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4061 (Cos Sim: 0.5939)
+At round: 140, avg_loss: 0.6520, lr: 0.007556
+>> Global Model Test accuracy: 0.594700
+round:141
+--- FA Layers Selected for Round 141 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4855 (Cos Sim: 0.5145)
+At round: 141, avg_loss: 0.5561, lr: 0.007541
+>> Global Model Test accuracy: 0.633000
+round:142
+--- FA Layers Selected for Round 142 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4563 (Cos Sim: 0.5437)
+At round: 142, avg_loss: 0.5059, lr: 0.007526
+>> Global Model Test accuracy: 0.637000
+round:143
+--- FA Layers Selected for Round 143 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3713 (Cos Sim: 0.6287)
+At round: 143, avg_loss: 0.5820, lr: 0.007510
+>> Global Model Test accuracy: 0.645600
+round:144
+--- FA Layers Selected for Round 144 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4182 (Cos Sim: 0.5818)
+At round: 144, avg_loss: 0.5471, lr: 0.007495
+>> Global Model Test accuracy: 0.637000
+round:145
+--- FA Layers Selected for Round 145 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4225 (Cos Sim: 0.5775)
+At round: 145, avg_loss: 0.5323, lr: 0.007480
+>> Global Model Test accuracy: 0.596100
+round:146
+--- FA Layers Selected for Round 146 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4044 (Cos Sim: 0.5956)
+At round: 146, avg_loss: 0.6823, lr: 0.007466
+>> Global Model Test accuracy: 0.580300
+round:147
+--- FA Layers Selected for Round 147 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.0.attn.qkv', Score=0.4998 (Cos Sim: 0.5002)
+At round: 147, avg_loss: 0.5570, lr: 0.007451
+>> Global Model Test accuracy: 0.639500
+round:148
+--- FA Layers Selected for Round 148 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4286 (Cos Sim: 0.5714)
+At round: 148, avg_loss: 0.5592, lr: 0.007436
+>> Global Model Test accuracy: 0.592300
+round:149
+--- FA Layers Selected for Round 149 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4428 (Cos Sim: 0.5572)
+At round: 149, avg_loss: 0.6119, lr: 0.007421
+>> Global Model Test accuracy: 0.586900
+round:150
+--- FA Layers Selected for Round 150 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4585 (Cos Sim: 0.5415)
+At round: 150, avg_loss: 0.5318, lr: 0.007406
+>> Global Model Test accuracy: 0.627900
+round:151
+--- FA Layers Selected for Round 151 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.4741 (Cos Sim: 0.5259)
+At round: 151, avg_loss: 0.5896, lr: 0.007391
+>> Global Model Test accuracy: 0.586900
+round:152
+--- FA Layers Selected for Round 152 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4748 (Cos Sim: 0.5252)
+At round: 152, avg_loss: 0.5838, lr: 0.007376
+>> Global Model Test accuracy: 0.631700
+round:153
+--- FA Layers Selected for Round 153 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4476 (Cos Sim: 0.5524)
+At round: 153, avg_loss: 0.4947, lr: 0.007362
+>> Global Model Test accuracy: 0.600900
+round:154
+--- FA Layers Selected for Round 154 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.4240 (Cos Sim: 0.5760)
+At round: 154, avg_loss: 0.5736, lr: 0.007347
+>> Global Model Test accuracy: 0.618000
+round:155
+--- FA Layers Selected for Round 155 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4479 (Cos Sim: 0.5521)
+At round: 155, avg_loss: 0.6029, lr: 0.007332
+>> Global Model Test accuracy: 0.617000
+round:156
+--- FA Layers Selected for Round 156 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv3_1x1.conv', Score=0.4614 (Cos Sim: 0.5386)
+At round: 156, avg_loss: 0.6452, lr: 0.007318
+>> Global Model Test accuracy: 0.560600
+round:157
+--- FA Layers Selected for Round 157 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='fc', Score=0.3836 (Cos Sim: 0.6164)
+At round: 157, avg_loss: 0.5410, lr: 0.007303
+>> Global Model Test accuracy: 0.610300
+round:158
+--- FA Layers Selected for Round 158 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4650 (Cos Sim: 0.5350)
+At round: 158, avg_loss: 0.4629, lr: 0.007288
+>> Global Model Test accuracy: 0.593700
+round:159
+--- FA Layers Selected for Round 159 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.3839 (Cos Sim: 0.6161)
+At round: 159, avg_loss: 0.6008, lr: 0.007274
+>> Global Model Test accuracy: 0.617200
+round:160
+--- FA Layers Selected for Round 160 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4271 (Cos Sim: 0.5729)
+At round: 160, avg_loss: 0.5169, lr: 0.007259
+>> Global Model Test accuracy: 0.600700
+round:161
+--- FA Layers Selected for Round 161 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.4682 (Cos Sim: 0.5318)
+At round: 161, avg_loss: 0.5298, lr: 0.007245
+>> Global Model Test accuracy: 0.628100
+round:162
+--- FA Layers Selected for Round 162 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4490 (Cos Sim: 0.5510)
+At round: 162, avg_loss: 0.4904, lr: 0.007230
+>> Global Model Test accuracy: 0.594600
+round:163
+--- FA Layers Selected for Round 163 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4609 (Cos Sim: 0.5391)
+At round: 163, avg_loss: 0.5606, lr: 0.007216
+>> Global Model Test accuracy: 0.612800
+round:164
+--- FA Layers Selected for Round 164 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4561 (Cos Sim: 0.5439)
+At round: 164, avg_loss: 0.5155, lr: 0.007201
+>> Global Model Test accuracy: 0.615300
+round:165
+--- FA Layers Selected for Round 165 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4395 (Cos Sim: 0.5605)
+At round: 165, avg_loss: 0.6163, lr: 0.007187
+>> Global Model Test accuracy: 0.666900
+round:166
+--- FA Layers Selected for Round 166 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5558 (Cos Sim: 0.4442)
+At round: 166, avg_loss: 0.4855, lr: 0.007172
+>> Global Model Test accuracy: 0.593800
+round:167
+--- FA Layers Selected for Round 167 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4125 (Cos Sim: 0.5875)
+At round: 167, avg_loss: 0.5281, lr: 0.007158
+>> Global Model Test accuracy: 0.636500
+round:168
+--- FA Layers Selected for Round 168 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4912 (Cos Sim: 0.5088)
+At round: 168, avg_loss: 0.4501, lr: 0.007144
+>> Global Model Test accuracy: 0.616400
+round:169
+--- FA Layers Selected for Round 169 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4821 (Cos Sim: 0.5179)
+At round: 169, avg_loss: 0.4124, lr: 0.007130
+>> Global Model Test accuracy: 0.644600
+round:170
+--- FA Layers Selected for Round 170 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4723 (Cos Sim: 0.5277)
+At round: 170, avg_loss: 0.4331, lr: 0.007115
+>> Global Model Test accuracy: 0.626400
+round:171
+--- FA Layers Selected for Round 171 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.4523 (Cos Sim: 0.5477)
+At round: 171, avg_loss: 0.4424, lr: 0.007101
+>> Global Model Test accuracy: 0.576300
+round:172
+--- FA Layers Selected for Round 172 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.4701 (Cos Sim: 0.5299)
+At round: 172, avg_loss: 0.5757, lr: 0.007087
+>> Global Model Test accuracy: 0.628200
+round:173
+--- FA Layers Selected for Round 173 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5506 (Cos Sim: 0.4494)
+At round: 173, avg_loss: 0.5546, lr: 0.007073
+>> Global Model Test accuracy: 0.585100
+round:174
+--- FA Layers Selected for Round 174 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4445 (Cos Sim: 0.5555)
+At round: 174, avg_loss: 0.6383, lr: 0.007059
+>> Global Model Test accuracy: 0.629500
+round:175
+--- FA Layers Selected for Round 175 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.0.0.conv2_kxk.conv', Score=0.5090 (Cos Sim: 0.4910)
+At round: 175, avg_loss: 0.4920, lr: 0.007044
+>> Global Model Test accuracy: 0.606000
+round:176
+--- FA Layers Selected for Round 176 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4722 (Cos Sim: 0.5278)
+At round: 176, avg_loss: 0.5799, lr: 0.007030
+>> Global Model Test accuracy: 0.645500
+round:177
+--- FA Layers Selected for Round 177 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4886 (Cos Sim: 0.5114)
+At round: 177, avg_loss: 0.4334, lr: 0.007016
+>> Global Model Test accuracy: 0.625500
+round:178
+--- FA Layers Selected for Round 178 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4613 (Cos Sim: 0.5387)
+At round: 178, avg_loss: 0.5748, lr: 0.007002
+>> Global Model Test accuracy: 0.636700
+round:179
+--- FA Layers Selected for Round 179 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5119 (Cos Sim: 0.4881)
+At round: 179, avg_loss: 0.4898, lr: 0.006988
+>> Global Model Test accuracy: 0.652000
+round:180
+--- FA Layers Selected for Round 180 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4892 (Cos Sim: 0.5108)
+At round: 180, avg_loss: 0.4949, lr: 0.006974
+>> Global Model Test accuracy: 0.655900
+round:181
+--- FA Layers Selected for Round 181 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4852 (Cos Sim: 0.5148)
+At round: 181, avg_loss: 0.5027, lr: 0.006960
+>> Global Model Test accuracy: 0.624700
+round:182
+--- FA Layers Selected for Round 182 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4890 (Cos Sim: 0.5110)
+At round: 182, avg_loss: 0.5135, lr: 0.006946
+>> Global Model Test accuracy: 0.659100
+round:183
+--- FA Layers Selected for Round 183 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5116 (Cos Sim: 0.4884)
+At round: 183, avg_loss: 0.4727, lr: 0.006932
+>> Global Model Test accuracy: 0.655100
+round:184
+--- FA Layers Selected for Round 184 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4964 (Cos Sim: 0.5036)
+At round: 184, avg_loss: 0.4735, lr: 0.006919
+>> Global Model Test accuracy: 0.632300
+round:185
+--- FA Layers Selected for Round 185 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4775 (Cos Sim: 0.5225)
+At round: 185, avg_loss: 0.4319, lr: 0.006905
+>> Global Model Test accuracy: 0.604300
+round:186
+--- FA Layers Selected for Round 186 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.4768 (Cos Sim: 0.5232)
+At round: 186, avg_loss: 0.4953, lr: 0.006891
+>> Global Model Test accuracy: 0.606300
+round:187
+--- FA Layers Selected for Round 187 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5456 (Cos Sim: 0.4544)
+At round: 187, avg_loss: 0.5698, lr: 0.006877
+>> Global Model Test accuracy: 0.661300
+round:188
+--- FA Layers Selected for Round 188 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.0.0.conv2_kxk.conv', Score=0.5097 (Cos Sim: 0.4903)
+At round: 188, avg_loss: 0.4612, lr: 0.006863
+>> Global Model Test accuracy: 0.638100
+round:189
+--- FA Layers Selected for Round 189 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.4921 (Cos Sim: 0.5079)
+At round: 189, avg_loss: 0.4939, lr: 0.006850
+>> Global Model Test accuracy: 0.651500
+round:190
+--- FA Layers Selected for Round 190 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5244 (Cos Sim: 0.4756)
+At round: 190, avg_loss: 0.4289, lr: 0.006836
+>> Global Model Test accuracy: 0.624600
+round:191
+--- FA Layers Selected for Round 191 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.0.mlp.fc2', Score=0.4979 (Cos Sim: 0.5021)
+At round: 191, avg_loss: 0.6440, lr: 0.006822
+>> Global Model Test accuracy: 0.621400
+round:192
+--- FA Layers Selected for Round 192 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.0.mlp.fc2', Score=0.5194 (Cos Sim: 0.4806)
+At round: 192, avg_loss: 0.4896, lr: 0.006809
+>> Global Model Test accuracy: 0.672500
+round:193
+--- FA Layers Selected for Round 193 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4674 (Cos Sim: 0.5326)
+At round: 193, avg_loss: 0.4614, lr: 0.006795
+>> Global Model Test accuracy: 0.648200
+round:194
+--- FA Layers Selected for Round 194 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.4882 (Cos Sim: 0.5118)
+At round: 194, avg_loss: 0.4955, lr: 0.006781
+>> Global Model Test accuracy: 0.618900
+round:195
+--- FA Layers Selected for Round 195 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5271 (Cos Sim: 0.4729)
+At round: 195, avg_loss: 0.5759, lr: 0.006768
+>> Global Model Test accuracy: 0.661700
+round:196
+--- FA Layers Selected for Round 196 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='fc', Score=0.5351 (Cos Sim: 0.4649)
+At round: 196, avg_loss: 0.4027, lr: 0.006754
+>> Global Model Test accuracy: 0.637800
+round:197
+--- FA Layers Selected for Round 197 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.5036 (Cos Sim: 0.4964)
+At round: 197, avg_loss: 0.4735, lr: 0.006741
+>> Global Model Test accuracy: 0.672400
+round:198
+--- FA Layers Selected for Round 198 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4698 (Cos Sim: 0.5302)
+At round: 198, avg_loss: 0.4804, lr: 0.006727
+>> Global Model Test accuracy: 0.600000
+round:199
+--- FA Layers Selected for Round 199 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.0.0.conv2_kxk.conv', Score=0.4954 (Cos Sim: 0.5046)
+At round: 199, avg_loss: 0.4407, lr: 0.006714
+>> Global Model Test accuracy: 0.624100
+round:200
+--- FA Layers Selected for Round 200 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5027 (Cos Sim: 0.4973)
+At round: 200, avg_loss: 0.4548, lr: 0.006701
+>> Global Model Test accuracy: 0.639500
+round:201
+--- FA Layers Selected for Round 201 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='fc', Score=0.5161 (Cos Sim: 0.4839)
+At round: 201, avg_loss: 0.5883, lr: 0.006687
+>> Global Model Test accuracy: 0.676000
+round:202
+--- FA Layers Selected for Round 202 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.0.mlp.fc2', Score=0.5090 (Cos Sim: 0.4910)
+At round: 202, avg_loss: 0.4687, lr: 0.006674
+>> Global Model Test accuracy: 0.652500
+round:203
+--- FA Layers Selected for Round 203 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5606 (Cos Sim: 0.4394)
+At round: 203, avg_loss: 0.5500, lr: 0.006660
+>> Global Model Test accuracy: 0.641500
+round:204
+--- FA Layers Selected for Round 204 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4679 (Cos Sim: 0.5321)
+At round: 204, avg_loss: 0.3635, lr: 0.006647
+>> Global Model Test accuracy: 0.643500
+round:205
+--- FA Layers Selected for Round 205 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5463 (Cos Sim: 0.4537)
+At round: 205, avg_loss: 0.3667, lr: 0.006634
+>> Global Model Test accuracy: 0.607100
+round:206
+--- FA Layers Selected for Round 206 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4748 (Cos Sim: 0.5252)
+At round: 206, avg_loss: 0.5507, lr: 0.006621
+>> Global Model Test accuracy: 0.618000
+round:207
+--- FA Layers Selected for Round 207 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5122 (Cos Sim: 0.4878)
+At round: 207, avg_loss: 0.4641, lr: 0.006607
+>> Global Model Test accuracy: 0.661400
+round:208
+--- FA Layers Selected for Round 208 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv3_1x1.conv', Score=0.5568 (Cos Sim: 0.4432)
+At round: 208, avg_loss: 0.4238, lr: 0.006594
+>> Global Model Test accuracy: 0.639000
+round:209
+--- FA Layers Selected for Round 209 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5127 (Cos Sim: 0.4873)
+At round: 209, avg_loss: 0.4969, lr: 0.006581
+>> Global Model Test accuracy: 0.670000
+round:210
+--- FA Layers Selected for Round 210 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5417 (Cos Sim: 0.4583)
+At round: 210, avg_loss: 0.3731, lr: 0.006568
+>> Global Model Test accuracy: 0.652800
+round:211
+--- FA Layers Selected for Round 211 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4941 (Cos Sim: 0.5059)
+At round: 211, avg_loss: 0.4514, lr: 0.006555
+>> Global Model Test accuracy: 0.668500
+round:212
+--- FA Layers Selected for Round 212 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5344 (Cos Sim: 0.4656)
+At round: 212, avg_loss: 0.4509, lr: 0.006541
+>> Global Model Test accuracy: 0.695600
+round:213
+--- FA Layers Selected for Round 213 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5260 (Cos Sim: 0.4740)
+At round: 213, avg_loss: 0.3855, lr: 0.006528
+>> Global Model Test accuracy: 0.648900
+round:214
+--- FA Layers Selected for Round 214 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5123 (Cos Sim: 0.4877)
+At round: 214, avg_loss: 0.5096, lr: 0.006515
+>> Global Model Test accuracy: 0.688200
+round:215
+--- FA Layers Selected for Round 215 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.0.mlp.fc2', Score=0.4510 (Cos Sim: 0.5490)
+At round: 215, avg_loss: 0.5357, lr: 0.006502
+>> Global Model Test accuracy: 0.710600
+round:216
+--- FA Layers Selected for Round 216 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5887 (Cos Sim: 0.4113)
+At round: 216, avg_loss: 0.4635, lr: 0.006489
+>> Global Model Test accuracy: 0.651300
+round:217
+--- FA Layers Selected for Round 217 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5508 (Cos Sim: 0.4492)
+At round: 217, avg_loss: 0.5288, lr: 0.006476
+>> Global Model Test accuracy: 0.608900
+round:218
+--- FA Layers Selected for Round 218 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.attn.qkv', Score=0.5476 (Cos Sim: 0.4524)
+At round: 218, avg_loss: 0.4905, lr: 0.006463
+>> Global Model Test accuracy: 0.649900
+round:219
+--- FA Layers Selected for Round 219 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5532 (Cos Sim: 0.4468)
+At round: 219, avg_loss: 0.5449, lr: 0.006450
+>> Global Model Test accuracy: 0.707800
+round:220
+--- FA Layers Selected for Round 220 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.0.mlp.fc2', Score=0.5199 (Cos Sim: 0.4801)
+At round: 220, avg_loss: 0.4457, lr: 0.006438
+>> Global Model Test accuracy: 0.700600
+round:221
+--- FA Layers Selected for Round 221 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5466 (Cos Sim: 0.4534)
+At round: 221, avg_loss: 0.4977, lr: 0.006425
+>> Global Model Test accuracy: 0.682400
+round:222
+--- FA Layers Selected for Round 222 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.0.0.conv2_kxk.conv', Score=0.5407 (Cos Sim: 0.4593)
+At round: 222, avg_loss: 0.5035, lr: 0.006412
+>> Global Model Test accuracy: 0.656000
+round:223
+--- FA Layers Selected for Round 223 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5297 (Cos Sim: 0.4703)
+At round: 223, avg_loss: 0.4651, lr: 0.006399
+>> Global Model Test accuracy: 0.647100
+round:224
+--- FA Layers Selected for Round 224 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5044 (Cos Sim: 0.4956)
+At round: 224, avg_loss: 0.4052, lr: 0.006386
+>> Global Model Test accuracy: 0.648400
+round:225
+--- FA Layers Selected for Round 225 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5485 (Cos Sim: 0.4515)
+At round: 225, avg_loss: 0.5028, lr: 0.006373
+>> Global Model Test accuracy: 0.681900
+round:226
+--- FA Layers Selected for Round 226 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5424 (Cos Sim: 0.4576)
+At round: 226, avg_loss: 0.4663, lr: 0.006361
+>> Global Model Test accuracy: 0.721000
+round:227
+--- FA Layers Selected for Round 227 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5692 (Cos Sim: 0.4308)
+At round: 227, avg_loss: 0.3915, lr: 0.006348
+>> Global Model Test accuracy: 0.679700
+round:228
+--- FA Layers Selected for Round 228 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5289 (Cos Sim: 0.4711)
+At round: 228, avg_loss: 0.5524, lr: 0.006335
+>> Global Model Test accuracy: 0.688500
+round:229
+--- FA Layers Selected for Round 229 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.1.mlp.fc2', Score=0.4646 (Cos Sim: 0.5354)
+At round: 229, avg_loss: 0.3919, lr: 0.006323
+>> Global Model Test accuracy: 0.611200
+round:230
+--- FA Layers Selected for Round 230 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.0.mlp.fc2', Score=0.5782 (Cos Sim: 0.4218)
+At round: 230, avg_loss: 0.5027, lr: 0.006310
+>> Global Model Test accuracy: 0.638200
+round:231
+--- FA Layers Selected for Round 231 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.1.mlp.fc2', Score=0.5644 (Cos Sim: 0.4356)
+At round: 231, avg_loss: 0.3822, lr: 0.006297
+>> Global Model Test accuracy: 0.651800
+round:232
+--- FA Layers Selected for Round 232 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5196 (Cos Sim: 0.4804)
+At round: 232, avg_loss: 0.3588, lr: 0.006285
+>> Global Model Test accuracy: 0.626000
+round:233
+--- FA Layers Selected for Round 233 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5428 (Cos Sim: 0.4572)
+At round: 233, avg_loss: 0.4003, lr: 0.006272
+>> Global Model Test accuracy: 0.635900
+round:234
+--- FA Layers Selected for Round 234 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5389 (Cos Sim: 0.4611)
+At round: 234, avg_loss: 0.3881, lr: 0.006260
+>> Global Model Test accuracy: 0.624300
+round:235
+--- FA Layers Selected for Round 235 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4960 (Cos Sim: 0.5040)
+At round: 235, avg_loss: 0.3682, lr: 0.006247
+>> Global Model Test accuracy: 0.680900
+round:236
+--- FA Layers Selected for Round 236 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv3_1x1.conv', Score=0.5607 (Cos Sim: 0.4393)
+At round: 236, avg_loss: 0.3141, lr: 0.006235
+>> Global Model Test accuracy: 0.685000
+round:237
+--- FA Layers Selected for Round 237 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4690 (Cos Sim: 0.5310)
+At round: 237, avg_loss: 0.3714, lr: 0.006222
+>> Global Model Test accuracy: 0.657800
+round:238
+--- FA Layers Selected for Round 238 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5518 (Cos Sim: 0.4482)
+At round: 238, avg_loss: 0.3381, lr: 0.006210
+>> Global Model Test accuracy: 0.665200
+round:239
+--- FA Layers Selected for Round 239 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.4936 (Cos Sim: 0.5064)
+At round: 239, avg_loss: 0.3917, lr: 0.006197
+>> Global Model Test accuracy: 0.693700
+round:240
+--- FA Layers Selected for Round 240 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5564 (Cos Sim: 0.4436)
+At round: 240, avg_loss: 0.4984, lr: 0.006185
+>> Global Model Test accuracy: 0.681200
+round:241
+--- FA Layers Selected for Round 241 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.5439 (Cos Sim: 0.4561)
+At round: 241, avg_loss: 0.4372, lr: 0.006172
+>> Global Model Test accuracy: 0.705400
+round:242
+--- FA Layers Selected for Round 242 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5584 (Cos Sim: 0.4416)
+At round: 242, avg_loss: 0.4499, lr: 0.006160
+>> Global Model Test accuracy: 0.647600
+round:243
+--- FA Layers Selected for Round 243 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5529 (Cos Sim: 0.4471)
+At round: 243, avg_loss: 0.4118, lr: 0.006148
+>> Global Model Test accuracy: 0.703500
+round:244
+--- FA Layers Selected for Round 244 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stem.conv', Score=0.5363 (Cos Sim: 0.4637)
+At round: 244, avg_loss: 0.4310, lr: 0.006136
+>> Global Model Test accuracy: 0.661800
+round:245
+--- FA Layers Selected for Round 245 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.0.0.conv2_kxk.conv', Score=0.5602 (Cos Sim: 0.4398)
+At round: 245, avg_loss: 0.4409, lr: 0.006123
+>> Global Model Test accuracy: 0.710500
+round:246
+--- FA Layers Selected for Round 246 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.0.0.conv2_kxk.conv', Score=0.5211 (Cos Sim: 0.4789)
+At round: 246, avg_loss: 0.5183, lr: 0.006111
+>> Global Model Test accuracy: 0.684900
+round:247
+--- FA Layers Selected for Round 247 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.1.mlp.fc1', Score=0.5992 (Cos Sim: 0.4008)
+At round: 247, avg_loss: 0.3928, lr: 0.006099
+>> Global Model Test accuracy: 0.682700
+round:248
+--- FA Layers Selected for Round 248 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.0.mlp.fc1', Score=0.5711 (Cos Sim: 0.4289)
+At round: 248, avg_loss: 0.3832, lr: 0.006087
+>> Global Model Test accuracy: 0.698000
+round:249
+--- FA Layers Selected for Round 249 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.5516 (Cos Sim: 0.4484)
+At round: 249, avg_loss: 0.5144, lr: 0.006074
+>> Global Model Test accuracy: 0.675500
+round:250
+--- FA Layers Selected for Round 250 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5452 (Cos Sim: 0.4548)
+At round: 250, avg_loss: 0.4790, lr: 0.006062
+>> Global Model Test accuracy: 0.690100
+round:251
+--- FA Layers Selected for Round 251 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.0.attn.qkv', Score=0.5641 (Cos Sim: 0.4359)
+At round: 251, avg_loss: 0.4422, lr: 0.006050
+>> Global Model Test accuracy: 0.727800
+round:252
+--- FA Layers Selected for Round 252 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv3_1x1.conv', Score=0.5606 (Cos Sim: 0.4394)
+At round: 252, avg_loss: 0.4156, lr: 0.006038
+>> Global Model Test accuracy: 0.672200
+round:253
+--- FA Layers Selected for Round 253 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.5718 (Cos Sim: 0.4282)
+At round: 253, avg_loss: 0.4823, lr: 0.006026
+>> Global Model Test accuracy: 0.712400
+round:254
+--- FA Layers Selected for Round 254 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5597 (Cos Sim: 0.4403)
+At round: 254, avg_loss: 0.3455, lr: 0.006014
+>> Global Model Test accuracy: 0.697300
+round:255
+--- FA Layers Selected for Round 255 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5756 (Cos Sim: 0.4244)
+At round: 255, avg_loss: 0.3980, lr: 0.006002
+>> Global Model Test accuracy: 0.664500
+round:256
+--- FA Layers Selected for Round 256 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.5731 (Cos Sim: 0.4269)
+At round: 256, avg_loss: 0.4128, lr: 0.005990
+>> Global Model Test accuracy: 0.674100
+round:257
+--- FA Layers Selected for Round 257 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5443 (Cos Sim: 0.4557)
+At round: 257, avg_loss: 0.4392, lr: 0.005978
+>> Global Model Test accuracy: 0.720400
+round:258
+--- FA Layers Selected for Round 258 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5717 (Cos Sim: 0.4283)
+At round: 258, avg_loss: 0.5000, lr: 0.005966
+>> Global Model Test accuracy: 0.687400
+round:259
+--- FA Layers Selected for Round 259 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5921 (Cos Sim: 0.4079)
+At round: 259, avg_loss: 0.4400, lr: 0.005954
+>> Global Model Test accuracy: 0.689000
+round:260
+--- FA Layers Selected for Round 260 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv3_1x1.conv', Score=0.5878 (Cos Sim: 0.4122)
+At round: 260, avg_loss: 0.3599, lr: 0.005942
+>> Global Model Test accuracy: 0.685700
+round:261
+--- FA Layers Selected for Round 261 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5646 (Cos Sim: 0.4354)
+At round: 261, avg_loss: 0.4241, lr: 0.005930
+>> Global Model Test accuracy: 0.704300
+round:262
+--- FA Layers Selected for Round 262 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5017 (Cos Sim: 0.4983)
+At round: 262, avg_loss: 0.3694, lr: 0.005918
+>> Global Model Test accuracy: 0.693300
+round:263
+--- FA Layers Selected for Round 263 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.0.0.conv3_1x1.conv', Score=0.5646 (Cos Sim: 0.4354)
+At round: 263, avg_loss: 0.3477, lr: 0.005907
+>> Global Model Test accuracy: 0.672000
+round:264
+--- FA Layers Selected for Round 264 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5366 (Cos Sim: 0.4634)
+At round: 264, avg_loss: 0.4030, lr: 0.005895
+>> Global Model Test accuracy: 0.691500
+round:265
+--- FA Layers Selected for Round 265 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='fc', Score=0.5361 (Cos Sim: 0.4639)
+At round: 265, avg_loss: 0.4932, lr: 0.005883
+>> Global Model Test accuracy: 0.728200
+round:266
+--- FA Layers Selected for Round 266 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5557 (Cos Sim: 0.4443)
+At round: 266, avg_loss: 0.3767, lr: 0.005871
+>> Global Model Test accuracy: 0.691500
+round:267
+--- FA Layers Selected for Round 267 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.5957 (Cos Sim: 0.4043)
+At round: 267, avg_loss: 0.3902, lr: 0.005859
+>> Global Model Test accuracy: 0.666800
+round:268
+--- FA Layers Selected for Round 268 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.5345 (Cos Sim: 0.4655)
+At round: 268, avg_loss: 0.3149, lr: 0.005848
+>> Global Model Test accuracy: 0.641800
+round:269
+--- FA Layers Selected for Round 269 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stem.conv', Score=0.5443 (Cos Sim: 0.4557)
+At round: 269, avg_loss: 0.3548, lr: 0.005836
+>> Global Model Test accuracy: 0.717000
+round:270
+--- FA Layers Selected for Round 270 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5727 (Cos Sim: 0.4273)
+At round: 270, avg_loss: 0.3676, lr: 0.005824
+>> Global Model Test accuracy: 0.699100
+round:271
+--- FA Layers Selected for Round 271 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5487 (Cos Sim: 0.4513)
+At round: 271, avg_loss: 0.3585, lr: 0.005813
+>> Global Model Test accuracy: 0.701200
+round:272
+--- FA Layers Selected for Round 272 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5355 (Cos Sim: 0.4645)
+At round: 272, avg_loss: 0.3239, lr: 0.005801
+>> Global Model Test accuracy: 0.694700
+round:273
+--- FA Layers Selected for Round 273 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5515 (Cos Sim: 0.4485)
+At round: 273, avg_loss: 0.3246, lr: 0.005789
+>> Global Model Test accuracy: 0.702600
+round:274
+--- FA Layers Selected for Round 274 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.3894 (Cos Sim: 0.6106)
+At round: 274, avg_loss: 0.3848, lr: 0.005778
+>> Global Model Test accuracy: 0.686000
+round:275
+--- FA Layers Selected for Round 275 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.attn.qkv', Score=0.5380 (Cos Sim: 0.4620)
+At round: 275, avg_loss: 0.3291, lr: 0.005766
+>> Global Model Test accuracy: 0.682700
+round:276
+--- FA Layers Selected for Round 276 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.5131 (Cos Sim: 0.4869)
+At round: 276, avg_loss: 0.3929, lr: 0.005755
+>> Global Model Test accuracy: 0.681300
+round:277
+--- FA Layers Selected for Round 277 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.5871 (Cos Sim: 0.4129)
+At round: 277, avg_loss: 0.3740, lr: 0.005743
+>> Global Model Test accuracy: 0.661200
+round:278
+--- FA Layers Selected for Round 278 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5646 (Cos Sim: 0.4354)
+At round: 278, avg_loss: 0.4811, lr: 0.005732
+>> Global Model Test accuracy: 0.731300
+round:279
+--- FA Layers Selected for Round 279 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.3.0.conv2_kxk.conv', Score=0.5293 (Cos Sim: 0.4707)
+At round: 279, avg_loss: 0.3342, lr: 0.005720
+>> Global Model Test accuracy: 0.657100
+round:280
+--- FA Layers Selected for Round 280 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv3_1x1.conv', Score=0.5680 (Cos Sim: 0.4320)
+At round: 280, avg_loss: 0.4330, lr: 0.005709
+>> Global Model Test accuracy: 0.689800
+round:281
+--- FA Layers Selected for Round 281 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.0.conv2_kxk.conv', Score=0.6036 (Cos Sim: 0.3964)
+At round: 281, avg_loss: 0.3515, lr: 0.005697
+>> Global Model Test accuracy: 0.700800
+round:282
+--- FA Layers Selected for Round 282 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.mlp.fc2', Score=0.5667 (Cos Sim: 0.4333)
+At round: 282, avg_loss: 0.4110, lr: 0.005686
+>> Global Model Test accuracy: 0.696100
+round:283
+--- FA Layers Selected for Round 283 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5534 (Cos Sim: 0.4466)
+At round: 283, avg_loss: 0.3882, lr: 0.005675
+>> Global Model Test accuracy: 0.721000
+round:284
+--- FA Layers Selected for Round 284 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.1.mlp.fc1', Score=0.5059 (Cos Sim: 0.4941)
+At round: 284, avg_loss: 0.3271, lr: 0.005663
+>> Global Model Test accuracy: 0.722800
+round:285
+--- FA Layers Selected for Round 285 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.3.1.transformer.3.attn.qkv', Score=0.6200 (Cos Sim: 0.3800)
+At round: 285, avg_loss: 0.3151, lr: 0.005652
+>> Global Model Test accuracy: 0.703200
+round:286
+--- FA Layers Selected for Round 286 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5155 (Cos Sim: 0.4845)
+At round: 286, avg_loss: 0.2887, lr: 0.005641
+>> Global Model Test accuracy: 0.704100
+round:287
+--- FA Layers Selected for Round 287 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5305 (Cos Sim: 0.4695)
+At round: 287, avg_loss: 0.3483, lr: 0.005629
+>> Global Model Test accuracy: 0.644100
+round:288
+--- FA Layers Selected for Round 288 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.mlp.fc2', Score=0.5422 (Cos Sim: 0.4578)
+At round: 288, avg_loss: 0.5323, lr: 0.005618
+>> Global Model Test accuracy: 0.730300
+round:289
+--- FA Layers Selected for Round 289 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.3.1.transformer.3.attn.proj', Score=0.4840 (Cos Sim: 0.5160)
+At round: 289, avg_loss: 0.3250, lr: 0.005607
+>> Global Model Test accuracy: 0.681100
+round:290
+--- FA Layers Selected for Round 290 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5659 (Cos Sim: 0.4341)
+At round: 290, avg_loss: 0.3419, lr: 0.005596
+>> Global Model Test accuracy: 0.723700
+round:291
+--- FA Layers Selected for Round 291 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5140 (Cos Sim: 0.4860)
+At round: 291, avg_loss: 0.3586, lr: 0.005585
+>> Global Model Test accuracy: 0.718900
+round:292
+--- FA Layers Selected for Round 292 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.5635 (Cos Sim: 0.4365)
+At round: 292, avg_loss: 0.3989, lr: 0.005573
+>> Global Model Test accuracy: 0.687100
+round:293
+--- FA Layers Selected for Round 293 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.attn.qkv', Score=0.5980 (Cos Sim: 0.4020)
+At round: 293, avg_loss: 0.4401, lr: 0.005562
+>> Global Model Test accuracy: 0.703300
+round:294
+--- FA Layers Selected for Round 294 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stem.conv', Score=0.5783 (Cos Sim: 0.4217)
+At round: 294, avg_loss: 0.3624, lr: 0.005551
+>> Global Model Test accuracy: 0.675200
+round:295
+--- FA Layers Selected for Round 295 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.0.mlp.fc2', Score=0.5460 (Cos Sim: 0.4540)
+At round: 295, avg_loss: 0.3606, lr: 0.005540
+>> Global Model Test accuracy: 0.651000
+round:296
+--- FA Layers Selected for Round 296 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5354 (Cos Sim: 0.4646)
+At round: 296, avg_loss: 0.4894, lr: 0.005529
+>> Global Model Test accuracy: 0.715100
+round:297
+--- FA Layers Selected for Round 297 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.4712 (Cos Sim: 0.5288)
+At round: 297, avg_loss: 0.3264, lr: 0.005518
+>> Global Model Test accuracy: 0.665800
+round:298
+--- FA Layers Selected for Round 298 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.0.0.conv1_1x1.conv', Score=0.5837 (Cos Sim: 0.4163)
+At round: 298, avg_loss: 0.3654, lr: 0.005507
+>> Global Model Test accuracy: 0.693000
+round:299
+--- FA Layers Selected for Round 299 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.attn.qkv', Score=0.5718 (Cos Sim: 0.4282)
+At round: 299, avg_loss: 0.3976, lr: 0.005496
+>> Global Model Test accuracy: 0.700400
+round:300
+--- FA Layers Selected for Round 300 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.attn.qkv', Score=0.5503 (Cos Sim: 0.4497)
+At round: 300, avg_loss: 0.3337, lr: 0.005485
+>> Global Model Test accuracy: 0.705800
+round:301
+--- FA Layers Selected for Round 301 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.0.0.conv2_kxk.conv', Score=0.5571 (Cos Sim: 0.4429)
+At round: 301, avg_loss: 0.4724, lr: 0.005474
+>> Global Model Test accuracy: 0.694400
+round:302
+--- FA Layers Selected for Round 302 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.1.mlp.fc1', Score=0.5742 (Cos Sim: 0.4258)
+At round: 302, avg_loss: 0.3273, lr: 0.005463
+>> Global Model Test accuracy: 0.651800
+round:303
+--- FA Layers Selected for Round 303 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.1.attn.qkv', Score=0.5961 (Cos Sim: 0.4039)
+At round: 303, avg_loss: 0.4055, lr: 0.005452
+>> Global Model Test accuracy: 0.718000
+round:304
+--- FA Layers Selected for Round 304 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.0.mlp.fc2', Score=0.5726 (Cos Sim: 0.4274)
+At round: 304, avg_loss: 0.3790, lr: 0.005441
+>> Global Model Test accuracy: 0.682200
+round:305
+--- FA Layers Selected for Round 305 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.0.attn.qkv', Score=0.5851 (Cos Sim: 0.4149)
+At round: 305, avg_loss: 0.3647, lr: 0.005430
+>> Global Model Test accuracy: 0.736300
+round:306
+--- FA Layers Selected for Round 306 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.6060 (Cos Sim: 0.3940)
+At round: 306, avg_loss: 0.4860, lr: 0.005419
+>> Global Model Test accuracy: 0.699200
+round:307
+--- FA Layers Selected for Round 307 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.3.1.transformer.3.attn.proj', Score=0.5047 (Cos Sim: 0.4953)
+At round: 307, avg_loss: 0.3264, lr: 0.005408
+>> Global Model Test accuracy: 0.721400
+round:308
+--- FA Layers Selected for Round 308 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.mlp.fc2', Score=0.5568 (Cos Sim: 0.4432)
+At round: 308, avg_loss: 0.3291, lr: 0.005398
+>> Global Model Test accuracy: 0.731100
+round:309
+--- FA Layers Selected for Round 309 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.0.conv2_kxk.conv', Score=0.6044 (Cos Sim: 0.3956)
+At round: 309, avg_loss: 0.3885, lr: 0.005387
+>> Global Model Test accuracy: 0.726100
+round:310
+--- FA Layers Selected for Round 310 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.0.conv2_kxk.conv', Score=0.5969 (Cos Sim: 0.4031)
+At round: 310, avg_loss: 0.3118, lr: 0.005376
+>> Global Model Test accuracy: 0.714000
+round:311
+--- FA Layers Selected for Round 311 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5409 (Cos Sim: 0.4591)
+At round: 311, avg_loss: 0.2902, lr: 0.005365
+>> Global Model Test accuracy: 0.710400
+round:312
+--- FA Layers Selected for Round 312 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5584 (Cos Sim: 0.4416)
+At round: 312, avg_loss: 0.3866, lr: 0.005355
+>> Global Model Test accuracy: 0.720200
+round:313
+--- FA Layers Selected for Round 313 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.0.attn.qkv', Score=0.6101 (Cos Sim: 0.3899)
+At round: 313, avg_loss: 0.3833, lr: 0.005344
+>> Global Model Test accuracy: 0.695900
+round:314
+--- FA Layers Selected for Round 314 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stem.conv', Score=0.5887 (Cos Sim: 0.4113)
+At round: 314, avg_loss: 0.3488, lr: 0.005333
+>> Global Model Test accuracy: 0.718400
+round:315
+--- FA Layers Selected for Round 315 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5562 (Cos Sim: 0.4438)
+At round: 315, avg_loss: 0.4173, lr: 0.005323
+>> Global Model Test accuracy: 0.706200
+round:316
+--- FA Layers Selected for Round 316 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5404 (Cos Sim: 0.4596)
+At round: 316, avg_loss: 0.2786, lr: 0.005312
+>> Global Model Test accuracy: 0.727600
+round:317
+--- FA Layers Selected for Round 317 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5741 (Cos Sim: 0.4259)
+At round: 317, avg_loss: 0.3844, lr: 0.005301
+>> Global Model Test accuracy: 0.691800
+round:318
+--- FA Layers Selected for Round 318 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.attn.proj', Score=0.6206 (Cos Sim: 0.3794)
+At round: 318, avg_loss: 0.4113, lr: 0.005291
+>> Global Model Test accuracy: 0.706300
+round:319
+--- FA Layers Selected for Round 319 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.4943 (Cos Sim: 0.5057)
+At round: 319, avg_loss: 0.4390, lr: 0.005280
+>> Global Model Test accuracy: 0.699400
+round:320
+--- FA Layers Selected for Round 320 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.attn.qkv', Score=0.3989 (Cos Sim: 0.6011)
+At round: 320, avg_loss: 0.3272, lr: 0.005270
+>> Global Model Test accuracy: 0.707500
+round:321
+--- FA Layers Selected for Round 321 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.mlp.fc2', Score=0.4850 (Cos Sim: 0.5150)
+At round: 321, avg_loss: 0.3826, lr: 0.005259
+>> Global Model Test accuracy: 0.681100
+round:322
+--- FA Layers Selected for Round 322 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stem.conv', Score=0.5337 (Cos Sim: 0.4663)
+At round: 322, avg_loss: 0.4530, lr: 0.005248
+>> Global Model Test accuracy: 0.691000
+round:323
+--- FA Layers Selected for Round 323 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.0.mlp.fc1', Score=0.5710 (Cos Sim: 0.4290)
+At round: 323, avg_loss: 0.3525, lr: 0.005238
+>> Global Model Test accuracy: 0.660500
+round:324
+--- FA Layers Selected for Round 324 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.5783 (Cos Sim: 0.4217)
+At round: 324, avg_loss: 0.3818, lr: 0.005228
+>> Global Model Test accuracy: 0.743600
+round:325
+--- FA Layers Selected for Round 325 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.3.1.transformer.2.attn.qkv', Score=0.6111 (Cos Sim: 0.3889)
+At round: 325, avg_loss: 0.2682, lr: 0.005217
+>> Global Model Test accuracy: 0.683500
+round:326
+--- FA Layers Selected for Round 326 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5896 (Cos Sim: 0.4104)
+At round: 326, avg_loss: 0.3116, lr: 0.005207
+>> Global Model Test accuracy: 0.713100
+round:327
+--- FA Layers Selected for Round 327 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.1.attn.qkv', Score=0.5768 (Cos Sim: 0.4232)
+At round: 327, avg_loss: 0.3729, lr: 0.005196
+>> Global Model Test accuracy: 0.704800
+round:328
+--- FA Layers Selected for Round 328 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.4679 (Cos Sim: 0.5321)
+At round: 328, avg_loss: 0.3169, lr: 0.005186
+>> Global Model Test accuracy: 0.718400
+round:329
+--- FA Layers Selected for Round 329 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.0.mlp.fc2', Score=0.5982 (Cos Sim: 0.4018)
+At round: 329, avg_loss: 0.3063, lr: 0.005175
+>> Global Model Test accuracy: 0.732500
+round:330
+--- FA Layers Selected for Round 330 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5785 (Cos Sim: 0.4215)
+At round: 330, avg_loss: 0.3696, lr: 0.005165
+>> Global Model Test accuracy: 0.726200
+round:331
+--- FA Layers Selected for Round 331 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv3_1x1.conv', Score=0.6201 (Cos Sim: 0.3799)
+At round: 331, avg_loss: 0.2585, lr: 0.005155
+>> Global Model Test accuracy: 0.733500
+round:332
+--- FA Layers Selected for Round 332 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5452 (Cos Sim: 0.4548)
+At round: 332, avg_loss: 0.4501, lr: 0.005144
+>> Global Model Test accuracy: 0.727700
+round:333
+--- FA Layers Selected for Round 333 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.5979 (Cos Sim: 0.4021)
+At round: 333, avg_loss: 0.3389, lr: 0.005134
+>> Global Model Test accuracy: 0.715900
+round:334
+--- FA Layers Selected for Round 334 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.1.attn.qkv', Score=0.5049 (Cos Sim: 0.4951)
+At round: 334, avg_loss: 0.4107, lr: 0.005124
+>> Global Model Test accuracy: 0.686300
+round:335
+--- FA Layers Selected for Round 335 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.conv_1x1', Score=0.6216 (Cos Sim: 0.3784)
+At round: 335, avg_loss: 0.3064, lr: 0.005114
+>> Global Model Test accuracy: 0.717000
+round:336
+--- FA Layers Selected for Round 336 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.3.1.transformer.3.attn.proj', Score=0.5650 (Cos Sim: 0.4350)
+At round: 336, avg_loss: 0.3423, lr: 0.005103
+>> Global Model Test accuracy: 0.757000
+round:337
+--- FA Layers Selected for Round 337 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='fc', Score=0.6001 (Cos Sim: 0.3999)
+At round: 337, avg_loss: 0.3468, lr: 0.005093
+>> Global Model Test accuracy: 0.720900
+round:338
+--- FA Layers Selected for Round 338 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.5540 (Cos Sim: 0.4460)
+At round: 338, avg_loss: 0.2853, lr: 0.005083
+>> Global Model Test accuracy: 0.704000
+round:339
+--- FA Layers Selected for Round 339 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.0.attn.qkv', Score=0.5937 (Cos Sim: 0.4063)
+At round: 339, avg_loss: 0.4077, lr: 0.005073
+>> Global Model Test accuracy: 0.693600
+round:340
+--- FA Layers Selected for Round 340 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.5041 (Cos Sim: 0.4959)
+At round: 340, avg_loss: 0.3015, lr: 0.005063
+>> Global Model Test accuracy: 0.730200
+round:341
+--- FA Layers Selected for Round 341 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.conv_proj.conv', Score=0.5695 (Cos Sim: 0.4305)
+At round: 341, avg_loss: 0.3556, lr: 0.005053
+>> Global Model Test accuracy: 0.720000
+round:342
+--- FA Layers Selected for Round 342 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.5937 (Cos Sim: 0.4063)
+At round: 342, avg_loss: 0.2693, lr: 0.005042
+>> Global Model Test accuracy: 0.716600
+round:343
+--- FA Layers Selected for Round 343 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.0.conv2_kxk.conv', Score=0.5679 (Cos Sim: 0.4321)
+At round: 343, avg_loss: 0.2976, lr: 0.005032
+>> Global Model Test accuracy: 0.724400
+round:344
+--- FA Layers Selected for Round 344 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.5227 (Cos Sim: 0.4773)
+At round: 344, avg_loss: 0.3502, lr: 0.005022
+>> Global Model Test accuracy: 0.721200
+round:345
+--- FA Layers Selected for Round 345 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.conv_1x1', Score=0.5671 (Cos Sim: 0.4329)
+At round: 345, avg_loss: 0.3488, lr: 0.005012
+>> Global Model Test accuracy: 0.715400
+round:346
+--- FA Layers Selected for Round 346 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.3.1.transformer.3.attn.proj', Score=0.5495 (Cos Sim: 0.4505)
+At round: 346, avg_loss: 0.3431, lr: 0.005002
+>> Global Model Test accuracy: 0.664500
+round:347
+--- FA Layers Selected for Round 347 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.3.1.transformer.3.attn.proj', Score=0.5910 (Cos Sim: 0.4090)
+At round: 347, avg_loss: 0.4284, lr: 0.004992
+>> Global Model Test accuracy: 0.741600
+round:348
+--- FA Layers Selected for Round 348 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.3.1.transformer.2.attn.qkv', Score=0.5995 (Cos Sim: 0.4005)
+At round: 348, avg_loss: 0.3376, lr: 0.004982
+>> Global Model Test accuracy: 0.740400
+round:349
+--- FA Layers Selected for Round 349 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv3_1x1.conv', Score=0.6165 (Cos Sim: 0.3835)
+At round: 349, avg_loss: 0.3082, lr: 0.004972
+>> Global Model Test accuracy: 0.738400
+round:350
+--- FA Layers Selected for Round 350 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5405 (Cos Sim: 0.4595)
+At round: 350, avg_loss: 0.2246, lr: 0.004962
+>> Global Model Test accuracy: 0.659000
+round:351
+--- FA Layers Selected for Round 351 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.5302 (Cos Sim: 0.4698)
+At round: 351, avg_loss: 0.4159, lr: 0.004952
+>> Global Model Test accuracy: 0.726100
+round:352
+--- FA Layers Selected for Round 352 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.1.attn.qkv', Score=0.5523 (Cos Sim: 0.4477)
+At round: 352, avg_loss: 0.3449, lr: 0.004943
+>> Global Model Test accuracy: 0.759400
+round:353
+--- FA Layers Selected for Round 353 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='fc', Score=0.5648 (Cos Sim: 0.4352)
+At round: 353, avg_loss: 0.4222, lr: 0.004933
+>> Global Model Test accuracy: 0.740100
+round:354
+--- FA Layers Selected for Round 354 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5632 (Cos Sim: 0.4368)
+At round: 354, avg_loss: 0.3950, lr: 0.004923
+>> Global Model Test accuracy: 0.749000
+round:355
+--- FA Layers Selected for Round 355 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.5170 (Cos Sim: 0.4830)
+At round: 355, avg_loss: 0.2846, lr: 0.004913
+>> Global Model Test accuracy: 0.710400
+round:356
+--- FA Layers Selected for Round 356 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.0.mlp.fc2', Score=0.5149 (Cos Sim: 0.4851)
+At round: 356, avg_loss: 0.2966, lr: 0.004903
+>> Global Model Test accuracy: 0.709100
+round:357
+--- FA Layers Selected for Round 357 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.5728 (Cos Sim: 0.4272)
+At round: 357, avg_loss: 0.3523, lr: 0.004893
+>> Global Model Test accuracy: 0.699600
+round:358
+--- FA Layers Selected for Round 358 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.5346 (Cos Sim: 0.4654)
+At round: 358, avg_loss: 0.3212, lr: 0.004884
+>> Global Model Test accuracy: 0.739900
+round:359
+--- FA Layers Selected for Round 359 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.5337 (Cos Sim: 0.4663)
+At round: 359, avg_loss: 0.3474, lr: 0.004874
+>> Global Model Test accuracy: 0.732600
+round:360
+--- FA Layers Selected for Round 360 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.0.mlp.fc1', Score=0.5709 (Cos Sim: 0.4291)
+At round: 360, avg_loss: 0.3884, lr: 0.004864
+>> Global Model Test accuracy: 0.767700
+round:361
+--- FA Layers Selected for Round 361 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.0.mlp.fc2', Score=0.5851 (Cos Sim: 0.4149)
+At round: 361, avg_loss: 0.3354, lr: 0.004854
+>> Global Model Test accuracy: 0.738900
+round:362
+--- FA Layers Selected for Round 362 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.attn.qkv', Score=0.6066 (Cos Sim: 0.3934)
+At round: 362, avg_loss: 0.3778, lr: 0.004845
+>> Global Model Test accuracy: 0.740900
+round:363
+--- FA Layers Selected for Round 363 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.1.mlp.fc2', Score=0.5542 (Cos Sim: 0.4458)
+At round: 363, avg_loss: 0.3359, lr: 0.004835
+>> Global Model Test accuracy: 0.745500
+round:364
+--- FA Layers Selected for Round 364 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.5905 (Cos Sim: 0.4095)
+At round: 364, avg_loss: 0.3887, lr: 0.004825
+>> Global Model Test accuracy: 0.757900
+round:365
+--- FA Layers Selected for Round 365 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.6127 (Cos Sim: 0.3873)
+At round: 365, avg_loss: 0.3300, lr: 0.004816
+>> Global Model Test accuracy: 0.739300
+round:366
+--- FA Layers Selected for Round 366 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stem.conv', Score=0.5615 (Cos Sim: 0.4385)
+At round: 366, avg_loss: 0.3914, lr: 0.004806
+>> Global Model Test accuracy: 0.749600
+round:367
+--- FA Layers Selected for Round 367 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.6175 (Cos Sim: 0.3825)
+At round: 367, avg_loss: 0.3019, lr: 0.004796
+>> Global Model Test accuracy: 0.722000
+round:368
+--- FA Layers Selected for Round 368 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv3_1x1.conv', Score=0.5829 (Cos Sim: 0.4171)
+At round: 368, avg_loss: 0.2837, lr: 0.004787
+>> Global Model Test accuracy: 0.753100
+round:369
+--- FA Layers Selected for Round 369 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5522 (Cos Sim: 0.4478)
+At round: 369, avg_loss: 0.3039, lr: 0.004777
+>> Global Model Test accuracy: 0.694000
+round:370
+--- FA Layers Selected for Round 370 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.final_conv.conv', Score=0.5834 (Cos Sim: 0.4166)
+At round: 370, avg_loss: 0.3359, lr: 0.004768
+>> Global Model Test accuracy: 0.735600
+round:371
+--- FA Layers Selected for Round 371 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.attn.qkv', Score=0.6050 (Cos Sim: 0.3950)
+At round: 371, avg_loss: 0.2582, lr: 0.004758
+>> Global Model Test accuracy: 0.697100
+round:372
+--- FA Layers Selected for Round 372 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.3.1.transformer.2.attn.proj', Score=0.5731 (Cos Sim: 0.4269)
+At round: 372, avg_loss: 0.3629, lr: 0.004749
+>> Global Model Test accuracy: 0.691900
+round:373
+--- FA Layers Selected for Round 373 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='fc', Score=0.5216 (Cos Sim: 0.4784)
+At round: 373, avg_loss: 0.2621, lr: 0.004739
+>> Global Model Test accuracy: 0.731200
+round:374
+--- FA Layers Selected for Round 374 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.5753 (Cos Sim: 0.4247)
+At round: 374, avg_loss: 0.3160, lr: 0.004730
+>> Global Model Test accuracy: 0.695200
+round:375
+--- FA Layers Selected for Round 375 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.6036 (Cos Sim: 0.3964)
+At round: 375, avg_loss: 0.3093, lr: 0.004720
+>> Global Model Test accuracy: 0.765700
+round:376
+--- FA Layers Selected for Round 376 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.4999 (Cos Sim: 0.5001)
+At round: 376, avg_loss: 0.1855, lr: 0.004711
+>> Global Model Test accuracy: 0.683000
+round:377
+--- FA Layers Selected for Round 377 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.5201 (Cos Sim: 0.4799)
+At round: 377, avg_loss: 0.3587, lr: 0.004701
+>> Global Model Test accuracy: 0.711200
+round:378
+--- FA Layers Selected for Round 378 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.5081 (Cos Sim: 0.4919)
+At round: 378, avg_loss: 0.3124, lr: 0.004692
+>> Global Model Test accuracy: 0.733300
+round:379
+--- FA Layers Selected for Round 379 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.3.1.transformer.3.attn.proj', Score=0.5824 (Cos Sim: 0.4176)
+At round: 379, avg_loss: 0.2358, lr: 0.004682
+>> Global Model Test accuracy: 0.704600
+round:380
+--- FA Layers Selected for Round 380 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.0.conv2_kxk.conv', Score=0.6098 (Cos Sim: 0.3902)
+At round: 380, avg_loss: 0.3318, lr: 0.004673
+>> Global Model Test accuracy: 0.691000
+round:381
+--- FA Layers Selected for Round 381 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.6181 (Cos Sim: 0.3819)
+At round: 381, avg_loss: 0.2401, lr: 0.004664
+>> Global Model Test accuracy: 0.651800
+round:382
+--- FA Layers Selected for Round 382 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5486 (Cos Sim: 0.4514)
+At round: 382, avg_loss: 0.3049, lr: 0.004654
+>> Global Model Test accuracy: 0.708100
+round:383
+--- FA Layers Selected for Round 383 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stem.conv', Score=0.5778 (Cos Sim: 0.4222)
+At round: 383, avg_loss: 0.3603, lr: 0.004645
+>> Global Model Test accuracy: 0.684400
+round:384
+--- FA Layers Selected for Round 384 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.1.attn.qkv', Score=0.5143 (Cos Sim: 0.4857)
+At round: 384, avg_loss: 0.3456, lr: 0.004636
+>> Global Model Test accuracy: 0.690800
+round:385
+--- FA Layers Selected for Round 385 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.0.conv2_kxk.conv', Score=0.5260 (Cos Sim: 0.4740)
+At round: 385, avg_loss: 0.3602, lr: 0.004627
+>> Global Model Test accuracy: 0.721800
+round:386
+--- FA Layers Selected for Round 386 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5749 (Cos Sim: 0.4251)
+At round: 386, avg_loss: 0.3034, lr: 0.004617
+>> Global Model Test accuracy: 0.681000
+round:387
+--- FA Layers Selected for Round 387 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.3.0.conv2_kxk.conv', Score=0.6001 (Cos Sim: 0.3999)
+At round: 387, avg_loss: 0.2818, lr: 0.004608
+>> Global Model Test accuracy: 0.722300
+round:388
+--- FA Layers Selected for Round 388 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.4313 (Cos Sim: 0.5687)
+At round: 388, avg_loss: 0.3356, lr: 0.004599
+>> Global Model Test accuracy: 0.715200
+round:389
+--- FA Layers Selected for Round 389 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.6092 (Cos Sim: 0.3908)
+At round: 389, avg_loss: 0.3139, lr: 0.004590
+>> Global Model Test accuracy: 0.743700
+round:390
+--- FA Layers Selected for Round 390 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.4966 (Cos Sim: 0.5034)
+At round: 390, avg_loss: 0.2966, lr: 0.004580
+>> Global Model Test accuracy: 0.728100
+round:391
+--- FA Layers Selected for Round 391 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.attn.qkv', Score=0.5506 (Cos Sim: 0.4494)
+At round: 391, avg_loss: 0.3646, lr: 0.004571
+>> Global Model Test accuracy: 0.679900
+round:392
+--- FA Layers Selected for Round 392 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.0.attn.qkv', Score=0.5690 (Cos Sim: 0.4310)
+At round: 392, avg_loss: 0.3248, lr: 0.004562
+>> Global Model Test accuracy: 0.725400
+round:393
+--- FA Layers Selected for Round 393 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.1.mlp.fc1', Score=0.5151 (Cos Sim: 0.4849)
+At round: 393, avg_loss: 0.3103, lr: 0.004553
+>> Global Model Test accuracy: 0.722300
+round:394
+--- FA Layers Selected for Round 394 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='fc', Score=0.5479 (Cos Sim: 0.4521)
+At round: 394, avg_loss: 0.2989, lr: 0.004544
+>> Global Model Test accuracy: 0.680200
+round:395
+--- FA Layers Selected for Round 395 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.4645 (Cos Sim: 0.5355)
+At round: 395, avg_loss: 0.3325, lr: 0.004535
+>> Global Model Test accuracy: 0.736700
+round:396
+--- FA Layers Selected for Round 396 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.5323 (Cos Sim: 0.4677)
+At round: 396, avg_loss: 0.2591, lr: 0.004526
+>> Global Model Test accuracy: 0.724600
+round:397
+--- FA Layers Selected for Round 397 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5797 (Cos Sim: 0.4203)
+At round: 397, avg_loss: 0.3256, lr: 0.004517
+>> Global Model Test accuracy: 0.672800
+round:398
+--- FA Layers Selected for Round 398 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.0.conv3_1x1.conv', Score=0.5925 (Cos Sim: 0.4075)
+At round: 398, avg_loss: 0.3971, lr: 0.004508
+>> Global Model Test accuracy: 0.743200
+round:399
+--- FA Layers Selected for Round 399 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5083 (Cos Sim: 0.4917)
+At round: 399, avg_loss: 0.2784, lr: 0.004499
+>> Global Model Test accuracy: 0.720000
+round:400
+--- FA Layers Selected for Round 400 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.6112 (Cos Sim: 0.3888)
+At round: 400, avg_loss: 0.3220, lr: 0.004490
+>> Global Model Test accuracy: 0.702800
+round:401
+--- FA Layers Selected for Round 401 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.attn.qkv', Score=0.5546 (Cos Sim: 0.4454)
+At round: 401, avg_loss: 0.3381, lr: 0.004481
+>> Global Model Test accuracy: 0.755100
+round:402
+--- FA Layers Selected for Round 402 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.0.conv2_kxk.conv', Score=0.5623 (Cos Sim: 0.4377)
+At round: 402, avg_loss: 0.2832, lr: 0.004472
+>> Global Model Test accuracy: 0.715600
+round:403
+--- FA Layers Selected for Round 403 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.6076 (Cos Sim: 0.3924)
+At round: 403, avg_loss: 0.3671, lr: 0.004463
+>> Global Model Test accuracy: 0.708300
+round:404
+--- FA Layers Selected for Round 404 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.0.0.conv2_kxk.conv', Score=0.4678 (Cos Sim: 0.5322)
+At round: 404, avg_loss: 0.2613, lr: 0.004454
+>> Global Model Test accuracy: 0.682400
+round:405
+--- FA Layers Selected for Round 405 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.3.1.transformer.3.attn.proj', Score=0.5577 (Cos Sim: 0.4423)
+At round: 405, avg_loss: 0.2556, lr: 0.004445
+>> Global Model Test accuracy: 0.713900
+round:406
+--- FA Layers Selected for Round 406 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.0.attn.qkv', Score=0.4901 (Cos Sim: 0.5099)
+At round: 406, avg_loss: 0.2618, lr: 0.004436
+>> Global Model Test accuracy: 0.711000
+round:407
+--- FA Layers Selected for Round 407 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.attn.qkv', Score=0.6005 (Cos Sim: 0.3995)
+At round: 407, avg_loss: 0.3353, lr: 0.004427
+>> Global Model Test accuracy: 0.727900
+round:408
+--- FA Layers Selected for Round 408 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.5340 (Cos Sim: 0.4660)
+At round: 408, avg_loss: 0.2918, lr: 0.004418
+>> Global Model Test accuracy: 0.707500
+round:409
+--- FA Layers Selected for Round 409 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stem.conv', Score=0.5937 (Cos Sim: 0.4063)
+At round: 409, avg_loss: 0.1838, lr: 0.004410
+>> Global Model Test accuracy: 0.688100
+round:410
+--- FA Layers Selected for Round 410 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5447 (Cos Sim: 0.4553)
+At round: 410, avg_loss: 0.3268, lr: 0.004401
+>> Global Model Test accuracy: 0.752800
+round:411
+--- FA Layers Selected for Round 411 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv3_1x1.conv', Score=0.6251 (Cos Sim: 0.3749)
+At round: 411, avg_loss: 0.4329, lr: 0.004392
+>> Global Model Test accuracy: 0.739300
+round:412
+--- FA Layers Selected for Round 412 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.4642 (Cos Sim: 0.5358)
+At round: 412, avg_loss: 0.3273, lr: 0.004383
+>> Global Model Test accuracy: 0.754000
+round:413
+--- FA Layers Selected for Round 413 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5767 (Cos Sim: 0.4233)
+At round: 413, avg_loss: 0.3684, lr: 0.004374
+>> Global Model Test accuracy: 0.699700
+round:414
+--- FA Layers Selected for Round 414 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.0.attn.qkv', Score=0.5773 (Cos Sim: 0.4227)
+At round: 414, avg_loss: 0.2850, lr: 0.004366
+>> Global Model Test accuracy: 0.722400
+round:415
+--- FA Layers Selected for Round 415 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stem.conv', Score=0.5534 (Cos Sim: 0.4466)
+At round: 415, avg_loss: 0.3170, lr: 0.004357
+>> Global Model Test accuracy: 0.720900
+round:416
+--- FA Layers Selected for Round 416 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5719 (Cos Sim: 0.4281)
+At round: 416, avg_loss: 0.2849, lr: 0.004348
+>> Global Model Test accuracy: 0.705700
+round:417
+--- FA Layers Selected for Round 417 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.0.attn.proj', Score=0.5322 (Cos Sim: 0.4678)
+At round: 417, avg_loss: 0.3037, lr: 0.004339
+>> Global Model Test accuracy: 0.725900
+round:418
+--- FA Layers Selected for Round 418 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5822 (Cos Sim: 0.4178)
+At round: 418, avg_loss: 0.3796, lr: 0.004331
+>> Global Model Test accuracy: 0.708700
+round:419
+--- FA Layers Selected for Round 419 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.0.0.conv3_1x1.conv', Score=0.6005 (Cos Sim: 0.3995)
+At round: 419, avg_loss: 0.4319, lr: 0.004322
+>> Global Model Test accuracy: 0.699100
+round:420
+--- FA Layers Selected for Round 420 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.4441 (Cos Sim: 0.5559)
+At round: 420, avg_loss: 0.3002, lr: 0.004313
+>> Global Model Test accuracy: 0.687200
+round:421
+--- FA Layers Selected for Round 421 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stem.conv', Score=0.5967 (Cos Sim: 0.4033)
+At round: 421, avg_loss: 0.2824, lr: 0.004305
+>> Global Model Test accuracy: 0.730900
+round:422
+--- FA Layers Selected for Round 422 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.mlp.fc2', Score=0.5418 (Cos Sim: 0.4582)
+At round: 422, avg_loss: 0.3435, lr: 0.004296
+>> Global Model Test accuracy: 0.750600
+round:423
+--- FA Layers Selected for Round 423 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.attn.qkv', Score=0.4296 (Cos Sim: 0.5704)
+At round: 423, avg_loss: 0.3673, lr: 0.004288
+>> Global Model Test accuracy: 0.740200
+round:424
+--- FA Layers Selected for Round 424 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.0.0.conv2_kxk.conv', Score=0.4659 (Cos Sim: 0.5341)
+At round: 424, avg_loss: 0.3688, lr: 0.004279
+>> Global Model Test accuracy: 0.753000
+round:425
+--- FA Layers Selected for Round 425 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5686 (Cos Sim: 0.4314)
+At round: 425, avg_loss: 0.2988, lr: 0.004271
+>> Global Model Test accuracy: 0.751300
+round:426
+--- FA Layers Selected for Round 426 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.6063 (Cos Sim: 0.3937)
+At round: 426, avg_loss: 0.3271, lr: 0.004262
+>> Global Model Test accuracy: 0.746600
+round:427
+--- FA Layers Selected for Round 427 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc1', Score=0.6133 (Cos Sim: 0.3867)
+At round: 427, avg_loss: 0.3412, lr: 0.004253
+>> Global Model Test accuracy: 0.738000
+round:428
+--- FA Layers Selected for Round 428 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.0.0.conv2_kxk.conv', Score=0.5736 (Cos Sim: 0.4264)
+At round: 428, avg_loss: 0.3229, lr: 0.004245
+>> Global Model Test accuracy: 0.754900
+round:429
+--- FA Layers Selected for Round 429 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5410 (Cos Sim: 0.4590)
+At round: 429, avg_loss: 0.3456, lr: 0.004236
+>> Global Model Test accuracy: 0.726800
+round:430
+--- FA Layers Selected for Round 430 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.0.mlp.fc2', Score=0.5619 (Cos Sim: 0.4381)
+At round: 430, avg_loss: 0.2821, lr: 0.004228
+>> Global Model Test accuracy: 0.717700
+round:431
+--- FA Layers Selected for Round 431 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.5082 (Cos Sim: 0.4918)
+At round: 431, avg_loss: 0.3594, lr: 0.004220
+>> Global Model Test accuracy: 0.721400
+round:432
+--- FA Layers Selected for Round 432 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.0.conv2_kxk.conv', Score=0.6255 (Cos Sim: 0.3745)
+At round: 432, avg_loss: 0.2641, lr: 0.004211
+>> Global Model Test accuracy: 0.677700
+round:433
+--- FA Layers Selected for Round 433 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.0.0.conv2_kxk.conv', Score=0.5916 (Cos Sim: 0.4084)
+At round: 433, avg_loss: 0.3547, lr: 0.004203
+>> Global Model Test accuracy: 0.749300
+round:434
+--- FA Layers Selected for Round 434 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.5164 (Cos Sim: 0.4836)
+At round: 434, avg_loss: 0.3105, lr: 0.004194
+>> Global Model Test accuracy: 0.742000
+round:435
+--- FA Layers Selected for Round 435 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.0.mlp.fc2', Score=0.6147 (Cos Sim: 0.3853)
+At round: 435, avg_loss: 0.2902, lr: 0.004186
+>> Global Model Test accuracy: 0.750600
+round:436
+--- FA Layers Selected for Round 436 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5936 (Cos Sim: 0.4064)
+At round: 436, avg_loss: 0.2261, lr: 0.004177
+>> Global Model Test accuracy: 0.681700
+round:437
+--- FA Layers Selected for Round 437 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.5922 (Cos Sim: 0.4078)
+At round: 437, avg_loss: 0.3242, lr: 0.004169
+>> Global Model Test accuracy: 0.742500
+round:438
+--- FA Layers Selected for Round 438 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.attn.qkv', Score=0.5171 (Cos Sim: 0.4829)
+At round: 438, avg_loss: 0.2616, lr: 0.004161
+>> Global Model Test accuracy: 0.740300
+round:439
+--- FA Layers Selected for Round 439 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5705 (Cos Sim: 0.4295)
+At round: 439, avg_loss: 0.3417, lr: 0.004152
+>> Global Model Test accuracy: 0.759800
+round:440
+--- FA Layers Selected for Round 440 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.conv_proj.conv', Score=0.5687 (Cos Sim: 0.4313)
+At round: 440, avg_loss: 0.3224, lr: 0.004144
+>> Global Model Test accuracy: 0.738700
+round:441
+--- FA Layers Selected for Round 441 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.4789 (Cos Sim: 0.5211)
+At round: 441, avg_loss: 0.3308, lr: 0.004136
+>> Global Model Test accuracy: 0.721900
+round:442
+--- FA Layers Selected for Round 442 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.0.mlp.fc2', Score=0.5616 (Cos Sim: 0.4384)
+At round: 442, avg_loss: 0.2552, lr: 0.004128
+>> Global Model Test accuracy: 0.759600
+round:443
+--- FA Layers Selected for Round 443 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.0.mlp.fc2', Score=0.5479 (Cos Sim: 0.4521)
+At round: 443, avg_loss: 0.3133, lr: 0.004119
+>> Global Model Test accuracy: 0.729800
+round:444
+--- FA Layers Selected for Round 444 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.mlp.fc2', Score=0.5835 (Cos Sim: 0.4165)
+At round: 444, avg_loss: 0.3543, lr: 0.004111
+>> Global Model Test accuracy: 0.740800
+round:445
+--- FA Layers Selected for Round 445 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.6016 (Cos Sim: 0.3984)
+At round: 445, avg_loss: 0.3287, lr: 0.004103
+>> Global Model Test accuracy: 0.754800
+round:446
+--- FA Layers Selected for Round 446 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.mlp.fc2', Score=0.5727 (Cos Sim: 0.4273)
+At round: 446, avg_loss: 0.2914, lr: 0.004095
+>> Global Model Test accuracy: 0.728400
+round:447
+--- FA Layers Selected for Round 447 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.0.mlp.fc2', Score=0.5512 (Cos Sim: 0.4488)
+At round: 447, avg_loss: 0.2729, lr: 0.004087
+>> Global Model Test accuracy: 0.700800
+round:448
+--- FA Layers Selected for Round 448 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.3.1.transformer.3.attn.qkv', Score=0.6280 (Cos Sim: 0.3720)
+At round: 448, avg_loss: 0.3763, lr: 0.004078
+>> Global Model Test accuracy: 0.751200
+round:449
+--- FA Layers Selected for Round 449 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5766 (Cos Sim: 0.4234)
+At round: 449, avg_loss: 0.3106, lr: 0.004070
+>> Global Model Test accuracy: 0.731900
+round:450
+--- FA Layers Selected for Round 450 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.0.0.conv2_kxk.conv', Score=0.6073 (Cos Sim: 0.3927)
+At round: 450, avg_loss: 0.3132, lr: 0.004062
+>> Global Model Test accuracy: 0.738400
+round:451
+--- FA Layers Selected for Round 451 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.5185 (Cos Sim: 0.4815)
+At round: 451, avg_loss: 0.3387, lr: 0.004054
+>> Global Model Test accuracy: 0.723900
+round:452
+--- FA Layers Selected for Round 452 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.mlp.fc2', Score=0.5483 (Cos Sim: 0.4517)
+At round: 452, avg_loss: 0.3493, lr: 0.004046
+>> Global Model Test accuracy: 0.748500
+round:453
+--- FA Layers Selected for Round 453 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.conv_1x1', Score=0.5657 (Cos Sim: 0.4343)
+At round: 453, avg_loss: 0.3105, lr: 0.004038
+>> Global Model Test accuracy: 0.740700
+round:454
+--- FA Layers Selected for Round 454 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.attn.qkv', Score=0.5808 (Cos Sim: 0.4192)
+At round: 454, avg_loss: 0.3089, lr: 0.004030
+>> Global Model Test accuracy: 0.695700
+round:455
+--- FA Layers Selected for Round 455 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.0.attn.qkv', Score=0.5803 (Cos Sim: 0.4197)
+At round: 455, avg_loss: 0.2442, lr: 0.004022
+>> Global Model Test accuracy: 0.682300
+round:456
+--- FA Layers Selected for Round 456 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stem.conv', Score=0.5349 (Cos Sim: 0.4651)
+At round: 456, avg_loss: 0.3145, lr: 0.004014
+>> Global Model Test accuracy: 0.756400
+round:457
+--- FA Layers Selected for Round 457 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.5035 (Cos Sim: 0.4965)
+At round: 457, avg_loss: 0.2263, lr: 0.004006
+>> Global Model Test accuracy: 0.734800
+round:458
+--- FA Layers Selected for Round 458 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.0.0.conv1_1x1.conv', Score=0.5935 (Cos Sim: 0.4065)
+At round: 458, avg_loss: 0.2692, lr: 0.003997
+>> Global Model Test accuracy: 0.704200
+round:459
+--- FA Layers Selected for Round 459 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.5942 (Cos Sim: 0.4058)
+At round: 459, avg_loss: 0.3775, lr: 0.003989
+>> Global Model Test accuracy: 0.770700
+round:460
+--- FA Layers Selected for Round 460 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.3.1.transformer.3.attn.proj', Score=0.5536 (Cos Sim: 0.4464)
+At round: 460, avg_loss: 0.3311, lr: 0.003982
+>> Global Model Test accuracy: 0.739700
+round:461
+--- FA Layers Selected for Round 461 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.6248 (Cos Sim: 0.3752)
+At round: 461, avg_loss: 0.2730, lr: 0.003974
+>> Global Model Test accuracy: 0.654700
+round:462
+--- FA Layers Selected for Round 462 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.5811 (Cos Sim: 0.4189)
+At round: 462, avg_loss: 0.3345, lr: 0.003966
+>> Global Model Test accuracy: 0.686100
+round:463
+--- FA Layers Selected for Round 463 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.0.0.conv3_1x1.conv', Score=0.5820 (Cos Sim: 0.4180)
+At round: 463, avg_loss: 0.3056, lr: 0.003958
+>> Global Model Test accuracy: 0.724800
+round:464
+--- FA Layers Selected for Round 464 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.0.attn.qkv', Score=0.5459 (Cos Sim: 0.4541)
+At round: 464, avg_loss: 0.3714, lr: 0.003950
+>> Global Model Test accuracy: 0.752900
+round:465
+--- FA Layers Selected for Round 465 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.attn.proj', Score=0.5183 (Cos Sim: 0.4817)
+At round: 465, avg_loss: 0.2887, lr: 0.003942
+>> Global Model Test accuracy: 0.750200
+round:466
+--- FA Layers Selected for Round 466 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stem.conv', Score=0.6073 (Cos Sim: 0.3927)
+At round: 466, avg_loss: 0.3070, lr: 0.003934
+>> Global Model Test accuracy: 0.725900
+round:467
+--- FA Layers Selected for Round 467 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.3.1.transformer.3.attn.proj', Score=0.6205 (Cos Sim: 0.3795)
+At round: 467, avg_loss: 0.2726, lr: 0.003926
+>> Global Model Test accuracy: 0.755600
+round:468
+--- FA Layers Selected for Round 468 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5971 (Cos Sim: 0.4029)
+At round: 468, avg_loss: 0.2377, lr: 0.003918
+>> Global Model Test accuracy: 0.734300
+round:469
+--- FA Layers Selected for Round 469 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.6510 (Cos Sim: 0.3490)
+At round: 469, avg_loss: 0.2627, lr: 0.003910
+>> Global Model Test accuracy: 0.757800
+round:470
+--- FA Layers Selected for Round 470 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.4816 (Cos Sim: 0.5184)
+At round: 470, avg_loss: 0.3296, lr: 0.003903
+>> Global Model Test accuracy: 0.762900
+round:471
+--- FA Layers Selected for Round 471 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.6231 (Cos Sim: 0.3769)
+At round: 471, avg_loss: 0.2585, lr: 0.003895
+>> Global Model Test accuracy: 0.741400
+round:472
+--- FA Layers Selected for Round 472 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5613 (Cos Sim: 0.4387)
+At round: 472, avg_loss: 0.3097, lr: 0.003887
+>> Global Model Test accuracy: 0.766100
+round:473
+--- FA Layers Selected for Round 473 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5928 (Cos Sim: 0.4072)
+At round: 473, avg_loss: 0.2918, lr: 0.003879
+>> Global Model Test accuracy: 0.736300
+round:474
+--- FA Layers Selected for Round 474 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stem.conv', Score=0.4955 (Cos Sim: 0.5045)
+At round: 474, avg_loss: 0.3138, lr: 0.003871
+>> Global Model Test accuracy: 0.751800
+round:475
+--- FA Layers Selected for Round 475 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.1.attn.qkv', Score=0.5228 (Cos Sim: 0.4772)
+At round: 475, avg_loss: 0.2763, lr: 0.003864
+>> Global Model Test accuracy: 0.786700
+round:476
+--- FA Layers Selected for Round 476 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.5703 (Cos Sim: 0.4297)
+At round: 476, avg_loss: 0.3456, lr: 0.003856
+>> Global Model Test accuracy: 0.744800
+round:477
+--- FA Layers Selected for Round 477 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.5787 (Cos Sim: 0.4213)
+At round: 477, avg_loss: 0.2584, lr: 0.003848
+>> Global Model Test accuracy: 0.772800
+round:478
+--- FA Layers Selected for Round 478 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.5793 (Cos Sim: 0.4207)
+At round: 478, avg_loss: 0.3238, lr: 0.003841
+>> Global Model Test accuracy: 0.766100
+round:479
+--- FA Layers Selected for Round 479 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.0.attn.qkv', Score=0.5997 (Cos Sim: 0.4003)
+At round: 479, avg_loss: 0.2107, lr: 0.003833
+>> Global Model Test accuracy: 0.722200
+round:480
+--- FA Layers Selected for Round 480 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stem.conv', Score=0.5439 (Cos Sim: 0.4561)
+At round: 480, avg_loss: 0.3106, lr: 0.003825
+>> Global Model Test accuracy: 0.730300
+round:481
+--- FA Layers Selected for Round 481 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.2.conv2_kxk.conv', Score=0.6124 (Cos Sim: 0.3876)
+At round: 481, avg_loss: 0.3404, lr: 0.003818
+>> Global Model Test accuracy: 0.715100
+round:482
+--- FA Layers Selected for Round 482 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.0.0.conv2_kxk.conv', Score=0.5348 (Cos Sim: 0.4652)
+At round: 482, avg_loss: 0.2457, lr: 0.003810
+>> Global Model Test accuracy: 0.754000
+round:483
+--- FA Layers Selected for Round 483 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stem.conv', Score=0.5472 (Cos Sim: 0.4528)
+At round: 483, avg_loss: 0.2647, lr: 0.003802
+>> Global Model Test accuracy: 0.759900
+round:484
+--- FA Layers Selected for Round 484 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.3.1.transformer.3.attn.proj', Score=0.5830 (Cos Sim: 0.4170)
+At round: 484, avg_loss: 0.2204, lr: 0.003795
+>> Global Model Test accuracy: 0.739100
+round:485
+--- FA Layers Selected for Round 485 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.3.1.transformer.3.attn.qkv', Score=0.6342 (Cos Sim: 0.3658)
+At round: 485, avg_loss: 0.3083, lr: 0.003787
+>> Global Model Test accuracy: 0.734400
+round:486
+--- FA Layers Selected for Round 486 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stem.conv', Score=0.6001 (Cos Sim: 0.3999)
+At round: 486, avg_loss: 0.3091, lr: 0.003780
+>> Global Model Test accuracy: 0.782200
+round:487
+--- FA Layers Selected for Round 487 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc2', Score=0.5566 (Cos Sim: 0.4434)
+At round: 487, avg_loss: 0.2813, lr: 0.003772
+>> Global Model Test accuracy: 0.690000
+round:488
+--- FA Layers Selected for Round 488 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stem.conv', Score=0.5963 (Cos Sim: 0.4037)
+At round: 488, avg_loss: 0.2694, lr: 0.003764
+>> Global Model Test accuracy: 0.750900
+round:489
+--- FA Layers Selected for Round 489 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.mlp.fc2', Score=0.6115 (Cos Sim: 0.3885)
+At round: 489, avg_loss: 0.2715, lr: 0.003757
+>> Global Model Test accuracy: 0.733000
+round:490
+--- FA Layers Selected for Round 490 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.0.0.conv2_kxk.conv', Score=0.5945 (Cos Sim: 0.4055)
+At round: 490, avg_loss: 0.2639, lr: 0.003749
+>> Global Model Test accuracy: 0.698500
+round:491
+--- FA Layers Selected for Round 491 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.2.mlp.fc1', Score=0.5147 (Cos Sim: 0.4853)
+At round: 491, avg_loss: 0.2869, lr: 0.003742
+>> Global Model Test accuracy: 0.769200
+round:492
+--- FA Layers Selected for Round 492 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.4.1.transformer.0.mlp.fc1', Score=0.5912 (Cos Sim: 0.4088)
+At round: 492, avg_loss: 0.2487, lr: 0.003734
+>> Global Model Test accuracy: 0.763800
+round:493
+--- FA Layers Selected for Round 493 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.1.conv2_kxk.conv', Score=0.5763 (Cos Sim: 0.4237)
+At round: 493, avg_loss: 0.2317, lr: 0.003727
+>> Global Model Test accuracy: 0.715600
+round:494
+--- FA Layers Selected for Round 494 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.3.1.transformer.3.attn.proj', Score=0.5878 (Cos Sim: 0.4122)
+At round: 494, avg_loss: 0.3418, lr: 0.003720
+>> Global Model Test accuracy: 0.773000
+round:495
+--- FA Layers Selected for Round 495 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stem.conv', Score=0.5742 (Cos Sim: 0.4258)
+At round: 495, avg_loss: 0.2722, lr: 0.003712
+>> Global Model Test accuracy: 0.767100
+round:496
+--- FA Layers Selected for Round 496 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.1.0.conv2_kxk.conv', Score=0.5947 (Cos Sim: 0.4053)
+At round: 496, avg_loss: 0.2706, lr: 0.003705
+>> Global Model Test accuracy: 0.666100
+round:497
+--- FA Layers Selected for Round 497 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.0.0.conv2_kxk.conv', Score=0.5681 (Cos Sim: 0.4319)
+At round: 497, avg_loss: 0.2189, lr: 0.003697
+>> Global Model Test accuracy: 0.744000
+round:498
+--- FA Layers Selected for Round 498 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.3.1.transformer.2.attn.qkv', Score=0.6339 (Cos Sim: 0.3661)
+At round: 498, avg_loss: 0.2948, lr: 0.003690
+>> Global Model Test accuracy: 0.746500
+round:499
+--- FA Layers Selected for Round 499 (Method: Ratio (Cos)) ---
+Total 1 layers selected.
+#1: Layer='backbone.stages.2.1.transformer.1.attn.qkv', Score=0.5885 (Cos Sim: 0.4115)
+At round: 499, avg_loss: 0.3244, lr: 0.003682
+>> Global Model Test accuracy: 0.739700
+max: 0.7867
+acc10: 0.73835
+acc30: 0.7441166666666665
+acc50: 0.7380220000000002

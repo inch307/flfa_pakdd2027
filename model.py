@@ -1,5 +1,7 @@
 from torch import nn
 from torch.nn import functional as F
+from torchvision.models import shufflenet_v2_x1_0
+from torchvision.models.resnet import Bottleneck
 
 
 class LinearBottleneck(nn.Module):
@@ -73,3 +75,77 @@ class MobileNetV2(nn.Module):
         x = self.conv1(x)
         features = F.adaptive_avg_pool2d(x, 1).flatten(1)
         return features, self.classifier(features)
+
+
+class ResNet50(nn.Module):
+    def __init__(self, in_channels, num_classes):
+        super().__init__()
+        self.conv1 = nn.Conv2d(in_channels, 64, 3, padding=1, bias=False)
+        self.bn1 = nn.BatchNorm2d(64)
+        self.relu = nn.ReLU(inplace=True)
+        previous = 64
+        for index, (width, count) in enumerate(zip((64, 128, 256, 512), (3, 4, 6, 3)), 1):
+            stride = 1 if index == 1 else 2
+            output = width * Bottleneck.expansion
+            projection = nn.Sequential(
+                nn.Conv2d(previous, output, 1, stride=stride, bias=False),
+                nn.BatchNorm2d(output),
+            )
+            self.add_module(f"layer{index}", nn.Sequential(
+                Bottleneck(previous, width, stride=stride, downsample=projection),
+                *(Bottleneck(output, width) for _ in range(count - 1)),
+            ))
+            previous = output
+        self.fc = nn.Linear(previous, num_classes)
+        for layer in self.modules():
+            if isinstance(layer, nn.Conv2d):
+                nn.init.kaiming_normal_(layer.weight, mode="fan_out", nonlinearity="relu")
+            elif isinstance(layer, nn.Linear):
+                nn.init.kaiming_normal_(layer.weight, mode="fan_out", nonlinearity="linear")
+                nn.init.zeros_(layer.bias)
+
+    def forward(self, x):
+        x = self.relu(self.bn1(self.conv1(x)))
+        x = self.layer4(self.layer3(self.layer2(self.layer1(x))))
+        features = F.adaptive_avg_pool2d(x, 1).flatten(1)
+        return features, self.fc(features)
+
+
+class EdgeModel(nn.Module):
+    def __init__(self, name, in_channels, num_classes):
+        super().__init__()
+        if name == "shufflenet":
+            self.backbone = shufflenet_v2_x1_0(weights=None)
+            self.backbone.conv1[0] = nn.Conv2d(in_channels, 24, 3, padding=1, bias=False)
+            width = self.backbone.fc.in_features
+            self.backbone.fc = nn.Identity()
+        elif name == "mobilevit":
+            import timm
+
+            self.backbone = timm.create_model(
+                "mobilevit_xxs", pretrained=False, num_classes=0, in_chans=in_channels,
+            )
+            width = self.backbone.num_features
+            stem, conv = next((key, layer) for key, layer in self.backbone.named_modules()
+                              if isinstance(layer, nn.Conv2d))
+            if conv.stride[0] > 1 or conv.kernel_size[0] > 3:
+                self.backbone.set_submodule(stem, nn.Conv2d(
+                    in_channels, conv.out_channels, 3, padding=1, bias=conv.bias is not None,
+                ))
+        else:
+            raise ValueError(f"Unknown architecture: {name}")
+        self.fc = nn.Linear(width, num_classes)
+
+    def forward(self, x):
+        features = self.backbone(x)
+        if features.ndim == 4:
+            features = F.adaptive_avg_pool2d(features, 1).flatten(1)
+        return features, self.fc(features)
+
+
+def build_model(name, in_channels, num_classes):
+    if name == "mobilenet":
+        return MobileNetV2(in_channels, num_classes)
+    if name == "resnet50":
+        return ResNet50(in_channels, num_classes)
+    return EdgeModel(name, in_channels, num_classes)

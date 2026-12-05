@@ -3,7 +3,7 @@ from torch import nn
 from torch.nn import functional as F
 
 
-METHODS = ("fedavg", "fedprox", "moon", "fedavgM", "fedsol", "fedrs", "fedlc", "fedacg")
+METHODS = ("fedavg", "fedprox", "moon", "fedavgM", "fedsol", "fedrs", "fedlc", "fedacg", "feddyn")
 
 
 def local_objective(model, global_model, previous_model, loader, cfg, device):
@@ -91,7 +91,8 @@ def fedsol_step(model, global_model, optimizer, x, y, radius, batch_norms):
     return divergence.item() + loss.item()
 
 
-def train_client(model, global_model, previous_model, loader, feedback, cfg, lr, device):
+def train_client(model, global_model, previous_model, loader, feedback, cfg, lr, device,
+                 client_history=None):
     model.train()
     optimizer = torch.optim.SGD(
         model.parameters(), lr=lr, momentum=cfg.momentum, weight_decay=cfg.weight_decay,
@@ -100,6 +101,10 @@ def train_client(model, global_model, previous_model, loader, feedback, cfg, lr,
     batch_norms = [
         (layer, layer.momentum) for layer in model.modules() if isinstance(layer, nn.BatchNorm2d)
     ] if cfg.method == "fedsol" else []
+    if client_history is not None:
+        reference = dict(global_model.named_parameters())
+        correction = [(parameter, reference[name], client_history[name].to(device))
+                      for name, parameter in model.named_parameters()]
     total = 0.0
     for _ in range(cfg.epochs):
         for x, y in loader:
@@ -110,6 +115,12 @@ def train_client(model, global_model, previous_model, loader, feedback, cfg, lr,
             else:
                 loss = objective(x, y)
                 loss.backward()
+                if client_history is not None:
+                    with torch.no_grad():
+                        for parameter, global_parameter, past in correction:
+                            if parameter.grad is not None:
+                                parameter.grad.sub_(past)
+                                parameter.grad.add_(cfg.alpha_feddyn * (parameter - global_parameter))
                 optimizer.step()
                 total += loss.item()
             if feedback is not None:
